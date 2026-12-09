@@ -153,3 +153,6 @@ table.data img.thumb { width: 56px; height: 42px; object-fit: cover; border-radi
 .modal-actions { display: flex; justify-content: flex-end; gap: .6rem; margin-top: 1rem; }
 .toast { position: fixed; bottom: 1.2rem; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; padding: .7rem 1.1rem; border-radius: 10px; box-shadow: var(--shadow); z-index: 30; }
 .toolbar.wrap { flex-wrap: wrap; }
+
+.lang-switch{margin-left:.75rem;padding:.3rem .5rem;border-radius:6px;border:1px solid rgba(255,255,255,.3);background:transparent;color:inherit;font:inherit}
+.lang-switch option{color:#111}

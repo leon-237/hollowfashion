@@ -1,3 +1,5 @@
+import { applyLanguage, localeFor } from './i18n.js';
+
 // Outils partagés : chargement des données, formatage, panier (localStorage).
 const CART_KEY = 'elecpieces.cart.v1';
 const ORDER_PREFIX = 'elecpieces.order.v1.';
@@ -13,17 +15,23 @@ export async function getJSON(path) {
   return cache[path];
 }
 
-export const loadConfig = () => getJSON('data/config.json');
+let currency = 'GBP';
+
+export const loadConfig = async () => {
+  const config = await getJSON('data/config.json');
+  currency = config.currency;
+  return config;
+};
 export const loadProducts = async () => (await getJSON('data/products.json')).products;
 export const loadCredits = () => getJSON('data/photo-credits.json');
 
 // Montants internes en centimes (entiers) pour éviter les erreurs d'arrondi.
 export const toMinor = (amount) => Math.round(Number(amount) * 100);
 
-export function money(minor, config) {
-  return new Intl.NumberFormat(config.locale, {
+export function money(minor) {
+  return new Intl.NumberFormat(localeFor(), {
     style: 'currency',
-    currency: config.currency,
+    currency,
     currencyDisplay: 'narrowSymbol',
   }).format(minor / 100);
 }
@@ -55,6 +63,9 @@ export function renderCartBadge() {
   const el = document.getElementById('cart-count');
   if (el) el.textContent = cartCount() || '';
 }
+
+// Traduction des textes statiques et sélecteur de langue, dès le chargement de la page.
+applyLanguage();
 
 export function renderHeader(config) {
   document.querySelectorAll('.brand').forEach((el) => { el.textContent = config.shopName; });

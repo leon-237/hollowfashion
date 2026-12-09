@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Panier et commande</title>
+  <title data-i18n="cart.docTitle">Panier et commande</title>
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html">Auto Exchange</a>
     <nav>
-      <a href="index.html">Catalogue</a>
-      <a href="cart.html" class="cart-link">Panier <span id="cart-count" class="cart-badge"></span></a>
+      <a href="index.html" data-i18n="nav.catalogue">Catalogue</a>
+      <a href="cart.html" class="cart-link"><span data-i18n="nav.cart">Panier</span> <span id="cart-count" class="cart-badge"></span></a>
     </nav>
   </header>
 
   <main>
-    <h1>Panier</h1>
+    <h1 data-i18n="cart.title">Panier</h1>
     <div class="layout">
       <section class="panel">
         <div id="cart-lines"></div>
@@ -24,46 +24,46 @@
       </section>
 
       <section class="panel">
-        <h2>Vos coordonnées</h2>
+        <h2 data-i18n="cart.contact">Vos coordonnées</h2>
         <form id="checkout" novalidate>
-          <label>Nom complet
+          <label><span data-i18n="cart.name">Nom complet</span>
             <input name="name" autocomplete="name" required>
           </label>
           <div class="grid-2">
-            <label>E-mail
+            <label><span data-i18n="cart.email">E-mail</span>
               <input name="email" type="email" autocomplete="email" required>
             </label>
-            <label>Téléphone
+            <label><span data-i18n="cart.phone">Téléphone</span>
               <input name="phone" type="tel" autocomplete="tel" required>
             </label>
           </div>
 
-          <h2 style="margin-top:1rem">Livraison</h2>
+          <h2 style="margin-top:1rem" data-i18n="cart.deliveryTitle">Livraison</h2>
           <div id="shipping-options"></div>
 
           <div id="address-fields">
-            <label>Adresse
+            <label><span data-i18n="cart.address">Adresse</span>
               <input name="address" autocomplete="street-address">
             </label>
             <div class="grid-2">
-              <label>Ville
+              <label><span data-i18n="cart.city">Ville</span>
                 <input name="city" autocomplete="address-level2">
               </label>
-              <label>Code postal
+              <label><span data-i18n="cart.postcode">Code postal</span>
                 <input name="postcode" autocomplete="postal-code">
               </label>
             </div>
           </div>
 
-          <h2 style="margin-top:1rem">Paiement</h2>
+          <h2 style="margin-top:1rem" data-i18n="cart.paymentTitle">Paiement</h2>
           <label class="radio-row">
             <input type="radio" name="paymentMethod" value="bank_transfer" checked>
-            <span><b>Virement bancaire</b><span class="muted">Vous recevez les coordonnées et une référence de commande à indiquer dans le libellé. La commande est confirmée à réception du virement.</span></span>
+            <span><b data-i18n="cart.bankTransfer">Virement bancaire</b><span class="muted" data-i18n="cart.bankNote">Vous recevez les coordonnées et une référence de commande à indiquer dans le libellé. La commande est confirmée à réception du virement.</span></span>
           </label>
 
           <div id="form-error"></div>
-          <button type="submit" id="submit" style="width:100%;justify-content:center;margin-top:.5rem">Valider la commande</button>
-          <p class="hint">Votre commande est enregistrée sur cet appareil. Envoyez-la ensuite par e-mail à la boutique depuis la page suivante.</p>
+          <button type="submit" id="submit" style="width:100%;justify-content:center;margin-top:.5rem" data-i18n="cart.submit">Valider la commande</button>
+          <p class="hint" data-i18n="cart.hint">Votre commande est enregistrée sur cet appareil. Envoyez-la ensuite par e-mail à la boutique depuis la page suivante.</p>
         </form>
       </section>
     </div>

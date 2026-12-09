@@ -56,6 +56,10 @@ Le paiement est donc un virement avec référence, pas un paiement par carte sur
 Wise ne propose pas d'encaissement de cartes sur un site marchand. Pour les cartes, il faudra un
 prestataire dédié (PayPal, Mollie, Adyen…).
 
+## Langue
+
+Le site est en français ou en anglais. La langue est détectée depuis le navigateur du client (anglais si `en`, français sinon), et peut être changée dans l’en-tête. Les textes sont dans `js/i18n.js` ; les noms et descriptions anglais des produits sont dans `data/products.json` (champ `en`). Les e-mails envoyés à la boutique restent en français.
+
 ## Photos et licences
 
 Les photos viennent de Wikimedia Commons, sous licences libres (Creative Commons ou domaine public).

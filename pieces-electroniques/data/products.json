@@ -7,7 +7,11 @@
       "price": 24.99,
       "stock": 20,
       "description": "Jeu de plaquettes de frein : garnitures et plaques support métalliques, avec ressorts de maintien. Montage direct.",
-      "image": "images/products/plaquettes-frein-avant.jpg"
+      "image": "images/products/plaquettes-frein-avant.jpg",
+      "en": {
+        "name": "Front brake pad set",
+        "description": "Front brake pad set: friction linings and metal backing plates, with retaining springs. Direct fitting."
+      }
     },
     {
       "slug": "disque-frein-avant",
@@ -16,7 +20,11 @@
       "price": 59.9,
       "stock": 12,
       "description": "Paire de disques de frein ventilés, percés et rainurés. À monter avec des plaquettes neuves.",
-      "image": "images/products/disque-frein-avant.jpg"
+      "image": "images/products/disque-frein-avant.jpg",
+      "en": {
+        "name": "Pair of front ventilated brake discs",
+        "description": "Pair of ventilated brake discs, drilled and grooved. Fit with new brake pads."
+      }
     },
     {
       "slug": "filtre-huile",
@@ -25,7 +33,11 @@
       "price": 7.49,
       "stock": 30,
       "description": "Filtre à huile à visser, boîtier noir et joint caoutchouc. Pour les vidanges moteur courantes.",
-      "image": "images/products/filtre-huile.jpg"
+      "image": "images/products/filtre-huile.jpg",
+      "en": {
+        "name": "Engine oil filter",
+        "description": "Screw-on oil filter with black casing and rubber seal. For routine oil changes."
+      }
     },
     {
       "slug": "filtre-air",
@@ -34,7 +46,11 @@
       "price": 11.99,
       "stock": 25,
       "description": "Filtre à air plat à panneau plissé jaune, avec cadre noir en caoutchouc. Remplacement sans outil.",
-      "image": "images/products/filtre-air.jpg"
+      "image": "images/products/filtre-air.jpg",
+      "en": {
+        "name": "Engine air filter",
+        "description": "Flat panel air filter with yellow pleated media and black rubber frame. Tool-free replacement."
+      }
     },
     {
       "slug": "filtre-habitacle",
@@ -43,7 +59,11 @@
       "price": 12.99,
       "stock": 18,
       "description": "Filtre d’habitacle à média gris au charbon actif, avec cadre en mousse noire. Réduit les poussières et les odeurs dans l’habitacle.",
-      "image": "images/products/filtre-habitacle.jpg"
+      "image": "images/products/filtre-habitacle.jpg",
+      "en": {
+        "name": "Activated carbon cabin filter",
+        "description": "Grey activated carbon cabin filter with black foam frame. Reduces dust and odours in the cabin."
+      }
     },
     {
       "slug": "bougies-allumage",
@@ -52,7 +72,11 @@
       "price": 24.99,
       "stock": 40,
       "description": "Jeu de 4 bougies d’allumage à isolant blanc en céramique et électrode de masse. Pour moteurs essence.",
-      "image": "images/products/bougies-allumage.jpg"
+      "image": "images/products/bougies-allumage.jpg",
+      "en": {
+        "name": "Set of 4 spark plugs",
+        "description": "Set of 4 spark plugs with white ceramic insulators and earth electrodes. For petrol engines."
+      }
     },
     {
       "slug": "batterie-12v-60ah",
@@ -61,7 +85,11 @@
       "price": 89.99,
       "stock": 10,
       "description": "Batterie 12 V 70 Ah, 640 A, technologie calcium sans entretien. Vérifier les dimensions et la polarité avant achat.",
-      "image": "images/products/batterie-12v-60ah.jpg"
+      "image": "images/products/batterie-12v-60ah.jpg",
+      "en": {
+        "name": "12 V 70 Ah battery",
+        "description": "12 V 70 Ah, 640 A, calcium maintenance-free battery. Check dimensions and polarity before buying."
+      }
     },
     {
       "slug": "alternateur",
@@ -70,7 +98,11 @@
       "price": 109.99,
       "stock": 4,
       "description": "Alternateur avec poulie à gorges et connecteur à trois broches. Vérifier la référence constructeur avant commande.",
-      "image": "images/products/alternateur.jpg"
+      "image": "images/products/alternateur.jpg",
+      "en": {
+        "name": "Alternator",
+        "description": "Alternator with grooved pulley and three-pin connector. Check the manufacturer reference before ordering."
+      }
     },
     {
       "slug": "demarreur",
@@ -79,7 +111,11 @@
       "price": 89.99,
       "stock": 6,
       "description": "Démarreur avec solénoïde et pignon à engrènement. Vérifier la référence constructeur avant commande.",
-      "image": "images/products/demarreur.jpg"
+      "image": "images/products/demarreur.jpg",
+      "en": {
+        "name": "Starter motor",
+        "description": "Starter motor with solenoid and pinion gear. Check the manufacturer reference before ordering."
+      }
     },
     {
       "slug": "amortisseur-avant",
@@ -88,7 +124,11 @@
       "price": 99.9,
       "stock": 8,
       "description": "Paire d’amortisseurs à gaz, tige chromée et soufflet de protection noir. Vérifier le train (avant ou arrière) avant commande.",
-      "image": "images/products/amortisseur-avant.jpg"
+      "image": "images/products/amortisseur-avant.jpg",
+      "en": {
+        "name": "Pair of shock absorbers",
+        "description": "Pair of gas shock absorbers with chrome rod and black protective boot. Check the axle (front or rear) before ordering."
+      }
     },
     {
       "slug": "rotule-suspension",
@@ -97,7 +137,11 @@
       "price": 19.9,
       "stock": 8,
       "description": "Rotule de suspension avec écrou crénelé, soufflet caoutchouc et embase à deux trous de fixation. Préciser le côté lors de la commande.",
-      "image": "images/products/rotule-suspension.jpg"
+      "image": "images/products/rotule-suspension.jpg",
+      "en": {
+        "name": "Suspension ball joint",
+        "description": "Suspension ball joint with castellated nut, rubber boot and flange with two fixing holes. Specify the side when ordering."
+      }
     },
     {
       "slug": "bras-suspension",
@@ -106,7 +150,11 @@
       "price": 64.9,
       "stock": 3,
       "description": "Bras de suspension en acier forgé, avec silent-blocs aux deux extrémités et rotule au sommet. Préciser le côté lors de la commande.",
-      "image": "images/products/bras-suspension.jpg"
+      "image": "images/products/bras-suspension.jpg",
+      "en": {
+        "name": "Lower suspension arm (wishbone)",
+        "description": "Steel forged suspension arm with rubber bushes at both ends and ball joint at the top. Specify the side when ordering."
+      }
     },
     {
       "slug": "biellette-stabilisatrice",
@@ -115,7 +163,11 @@
       "price": 12.99,
       "stock": 14,
       "description": "Biellette de barre stabilisatrice avec rotules et écrous aux deux extrémités, soufflet caoutchouc. Vendue à l’unité.",
-      "image": "images/products/biellette-stabilisatrice.jpg"
+      "image": "images/products/biellette-stabilisatrice.jpg",
+      "en": {
+        "name": "Anti-roll bar link",
+        "description": "Anti-roll bar link with ball joints and nuts at both ends, rubber boot. Sold individually."
+      }
     },
     {
       "slug": "roulement-moyeu",
@@ -124,7 +176,11 @@
       "price": 49.9,
       "stock": 6,
       "description": "Moyeu de roue avec roulement intégré, 5 goujons et connecteur de capteur ABS. Vérifier la référence constructeur avant commande.",
-      "image": "images/products/moyeu-roulement-roue.jpg"
+      "image": "images/products/moyeu-roulement-roue.jpg",
+      "en": {
+        "name": "Front wheel hub with bearing",
+        "description": "Wheel hub with integrated bearing, 5 studs and ABS sensor connector. Check the manufacturer reference before ordering."
+      }
     },
     {
       "slug": "kit-distribution",
@@ -133,7 +189,11 @@
       "price": 79.9,
       "stock": 7,
       "description": "Kit de distribution : courroie crantée, pompe à eau, galet tendeur et galet enrouleur, avec visserie. Remplacement selon les préconisations du constructeur.",
-      "image": "images/products/kit-distribution.jpg"
+      "image": "images/products/kit-distribution.jpg",
+      "en": {
+        "name": "Timing belt kit with water pump",
+        "description": "Timing belt kit: toothed belt, water pump, tensioner pulley and idler pulley, with bolts. Replace as recommended by the manufacturer."
+      }
     },
     {
       "slug": "sonde-lambda",
@@ -142,7 +202,11 @@
       "price": 29.9,
       "stock": 10,
       "description": "Sonde lambda avec câble et connecteur. Vérifier la position (amont ou aval) avant commande.",
-      "image": "images/products/sonde-lambda.jpg"
+      "image": "images/products/sonde-lambda.jpg",
+      "en": {
+        "name": "Lambda sensor",
+        "description": "Lambda sensor with cable and connector. Check the position (upstream or downstream) before ordering."
+      }
     },
     {
       "slug": "radiateur",
@@ -151,7 +215,11 @@
       "price": 89.9,
       "stock": 5,
       "description": "Radiateur en aluminium à réservoirs plastiques, avec raccords de durites et pattes de fixation. Vidanger le circuit lors du remplacement.",
-      "image": "images/products/radiateur.jpg"
+      "image": "images/products/radiateur.jpg",
+      "en": {
+        "name": "Engine radiator",
+        "description": "Aluminium radiator with plastic tanks, hose connections and mounting lugs. Drain the cooling system when replacing."
+      }
     },
     {
       "slug": "filtre-carburant",
@@ -160,7 +228,11 @@
       "price": 9.99,
       "stock": 15,
       "description": "Filtre à carburant cylindrique en métal, raccords cannelés et flèche de sens de circulation.",
-      "image": "images/products/filtre-carburant.jpg"
+      "image": "images/products/filtre-carburant.jpg",
+      "en": {
+        "name": "Fuel filter",
+        "description": "Metal cylindrical fuel filter with barbed fittings and flow direction arrow."
+      }
     },
     {
       "slug": "essuie-glace",
@@ -169,7 +241,11 @@
       "price": 17.99,
       "stock": 30,
       "description": "Paire de balais plats avec adaptateurs. Vérifier les longueurs selon le modèle.",
-      "image": "images/products/essuie-glace.jpg"
+      "image": "images/products/essuie-glace.jpg",
+      "en": {
+        "name": "Pair of wiper blades",
+        "description": "Pair of flat wiper blades with adaptors. Check length for your model."
+      }
     },
     {
       "slug": "kit-embrayage",
@@ -178,7 +254,11 @@
       "price": 89.9,
       "stock": 4,
       "description": "Kit d’embrayage complet : mécanisme, disque et butée. Vérifier la compatibilité avec la boîte de vitesses avant commande.",
-      "image": "images/products/kit-embrayage.jpg"
+      "image": "images/products/kit-embrayage.jpg",
+      "en": {
+        "name": "Clutch kit (cover, disc, release bearing)",
+        "description": "Complete clutch kit: pressure plate, clutch disc and release bearing. Check compatibility with the gearbox before ordering."
+      }
     }
   ]
 }
