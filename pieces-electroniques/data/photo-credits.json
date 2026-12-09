@@ -1,11 +1,11 @@
 {
   "filtre-huile": {
-    "title": "File:Bosch Oil Filter.JPG",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/filtre-huile.jpg",
-    "author": "Schumi4ever",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bosch_Oil_Filter.JPG"
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
   },
   "filtre-air": {
     "title": "Photo fournie par la boutique",
@@ -40,12 +40,12 @@
     "source": "https://github.com/leon-237/hollowfashion"
   },
   "demarreur": {
-    "title": "File:Automobile starter.JPG",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/demarreur.jpg",
-    "author": "Willdre 00:20, 8 February 2007 (UTC)",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Automobile_starter.JPG"
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
   },
   "kit-distribution": {
     "title": "Photo fournie par la boutique",

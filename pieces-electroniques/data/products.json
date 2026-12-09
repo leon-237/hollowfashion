@@ -29,11 +29,11 @@
     },
     {
       "slug": "filtre-air",
-      "name": "Filtre d’habitacle à charbon actif",
+      "name": "Filtre à air moteur",
       "category": "Entretien",
       "price": 11.9,
       "stock": 45,
-      "description": "Filtre d’habitacle à charbon actif : filtre l’air de la ventilation et réduit les odeurs. Remplacement conseillé tous les 15 000 km.",
+      "description": "Filtre à air en papier plissé, haute filtration des particules fines. Remplacement sans outil.",
       "image": "images/products/filtre-air.jpg"
     },
     {
