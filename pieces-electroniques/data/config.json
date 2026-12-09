@@ -1,17 +1,15 @@
 {
-  "shopName": "AutoPièces",
+  "shopName": "Auto Exchange",
   "currency": "GBP",
   "locale": "fr-FR",
-  "shopEmail": "A-RENSEIGNER@example.com",
+  "shopEmail": "krisethan293@gmail.com",
   "shipping": {
     "standardPrice": 3.5,
     "freeOverPrice": 50
   },
   "wise": {
     "accountHolder": "A RENSEIGNER",
-    "iban": "A RENSEIGNER",
-    "bic": "A RENSEIGNER",
-    "accountNumber": "A RENSEIGNER",
-    "sortCode": "A RENSEIGNER"
+    "iban": "BE07905988154666",
+    "bic": "TRWIBEB1XXX"
   }
 }

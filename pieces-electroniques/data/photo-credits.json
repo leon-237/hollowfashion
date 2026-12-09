@@ -8,36 +8,36 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bosch_Oil_Filter.JPG"
   },
   "filtre-air": {
-    "title": "File:Ram air cleaner.jpg",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/filtre-air.jpg",
-    "author": "Enginedesigner",
-    "license": "Public domain",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File:Ram_air_cleaner.jpg"
+    "source": "https://github.com/leon-237/hollowfashion"
   },
   "bougies-allumage": {
-    "title": "File:Spark plug 2.jpg",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/bougies-allumage.jpg",
-    "author": "ProjectManhattan",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Spark_plug_2.jpg"
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
   },
   "batterie-12v-60ah": {
-    "title": "File:Remy charg-o-matic car battery.jpg",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/batterie-12v-60ah.jpg",
-    "author": "The ed17",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Remy_charg-o-matic_car_battery.jpg"
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
   },
   "alternateur": {
-    "title": "File:Automotive alternator.jpg",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/alternateur.jpg",
-    "author": "Pentti Immonen",
-    "license": "Public domain",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File:Automotive_alternator.jpg"
+    "source": "https://github.com/leon-237/hollowfashion"
   },
   "demarreur": {
     "title": "File:Automobile starter.JPG",
@@ -48,20 +48,20 @@
     "source": "https://commons.wikimedia.org/wiki/File:Automobile_starter.JPG"
   },
   "kit-distribution": {
-    "title": "File:02010 Belt drives market in Poland Gates.JPG",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/kit-distribution.jpg",
-    "author": "Silar",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:02010_Belt_drives_market_in_Poland_Gates.JPG"
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
   },
   "essuie-glace": {
-    "title": "File:Used Michelin 8019 windshield wiper blade tip.jpg",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/essuie-glace.jpg",
-    "author": "Jacek Rużyczka",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Used_Michelin_8019_windshield_wiper_blade_tip.jpg"
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
   },
   "feu-avant": {
     "title": "File:Headlight of a Soviet car.jpg",
@@ -72,11 +72,43 @@
     "source": "https://commons.wikimedia.org/wiki/File:Headlight_of_a_Soviet_car.jpg"
   },
   "radiateur": {
-    "title": "File:Honeycomb radiator tubes.jpg",
+    "title": "Photo fournie par la boutique",
     "file": "images/products/radiateur.jpg",
-    "author": "Rankin Kennedy C.E.",
-    "license": "Public domain",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
     "licenseUrl": "",
-    "source": "https://commons.wikimedia.org/wiki/File:Honeycomb_radiator_tubes.jpg"
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "plaquettes-frein-avant": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/plaquettes-frein-avant.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "disque-frein-avant": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/disque-frein-avant.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "kit-embrayage": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/kit-embrayage.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "amortisseur-avant": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/amortisseur-avant.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
   }
 }

@@ -69,10 +69,7 @@ node scripts/fetch-photos.mjs <slug>     # un seul produit
 Vérifiez toujours qu'une photo montre bien le produit vendu : Wikimedia donne des équivalents,
 pas forcément le modèle exact. Une photo de votre propre produit est préférable.
 
-Les pièces sans photo réelle libre de droits (plaquettes de frein, disque de frein, amortisseur,
-kit d'embrayage, pneu) affichent le visuel `images/placeholder.svg` « Photo à venir ». Pour les
-ajouter : déposez votre photo dans `images/products/`, puis mettez son chemin dans `image` de
-`data/products.json` et ajoutez l'auteur et la licence dans `data/photo-credits.json`.
+Les pièces sans photo affichent le visuel `images/placeholder.svg` « Photo à venir » (actuellement : pneu été 205/55 R16). Pour l’ajouter : déposez la photo dans `images/products/`, mettez son chemin dans `image` de `data/products.json` et ajoutez l’auteur et la licence dans `data/photo-credits.json`.
 
 ## Publier sur GitHub Pages
 

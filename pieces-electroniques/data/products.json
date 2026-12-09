@@ -7,7 +7,7 @@
       "price": 24.9,
       "stock": 30,
       "description": "Jeu de plaquettes de frein avant à faible émission de poussière. Montage direct, sans modification. Vendu avec les ressorts et indicateurs d'usure.",
-      "image": "images/placeholder.svg"
+      "image": "images/products/plaquettes-frein-avant.jpg"
     },
     {
       "slug": "disque-frein-avant",
@@ -16,7 +16,7 @@
       "price": 39.9,
       "stock": 16,
       "description": "Disque de frein avant ventilé, traité anticorrosion. Vendu à l'unité. À monter avec des plaquettes neuves.",
-      "image": "images/placeholder.svg"
+      "image": "images/products/disque-frein-avant.jpg"
     },
     {
       "slug": "filtre-huile",
@@ -29,11 +29,11 @@
     },
     {
       "slug": "filtre-air",
-      "name": "Filtre à air moteur",
+      "name": "Filtre d’habitacle à charbon actif",
       "category": "Entretien",
       "price": 11.9,
       "stock": 45,
-      "description": "Filtre à air en papier plissé, haute filtration des particules fines. Remplacement sans outil.",
+      "description": "Filtre d’habitacle à charbon actif : filtre l’air de la ventilation et réduit les odeurs. Remplacement conseillé tous les 15 000 km.",
       "image": "images/products/filtre-air.jpg"
     },
     {
@@ -47,11 +47,11 @@
     },
     {
       "slug": "batterie-12v-60ah",
-      "name": "Batterie 12 V 60 Ah",
+      "name": "Batterie 12 V 70 Ah",
       "category": "Électricité",
       "price": 79.9,
       "stock": 12,
-      "description": "Batterie plomb-acide 12 V, 60 Ah, 540 A en démarrage à froid. Livrée chargée, garantie 24 mois.",
+      "description": "Batterie plomb-calcium 12 V, 70 Ah, 640 A, sans entretien. Livrée chargée, garantie 24 mois.",
       "image": "images/products/batterie-12v-60ah.jpg"
     },
     {
@@ -78,8 +78,8 @@
       "category": "Suspension",
       "price": 49.9,
       "stock": 20,
-      "description": "Amortisseur avant à gaz, vendu à l'unité. Coupelle et butée à monter selon le véhicule.",
-      "image": "images/placeholder.svg"
+      "description": "Amortisseur avant à gaz, vendu à l’unité. Monté d’origine, réglage d’origine conservé. Photo : paire d’amortisseurs.",
+      "image": "images/products/amortisseur-avant.jpg"
     },
     {
       "slug": "kit-distribution",
@@ -87,7 +87,7 @@
       "category": "Moteur",
       "price": 64.9,
       "stock": 14,
-      "description": "Kit complet : courroie de distribution, galet tendeur et galet enrouleur. Remplacement recommandé tous les 100 000 km.",
+      "description": "Kit de distribution complet : courroie crantée, pompe à eau, galet tendeur et galet enrouleur, avec visserie. Remplacement recommandé selon le constructeur.",
       "image": "images/products/kit-distribution.jpg"
     },
     {
@@ -133,7 +133,7 @@
       "price": 134,
       "stock": 5,
       "description": "Kit d'embrayage complet : disque, mécanisme et butée. Centrage du disque à faire lors du montage.",
-      "image": "images/placeholder.svg"
+      "image": "images/products/kit-embrayage.jpg"
     }
   ]
 }

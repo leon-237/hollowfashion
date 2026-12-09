@@ -7,8 +7,6 @@ const bankRows = (wise) => [
   ['Titulaire', wise.accountHolder],
   ['IBAN', wise.iban],
   ['BIC / SWIFT', wise.bic],
-  ['Numéro de compte', wise.accountNumber],
-  ['Sort code', wise.sortCode],
 ];
 
 const copyButton = (value) => `<button class="secondary small copy" data-copy="${escapeHtml(value)}">Copier</button>`;
