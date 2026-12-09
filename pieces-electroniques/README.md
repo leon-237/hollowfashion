@@ -1,4 +1,4 @@
-# AutoPièces — boutique de pièces de rechange automobiles
+# Auto Exchange — boutique de pièces de rechange automobiles
 
 Boutique statique (HTML, CSS, JavaScript sans framework), publiable sur **GitHub Pages**.
 Pas de serveur ni de base de données : le catalogue vit dans un fichier JSON, le panier dans le

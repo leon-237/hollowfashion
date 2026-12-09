@@ -5,8 +5,8 @@
       "name": "Plaquettes de frein avant (jeu)",
       "category": "Freinage",
       "price": 24.9,
-      "stock": 30,
-      "description": "Jeu de plaquettes de frein avant à faible émission de poussière. Montage direct, sans modification. Vendu avec les ressorts et indicateurs d'usure.",
+      "stock": 20,
+      "description": "Jeu de plaquettes de frein avant pour un freinage progressif et silencieux. Livrées avec les témoins d’usure. Montage direct, sans modification.",
       "image": "images/products/plaquettes-frein-avant.jpg"
     },
     {
@@ -14,8 +14,8 @@
       "name": "Disque de frein avant ventilé",
       "category": "Freinage",
       "price": 39.9,
-      "stock": 16,
-      "description": "Disque de frein avant ventilé, traité anticorrosion. Vendu à l'unité. À monter avec des plaquettes neuves.",
+      "stock": 12,
+      "description": "Disque de frein avant ventilé, usiné pour une bonne dissipation thermique. À monter avec des plaquettes neuves. Vérifier la compatibilité avec votre véhicule.",
       "image": "images/products/disque-frein-avant.jpg"
     },
     {
@@ -23,8 +23,8 @@
       "name": "Filtre à huile moteur",
       "category": "Entretien",
       "price": 8.5,
-      "stock": 80,
-      "description": "Filtre à huile à cartouche, joint caoutchouc inclus. Compatible avec les vidanges standard.",
+      "stock": 30,
+      "description": "Filtre à huile à cartouche, joint caoutchouc inclus. Assure la filtration de l’huile moteur à chaque vidange.",
       "image": "images/products/filtre-huile.jpg"
     },
     {
@@ -32,17 +32,26 @@
       "name": "Filtre à air moteur",
       "category": "Entretien",
       "price": 11.9,
-      "stock": 45,
-      "description": "Filtre à air en papier plissé, haute filtration des particules fines. Remplacement sans outil.",
+      "stock": 25,
+      "description": "Filtre à air en papier plissé à haute capacité de filtration. Protège le moteur des particules fines. Remplacement sans outil.",
       "image": "images/products/filtre-air.jpg"
     },
     {
+      "slug": "filtre-habitacle",
+      "name": "Filtre d’habitacle à charbon actif",
+      "category": "Entretien",
+      "price": 12.9,
+      "stock": 18,
+      "description": "Filtre d’habitacle à charbon actif : retient les poussières et réduit les odeurs dans l’habitacle. Remplacement conseillé environ tous les 15 000 km.",
+      "image": "images/products/filtre-habitacle.jpg"
+    },
+    {
       "slug": "bougies-allumage",
-      "name": "Jeu de bougies d'allumage (4)",
+      "name": "Jeu de bougies d’allumage (4)",
       "category": "Allumage",
       "price": 18.5,
-      "stock": 60,
-      "description": "Jeu de 4 bougies à électrodes en iridium pour moteurs essence. Intervalle de remplacement prolongé.",
+      "stock": 40,
+      "description": "Jeu de 4 bougies à électrodes en iridium pour moteurs essence. Intervalle de remplacement long. Vérifier le type recommandé par le constructeur.",
       "image": "images/products/bougies-allumage.jpg"
     },
     {
@@ -50,8 +59,8 @@
       "name": "Batterie 12 V 70 Ah",
       "category": "Électricité",
       "price": 79.9,
-      "stock": 12,
-      "description": "Batterie plomb-calcium 12 V, 70 Ah, 640 A, sans entretien. Livrée chargée, garantie 24 mois.",
+      "stock": 10,
+      "description": "Batterie plomb-calcium 12 V, 70 Ah, 640 A, sans entretien. Vérifier les dimensions et la polarité avant achat.",
       "image": "images/products/batterie-12v-60ah.jpg"
     },
     {
@@ -59,17 +68,17 @@
       "name": "Alternateur reconditionné",
       "category": "Électricité",
       "price": 129,
-      "stock": 6,
-      "description": "Alternateur reconditionné, 14 V / 90 A. Testé sur banc avant expédition. Échange standard, retour de l'ancienne pièce demandé.",
+      "stock": 4,
+      "description": "Alternateur reconditionné 14 V / 90 A, contrôlé avant expédition. Vérifier la référence constructeur avant commande.",
       "image": "images/products/alternateur.jpg"
     },
     {
       "slug": "demarreur",
-      "name": "Démarreur",
+      "name": "Démarreur 12 V 1,4 kW",
       "category": "Électricité",
       "price": 99,
-      "stock": 5,
-      "description": "Démarreur 12 V, 1,4 kW, pignon à engrènement. Échange standard, reprise de l'ancienne pièce demandée.",
+      "stock": 6,
+      "description": "Démarreur 12 V, 1,4 kW, à pignon à engrènement. Vérifier la référence constructeur avant commande.",
       "image": "images/products/demarreur.jpg"
     },
     {
@@ -77,35 +86,89 @@
       "name": "Amortisseur avant (unité)",
       "category": "Suspension",
       "price": 49.9,
-      "stock": 20,
-      "description": "Amortisseur avant à gaz, vendu à l’unité. Monté d’origine, réglage d’origine conservé. Photo : paire d’amortisseurs.",
+      "stock": 8,
+      "description": "Amortisseur avant à gaz, vendu à l’unité, avec tige chromée et soufflet de protection. Vérifier la compatibilité avec votre véhicule.",
       "image": "images/products/amortisseur-avant.jpg"
     },
     {
+      "slug": "rotule-suspension",
+      "name": "Rotule de suspension inférieure",
+      "category": "Suspension",
+      "price": 22.9,
+      "stock": 8,
+      "description": "Rotule de suspension inférieure avec soufflet de protection. Assure la liaison entre le train et la roue. Préciser le côté lors de la commande.",
+      "image": "images/products/rotule-suspension.jpg"
+    },
+    {
+      "slug": "bras-suspension",
+      "name": "Bras de suspension inférieur",
+      "category": "Suspension",
+      "price": 79,
+      "stock": 3,
+      "description": "Bras de suspension inférieur en acier, avec silent-blocs et rotule. Côté gauche ou droit à préciser lors de la commande.",
+      "image": "images/products/bras-suspension.jpg"
+    },
+    {
+      "slug": "biellette-stabilisatrice",
+      "name": "Biellette de barre stabilisatrice (unité)",
+      "category": "Suspension",
+      "price": 16.9,
+      "stock": 14,
+      "description": "Biellette de barre stabilisatrice avec rotules et écrous. Limite le roulis en virage. Vendue à l’unité.",
+      "image": "images/products/biellette-stabilisatrice.jpg"
+    },
+    {
+      "slug": "roulement-moyeu",
+      "name": "Moyeu de roue avant avec roulement",
+      "category": "Roulements",
+      "price": 54.9,
+      "stock": 6,
+      "description": "Moyeu de roue avant avec roulement intégré et connecteur de capteur ABS. Vérifier la référence constructeur avant commande.",
+      "image": "images/products/moyeu-roulement-roue.jpg"
+    },
+    {
       "slug": "kit-distribution",
-      "name": "Kit de distribution (courroie et galets)",
+      "name": "Kit de distribution (courroie, pompe à eau, galets)",
       "category": "Moteur",
       "price": 64.9,
-      "stock": 14,
-      "description": "Kit de distribution complet : courroie crantée, pompe à eau, galet tendeur et galet enrouleur, avec visserie. Remplacement recommandé selon le constructeur.",
+      "stock": 7,
+      "description": "Kit de distribution complet : courroie crantée, pompe à eau, galet tendeur et galet enrouleur, avec visserie. Remplacement selon les préconisations du constructeur.",
       "image": "images/products/kit-distribution.jpg"
+    },
+    {
+      "slug": "sonde-lambda",
+      "name": "Sonde lambda amont",
+      "category": "Moteur",
+      "price": 38.9,
+      "stock": 10,
+      "description": "Sonde lambda avec connecteur. Assure le contrôle du mélange air-carburant. Vérifier la position (amont ou aval) avant commande.",
+      "image": "images/products/sonde-lambda.jpg"
     },
     {
       "slug": "radiateur",
       "name": "Radiateur de refroidissement",
       "category": "Refroidissement",
       "price": 92,
-      "stock": 4,
-      "description": "Radiateur de refroidissement en aluminium, avec bouchon. Vérifiez la compatibilité avec votre véhicule avant commande.",
+      "stock": 5,
+      "description": "Radiateur de refroidissement en aluminium. Vérifier les raccords et la compatibilité avant montage. Vidanger le circuit lors du remplacement.",
       "image": "images/products/radiateur.jpg"
     },
     {
+      "slug": "filtre-carburant",
+      "name": "Filtre à carburant",
+      "category": "Entretien",
+      "price": 14.5,
+      "stock": 15,
+      "description": "Filtre à carburant avec raccords cannelés. Protège l’injection des impuretés. Respecter le sens de circulation indiqué par la flèche.",
+      "image": "images/products/filtre-carburant.jpg"
+    },
+    {
       "slug": "essuie-glace",
-      "name": "Balais d'essuie-glace (paire)",
+      "name": "Balais d’essuie-glace (paire)",
       "category": "Visibilité",
       "price": 16.9,
-      "stock": 70,
-      "description": "Paire de balais d'essuie-glace plats, sans armature visible. Adaptateurs inclus pour la plupart des bras.",
+      "stock": 30,
+      "description": "Paire de balais d’essuie-glace plats, sans armature apparente. Adaptateurs inclus pour la plupart des véhicules. Vérifier les longueurs selon le modèle.",
       "image": "images/products/essuie-glace.jpg"
     },
     {
@@ -114,25 +177,25 @@
       "category": "Éclairage",
       "price": 75,
       "stock": 3,
-      "description": "Optique de phare avant, côté gauche ou droit à préciser. Sans ampoule. Réglage à faire après montage.",
+      "description": "Optique de phare avant, sans ampoule. Côté gauche ou droit à préciser lors de la commande. Réglage à effectuer après montage.",
       "image": "images/products/feu-avant.jpg"
     },
     {
       "slug": "pneu-ete-205-55-r16",
-      "name": "Pneu été 205/55 R16",
+      "name": "Pneu été 205/55 R16 91V",
       "category": "Pneumatiques",
       "price": 69.9,
-      "stock": 24,
-      "description": "Pneu été 205/55 R16 91V. Vendu à l'unité. Montage et équilibrage sur demande.",
+      "stock": 16,
+      "description": "Pneu été 205/55 R16 91V, vendu à l’unité. Montage et équilibrage sur demande.",
       "image": "images/placeholder.svg"
     },
     {
       "slug": "kit-embrayage",
-      "name": "Kit d'embrayage (disque, mécanisme, butée)",
+      "name": "Kit d’embrayage (disque, mécanisme, butée)",
       "category": "Transmission",
       "price": 134,
-      "stock": 5,
-      "description": "Kit d'embrayage complet : disque, mécanisme et butée. Centrage du disque à faire lors du montage.",
+      "stock": 4,
+      "description": "Kit d’embrayage complet : disque, mécanisme et butée. Centrage du disque à effectuer lors du montage. Vérifier la compatibilité avec la boîte de vitesses.",
       "image": "images/products/kit-embrayage.jpg"
     }
   ]

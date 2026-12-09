@@ -110,5 +110,61 @@
     "license": "Photo fournie par le propriétaire",
     "licenseUrl": "",
     "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "filtre-habitacle": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/filtre-habitacle.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "roulement-moyeu": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/moyeu-roulement-roue.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "sonde-lambda": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/sonde-lambda.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "filtre-carburant": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/filtre-carburant.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "biellette-stabilisatrice": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/biellette-stabilisatrice.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "rotule-suspension": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/rotule-suspension.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "bras-suspension": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/bras-suspension.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
   }
 }
