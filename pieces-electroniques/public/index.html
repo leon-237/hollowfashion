@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalogue — pièces électroniques</title>
+  <meta name="description" content="Composants, cartes de développement, capteurs et modules électroniques.">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">ElecPièces</a>
+    <nav>
+      <a href="/">Catalogue</a>
+      <a href="/cart.html" class="cart-link">Panier <span id="cart-count" class="cart-badge"></span></a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <div>
+        <h1>Pièces électroniques</h1>
+        <p class="muted">Composants, cartes de développement, capteurs et modules. Paiement sécurisé par virement.</p>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Rechercher : ESP32, LED, capteur…" aria-label="Rechercher">
+      <select id="category" aria-label="Catégorie">
+        <option value="">Toutes les catégories</option>
+      </select>
+    </div>
+
+    <div id="grid" class="grid" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <span id="footer-text"></span>
+  </footer>
+
+  <script type="module" src="/js/catalog.js"></script>
+</body>
+</html>

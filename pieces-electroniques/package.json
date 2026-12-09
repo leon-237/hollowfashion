@@ -1,0 +1,19 @@
+{
+  "name": "pieces-electroniques",
+  "version": "1.0.0",
+  "description": "Boutique en ligne de pièces électroniques : catalogue, panier, commandes et paiement par virement Wise.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "images": "node scripts/generate-images.js",
+    "check": "node --check server.js && node --check src/*.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(120 120) rotate(-12)">
+        <line x1="-100" y1="0" x2="-55" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="55" y1="0" x2="100" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <rect x="-55" y="-15" width="110" height="30" rx="14" fill="#e6c99a"/>
+        <rect x="-37" y="-15" width="10" height="30" fill="#8b4513"/><rect x="-18" y="-15" width="10" height="30" fill="#000"/><rect x="1" y="-15" width="10" height="30" fill="#ff0000"/><rect x="20" y="-15" width="10" height="30" fill="#c9a227"/>
+      </g><g transform="translate(260 100) rotate(8)">
+        <line x1="-100" y1="0" x2="-55" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="55" y1="0" x2="100" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <rect x="-55" y="-15" width="110" height="30" rx="14" fill="#e6c99a"/>
+        <rect x="-37" y="-15" width="10" height="30" fill="#ffa500"/><rect x="-18" y="-15" width="10" height="30" fill="#ffa500"/><rect x="1" y="-15" width="10" height="30" fill="#ff0000"/><rect x="20" y="-15" width="10" height="30" fill="#c9a227"/>
+      </g><g transform="translate(200 170) rotate(-4)">
+        <line x1="-100" y1="0" x2="-55" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="55" y1="0" x2="100" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <rect x="-55" y="-15" width="110" height="30" rx="14" fill="#e6c99a"/>
+        <rect x="-37" y="-15" width="10" height="30" fill="#008000"/><rect x="-18" y="-15" width="10" height="30" fill="#0000ff"/><rect x="1" y="-15" width="10" height="30" fill="#8b4513"/><rect x="20" y="-15" width="10" height="30" fill="#c9a227"/>
+      </g><g transform="translate(150 220) rotate(14)">
+        <line x1="-100" y1="0" x2="-55" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="55" y1="0" x2="100" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <rect x="-55" y="-15" width="110" height="30" rx="14" fill="#e6c99a"/>
+        <rect x="-37" y="-15" width="10" height="30" fill="#ff0000"/><rect x="-18" y="-15" width="10" height="30" fill="#ff0000"/><rect x="1" y="-15" width="10" height="30" fill="#000"/><rect x="20" y="-15" width="10" height="30" fill="#c9a227"/>
+      </g><g transform="translate(280 215) rotate(-18)">
+        <line x1="-100" y1="0" x2="-55" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="55" y1="0" x2="100" y2="0" stroke="#9aa3ad" stroke-width="4"/>
+        <rect x="-55" y="-15" width="110" height="30" rx="14" fill="#e6c99a"/>
+        <rect x="-37" y="-15" width="10" height="30" fill="#ffff00"/><rect x="-18" y="-15" width="10" height="30" fill="#800080"/><rect x="1" y="-15" width="10" height="30" fill="#ffa500"/><rect x="20" y="-15" width="10" height="30" fill="#c9a227"/>
+      </g>
+</svg>

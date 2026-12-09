@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+  <ellipse cx="200" cy="232" rx="105" ry="8" fill="#000" opacity=".12"/>
+  <rect x="100" y="90" width="200" height="130" rx="8" fill="#1d4ed8"/>
+  <rect x="128" y="112" width="144" height="46" rx="4" fill="#f8fafc"/>
+  <text x="200" y="141" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">5V 10A</text>
+  <circle cx="200" cy="182" r="12" fill="#60a5fa"/>
+  <rect x="114" y="218" width="12" height="18" fill="#9aa3ad"/><rect x="144" y="218" width="12" height="18" fill="#9aa3ad"/><rect x="174" y="218" width="12" height="18" fill="#9aa3ad"/><rect x="204" y="218" width="12" height="18" fill="#9aa3ad"/><rect x="234" y="218" width="12" height="18" fill="#9aa3ad"/><rect x="264" y="218" width="12" height="18" fill="#9aa3ad"/>
+</svg>

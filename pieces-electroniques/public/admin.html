@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Back-office</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">ElecPièces</a>
+    <nav><a href="/">Voir le site</a></nav>
+  </header>
+
+  <main>
+    <h1>Back-office</h1>
+    <div class="admin-tabs">
+      <button class="secondary active" data-tab="orders">Commandes</button>
+      <button class="secondary" data-tab="products">Produits</button>
+    </div>
+
+    <section id="tab-orders">
+      <div class="toolbar wrap">
+        <select id="order-filter" aria-label="Filtrer par statut" style="max-width:240px">
+          <option value="">Toutes les commandes</option>
+          <option value="pending_payment">En attente de paiement</option>
+          <option value="paid">Payées</option>
+          <option value="shipped">Expédiées</option>
+          <option value="cancelled">Annulées</option>
+        </select>
+        <button id="reconcile" class="secondary">Rapprocher les virements Wise</button>
+        <span id="reconcile-note" class="hint"></span>
+      </div>
+      <div id="orders"></div>
+    </section>
+
+    <section id="tab-products" hidden>
+      <div class="toolbar">
+        <button id="new-product">+ Nouveau produit</button>
+      </div>
+      <div id="products"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <form id="product-form" class="modal">
+      <h2 id="modal-title">Produit</h2>
+      <div class="grid-2">
+        <label>Nom
+          <input name="name" required>
+        </label>
+        <label>Catégorie
+          <input name="category" list="categories" required>
+          <datalist id="categories"></datalist>
+        </label>
+        <label>Prix (£)
+          <input name="price" inputmode="decimal" required placeholder="6.90">
+        </label>
+        <label>Stock
+          <input name="stock" type="number" min="0" step="1" required>
+        </label>
+      </div>
+      <label>Description
+        <textarea name="description"></textarea>
+      </label>
+      <label>Photo (JPEG, PNG ou WebP, 3 Mo max)
+        <input name="photo" type="file" accept="image/jpeg,image/png,image/webp">
+      </label>
+      <img id="photo-preview" alt="" style="max-height:160px;border-radius:8px;display:none;margin-bottom:.6rem">
+      <label style="display:flex;gap:.5rem;align-items:center">
+        <input name="active" type="checkbox" style="width:auto"> Visible sur le site
+      </label>
+      <div id="modal-error"></div>
+      <div class="modal-actions">
+        <button type="button" class="secondary" id="modal-cancel">Annuler</button>
+        <button type="submit">Enregistrer</button>
+      </div>
+    </form>
+  </div>
+
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>

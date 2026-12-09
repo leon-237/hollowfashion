@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panier et commande</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">ElecPièces</a>
+    <nav>
+      <a href="/">Catalogue</a>
+      <a href="/cart.html" class="cart-link">Panier <span id="cart-count" class="cart-badge"></span></a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Panier</h1>
+    <div class="layout">
+      <section class="panel" id="cart-panel">
+        <div id="cart-lines"></div>
+        <div id="totals" class="totals"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Vos coordonnées</h2>
+        <form id="checkout" novalidate>
+          <label>Nom complet
+            <input name="name" autocomplete="name" required>
+          </label>
+          <div class="grid-2">
+            <label>E-mail
+              <input name="email" type="email" autocomplete="email" required>
+            </label>
+            <label>Téléphone
+              <input name="phone" type="tel" autocomplete="tel" required>
+            </label>
+          </div>
+
+          <h2 style="margin-top:1rem">Livraison</h2>
+          <div id="shipping-options"></div>
+
+          <div id="address-fields">
+            <label>Adresse
+              <input name="address" autocomplete="street-address">
+            </label>
+            <div class="grid-2">
+              <label>Ville
+                <input name="city" autocomplete="address-level2">
+              </label>
+              <label>Code postal
+                <input name="postcode" autocomplete="postal-code">
+              </label>
+            </div>
+          </div>
+
+          <h2 style="margin-top:1rem">Paiement</h2>
+          <div id="payment-options"></div>
+
+          <div id="form-error"></div>
+          <button type="submit" id="submit" style="width:100%;justify-content:center;margin-top:.5rem">Valider la commande</button>
+          <p class="hint">Votre commande est enregistrée immédiatement. Elle sera confirmée à réception de votre virement.</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="/js/cart.js"></script>
+</body>
+</html>

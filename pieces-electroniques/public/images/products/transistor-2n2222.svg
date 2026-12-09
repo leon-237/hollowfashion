@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g transform="translate(140 150)">
+        <line x1="-14" y1="30" x2="-14" y2="78" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="0" y1="30" x2="0" y2="84" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="14" y1="30" x2="14" y2="78" stroke="#9aa3ad" stroke-width="4"/>
+        <path d="M-30 30 L-30 -6 A30 30 0 0 1 30 -6 L30 30 Z" fill="#1f2937"/>
+        <text y="8" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#e5e7eb">2N2222</text>
+      </g><g transform="translate(200 130)">
+        <line x1="-14" y1="30" x2="-14" y2="78" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="0" y1="30" x2="0" y2="84" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="14" y1="30" x2="14" y2="78" stroke="#9aa3ad" stroke-width="4"/>
+        <path d="M-30 30 L-30 -6 A30 30 0 0 1 30 -6 L30 30 Z" fill="#1f2937"/>
+        <text y="8" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#e5e7eb">2N2222</text>
+      </g><g transform="translate(260 155)">
+        <line x1="-14" y1="30" x2="-14" y2="78" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="0" y1="30" x2="0" y2="84" stroke="#9aa3ad" stroke-width="4"/>
+        <line x1="14" y1="30" x2="14" y2="78" stroke="#9aa3ad" stroke-width="4"/>
+        <path d="M-30 30 L-30 -6 A30 30 0 0 1 30 -6 L30 30 Z" fill="#1f2937"/>
+        <text y="8" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#e5e7eb">2N2222</text>
+      </g>
+</svg>
