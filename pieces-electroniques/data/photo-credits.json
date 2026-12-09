@@ -1,122 +1,82 @@
 {
-  "kit-resistances-600": {
-    "title": "File:3 Resistors.jpg",
-    "file": "images/products/kit-resistances-600.jpg",
-    "author": "Afrank99",
-    "license": "CC BY-SA 2.5",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:3_Resistors.jpg"
-  },
-  "condensateurs-ceramique-100nf": {
-    "title": "File:100 nF Capacitor.jpg",
-    "file": "images/products/condensateurs-ceramique-100nf.jpg",
-    "author": "oomlout",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:100_nF_Capacitor.jpg"
-  },
-  "led-5mm-rouge": {
-    "title": "File:5 mm Red LED (on).jpg",
-    "file": "images/products/led-5mm-rouge.jpg",
-    "author": "oomlout",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:5_mm_Red_LED_(on).jpg"
-  },
-  "transistor-2n2222": {
-    "title": "File:BC547 Transistor - 01.jpg",
-    "file": "images/products/transistor-2n2222.jpg",
-    "author": "Suyash Dwivedi",
+  "filtre-huile": {
+    "title": "File:Bosch Oil Filter.JPG",
+    "file": "images/products/filtre-huile.jpg",
+    "author": "Schumi4ever",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:BC547_Transistor_-_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bosch_Oil_Filter.JPG"
   },
-  "arduino-uno-r3-compatible": {
-    "title": "File:Arduino Uno - R3.jpg",
-    "file": "images/products/arduino-uno-r3-compatible.jpg",
-    "author": "SparkFun Electronics from Boulder, USA",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg"
+  "filtre-air": {
+    "title": "File:Ram air cleaner.jpg",
+    "file": "images/products/filtre-air.jpg",
+    "author": "Enginedesigner",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Ram_air_cleaner.jpg"
   },
-  "esp32-devkit-v1": {
-    "title": "File:Espressif ESP-WROOM-32 Wi-Fi & Bluetooth Module.jpg",
-    "file": "images/products/esp32-devkit-v1.jpg",
-    "author": "Brian Krent",
+  "bougies-allumage": {
+    "title": "File:Spark plug 2.jpg",
+    "file": "images/products/bougies-allumage.jpg",
+    "author": "ProjectManhattan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spark_plug_2.jpg"
+  },
+  "batterie-12v-60ah": {
+    "title": "File:Remy charg-o-matic car battery.jpg",
+    "file": "images/products/batterie-12v-60ah.jpg",
+    "author": "The ed17",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Espressif_ESP-WROOM-32_Wi-Fi_%26_Bluetooth_Module.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Remy_charg-o-matic_car_battery.jpg"
   },
-  "raspberry-pi-pico": {
-    "title": "File:Raspberry Pi Pico WH top and bottom with soldered pins.jpg",
-    "file": "images/products/raspberry-pi-pico.jpg",
-    "author": "Spageektti",
+  "alternateur": {
+    "title": "File:Automotive alternator.jpg",
+    "file": "images/products/alternateur.jpg",
+    "author": "Pentti Immonen",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Automotive_alternator.jpg"
+  },
+  "demarreur": {
+    "title": "File:Automobile starter.JPG",
+    "file": "images/products/demarreur.jpg",
+    "author": "Willdre 00:20, 8 February 2007 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Automobile_starter.JPG"
+  },
+  "kit-distribution": {
+    "title": "File:02010 Belt drives market in Poland Gates.JPG",
+    "file": "images/products/kit-distribution.jpg",
+    "author": "Silar",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Pico_WH_top_and_bottom_with_soldered_pins.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:02010_Belt_drives_market_in_Poland_Gates.JPG"
   },
-  "dht22-temperature-humidite": {
-    "title": "File:DHT22 digital temperature and humidity sensor module pcb.jpg",
-    "file": "images/products/dht22-temperature-humidite.jpg",
-    "author": "Suyash Dwivedi",
+  "essuie-glace": {
+    "title": "File:Used Michelin 8019 windshield wiper blade tip.jpg",
+    "file": "images/products/essuie-glace.jpg",
+    "author": "Jacek Rużyczka",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:DHT22_digital_temperature_and_humidity_sensor_module_pcb.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Used_Michelin_8019_windshield_wiper_blade_tip.jpg"
   },
-  "relais-5v-1-canal": {
-    "title": "File:SRD-05VDC-SL-C 5V one-channel relay module.jpg",
-    "file": "images/products/relais-5v-1-canal.jpg",
-    "author": "Suyash Dwivedi",
+  "feu-avant": {
+    "title": "File:Headlight of a Soviet car.jpg",
+    "file": "images/products/feu-avant.jpg",
+    "author": "Dmitry Makeev",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:SRD-05VDC-SL-C_5V_one-channel_relay_module.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Headlight_of_a_Soviet_car.jpg"
   },
-  "servo-sg90": {
-    "title": "File:Tower Pro SG90 micro servo motor.jpg",
-    "file": "images/products/servo-sg90.jpg",
-    "author": "Suyash Dwivedi",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Tower_Pro_SG90_micro_servo_motor.jpg"
-  },
-  "breadboard-830-points": {
-    "title": "File:400 points breadboard.jpg",
-    "file": "images/products/breadboard-830-points.jpg",
-    "author": "oomlout",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:400_points_breadboard.jpg"
-  },
-  "hc-05-bluetooth": {
-    "title": "File:Arduino Bluetooth HC05 Interface Sketch.png",
-    "file": "images/products/hc-05-bluetooth.png",
-    "author": "Mahendra Raisinghani",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Arduino_Bluetooth_HC05_Interface_Sketch.png"
-  },
-  "alimentation-5v-2a": {
-    "title": "File:Universallagegerät USB IMG 0524.JPG",
-    "file": "images/products/alimentation-5v-2a.jpg",
-    "author": "Hans Haase",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Universallageger%C3%A4t_USB_IMG_0524.JPG"
-  },
-  "hc-sr04-ultrasons": {
-    "title": "File:SparkFun HC-SR04 Ultrasonic-Sensor 13959-01a.jpg",
-    "file": "images/products/hc-sr04-ultrasons.jpg",
-    "author": "SparkFun",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:SparkFun_HC-SR04_Ultrasonic-Sensor_13959-01a.jpg"
-  },
-  "oled-096-i2c": {
-    "title": "File:MicroSD card connected to Arduino nano with OLED display.jpg",
-    "file": "images/products/oled-096-i2c.jpg",
-    "author": "Turbospok",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:MicroSD_card_connected_to_Arduino_nano_with_OLED_display.jpg"
+  "radiateur": {
+    "title": "File:Honeycomb radiator tubes.jpg",
+    "file": "images/products/radiateur.jpg",
+    "author": "Rankin Kennedy C.E.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Honeycomb_radiator_tubes.jpg"
   }
 }

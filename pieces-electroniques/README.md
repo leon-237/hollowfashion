@@ -1,4 +1,4 @@
-# ElecPièces — boutique de pièces électroniques
+# AutoPièces — boutique de pièces de rechange automobiles
 
 Boutique statique (HTML, CSS, JavaScript sans framework), publiable sur **GitHub Pages**.
 Pas de serveur ni de base de données : le catalogue vit dans un fichier JSON, le panier dans le
@@ -27,11 +27,11 @@ scripts/fetch-photos.mjs  récupère des photos libres de droits sur Wikimedia C
 Éditez `data/products.json` (directement sur GitHub, bouton crayon) :
 
 ```json
-{ "slug": "led-5mm-rouge", "name": "LED 5 mm rouge (lot de 20)", "category": "Optoélectronique",
-  "price": 2.2, "stock": 200, "description": "…", "image": "images/products/led-5mm-rouge.jpg" }
+{ "slug": "filtre-huile", "name": "Filtre à huile moteur", "category": "Entretien",
+  "price": 8.5, "stock": 80, "description": "…", "image": "images/products/filtre-huile.jpg" }
 ```
 
-- `price` est en unités principales (2.2 = 2,20 £).
+- `price` est en unités principales (8.5 = 8,50 £).
 - `slug` doit rester unique : c'est l'identifiant utilisé par le panier.
 - `stock` est indicatif : le site n'empêche pas une commande au-delà du stock. Vérifiez à réception de l'e-mail.
 - Pour remplacer une photo, déposez le fichier dans `images/products/` et mettez son chemin dans `image`.
@@ -68,6 +68,11 @@ node scripts/fetch-photos.mjs <slug>     # un seul produit
 
 Vérifiez toujours qu'une photo montre bien le produit vendu : Wikimedia donne des équivalents,
 pas forcément le modèle exact. Une photo de votre propre produit est préférable.
+
+Les pièces sans photo réelle libre de droits (plaquettes de frein, disque de frein, amortisseur,
+kit d'embrayage, pneu) affichent le visuel `images/placeholder.svg` « Photo à venir ». Pour les
+ajouter : déposez votre photo dans `images/products/`, puis mettez son chemin dans `image` de
+`data/products.json` et ajoutez l'auteur et la licence dans `data/photo-credits.json`.
 
 ## Publier sur GitHub Pages
 

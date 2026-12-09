@@ -13,21 +13,21 @@ const credits = fs.existsSync(creditsFile) ? JSON.parse(fs.readFileSync(creditsF
 
 // Requêtes en anglais (Wikimedia Commons est en anglais). `file` force un fichier précis si besoin.
 const queries = {
-  'kit-resistances-600': 'electronic resistors',
-  'condensateurs-ceramique-100nf': 'ceramic capacitor 100nF',
-  'led-5mm-rouge': 'red 5 mm LED diode',
-  'transistor-2n2222': 'BC547 transistor',
-  'arduino-uno-r3-compatible': 'Arduino Uno R3 board',
-  'esp32-devkit-v1': 'ESP32 DevKit board',
-  'raspberry-pi-pico': 'Raspberry Pi Pico board',
-  'dht22-temperature-humidite': 'DHT22 sensor module',
-  'relais-5v-1-canal': 'relay module 5V',
-  'oled-096-i2c': 'OLED 128x64 display module',
-  'servo-sg90': 'SG90 micro servo',
-  'breadboard-830-points': 'breadboard',
-  'hc-05-bluetooth': 'HC-05 Bluetooth module',
-  'alimentation-5v-2a': '5V 2A power adapter',
-  'hc-sr04-ultrasons': 'HC-SR04 ultrasonic sensor',
+  'plaquettes-frein-avant': 'brake pads',
+  'disque-frein-avant': 'brake disc rotor',
+  'filtre-huile': 'oil filter car',
+  'filtre-air': 'air filter car engine',
+  'bougies-allumage': 'spark plugs',
+  'batterie-12v-60ah': 'car battery',
+  'alternateur': 'alternator car',
+  'demarreur': 'starter motor',
+  'amortisseur-avant': 'shock absorber car',
+  'kit-distribution': 'timing belt',
+  'radiateur': 'car radiator',
+  'essuie-glace': 'windshield wiper blade',
+  'feu-avant': 'car headlight',
+  'pneu-ete-205-55-r16': 'car tire',
+  'kit-embrayage': 'clutch disc',
 };
 
 const UA = 'ElecPieces-catalogue-script/1.0 (static shop; photo fetch)';
@@ -42,6 +42,16 @@ const curl = (args, retries = 15) => {
     }
   }
 };
+// Fichiers choisis à la main quand la recherche automatique donne des résultats hors sujet.
+// Pour les pièces absentes de cette liste et sans bonne photo libre, la boutique affiche « Photo à venir ».
+const pinnedFiles = {
+  'alternateur': 'File:Automotive alternator.jpg',
+  'essuie-glace': 'File:Used Michelin 8019 windshield wiper blade tip.jpg',
+  'radiateur': 'File:Honeycomb radiator tubes.jpg',
+};
+// Pièces pour lesquelles aucune photo libre fiable n'a été trouvée : pas de recherche automatique.
+const noPhoto = new Set(['plaquettes-frein-avant', 'disque-frein-avant', 'amortisseur-avant', 'kit-embrayage', 'pneu-ete-205-55-r16']);
+
 const curlJson = (url) => {
   sleep(1500); // limite de débit Wikimedia
   return JSON.parse(curl([url]));
@@ -58,6 +68,12 @@ const search = (q) => {
   return Object.values(data.query?.pages || {}).sort((a, b) => a.index - b.index);
 };
 
+const byTitle = (title) => {
+  const params = new URLSearchParams({ action: 'query', titles: title, prop: 'imageinfo', iiprop: 'url|extmetadata|size|mime', iiurlwidth: '800', format: 'json' });
+  const data = curlJson(`https://commons.wikimedia.org/w/api.php?${params}`);
+  return Object.values(data.query?.pages || {});
+};
+
 const usedTitles = new Set(Object.values(credits).map((c) => c.title));
 const only = process.argv[2];
 
@@ -65,14 +81,15 @@ for (const product of products) {
   if (only && product.slug !== only) continue;
   const q = queries[product.slug];
   if (!q) { console.warn(`• ${product.slug} : pas de requête définie`); continue; }
+  if (noPhoto.has(product.slug)) { delete credits[product.slug]; console.log(`• ${product.slug} : pas de photo fiable, « Photo à venir »`); continue; }
   try {
-  const candidates = search(q);
-  const pick = candidates.find((page) => {
+  const candidates = pinnedFiles[product.slug] ? byTitle(pinnedFiles[product.slug]) : search(q);
+  const pick = (pinnedFiles[product.slug] ? candidates : candidates).find((page) => {
     const info = page.imageinfo?.[0];
     if (!info || !['image/jpeg', 'image/png'].includes(info.mime)) return false;
-    if (info.width < 500 || info.height < 400) return false;
+    if (!pinnedFiles[product.slug] && (info.width < 500 || info.height < 400)) return false;
     if (!freeLicense(info.extmetadata?.LicenseShortName?.value)) return false;
-    return !usedTitles.has(page.title);
+    return pinnedFiles[product.slug] ? true : !usedTitles.has(page.title);
   });
   if (!pick) { console.warn(`• ${product.slug} : aucune photo libre trouvée pour « ${q} »`); continue; }
 

@@ -5,7 +5,7 @@ async function init() {
   const [products, credits] = await Promise.all([loadProducts(), loadCredits()]);
   const rows = products.map((p) => {
     const c = credits[p.slug];
-    if (!c) return `<tr><td>${escapeHtml(p.name)}</td><td colspan="3" class="muted">Illustration de la boutique</td></tr>`;
+    if (!c) return `<tr><td>${escapeHtml(p.name)}</td><td colspan="3" class="muted">Photo à venir</td></tr>`;
     const license = c.licenseUrl
       ? `<a href="${escapeHtml(c.licenseUrl)}" target="_blank" rel="noopener">${escapeHtml(c.license)}</a>`
       : escapeHtml(c.license);
