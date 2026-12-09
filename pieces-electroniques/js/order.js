@@ -1,4 +1,4 @@
-import { loadConfig, money, renderHeader, escapeHtml, toast, getOrder } from './common.js';
+import { loadConfig, money, renderHeader, escapeHtml, toast, getOrder, languageReady } from './common.js';
 import { t, localeFor } from './i18n.js';
 
 const root = document.getElementById('order');
@@ -92,6 +92,7 @@ root.addEventListener('click', async (event) => {
 });
 
 async function init() {
+  await languageReady;
   const config = await loadConfig();
   renderHeader(config);
   const order = ref ? getOrder(ref) : null;

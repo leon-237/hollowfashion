@@ -1,0 +1,186 @@
+{
+ "ui": {
+  "nav.catalogue": "Catalogue",
+  "nav.cart": "Panier",
+  "lang.label": "Langue",
+  "footer.credits": "Crédits photos",
+  "footer.rights": "Tous droits réservés.",
+  "index.title": "Catalogue — pièces auto",
+  "index.metaDescription": "Pièces de rechange automobiles : freinage, filtration, allumage, électricité et plus.",
+  "index.h1": "Pièces de rechange auto",
+  "index.tagline": "Pièces de rechange pour véhicules particuliers. Paiement par virement bancaire avec référence de commande.",
+  "index.search": "Rechercher : plaquettes, batterie, alternateur…",
+  "index.searchLabel": "Rechercher",
+  "index.allCategories": "Toutes les catégories",
+  "index.categoryLabel": "Catégorie",
+  "index.empty": "Aucun produit ne correspond à votre recherche.",
+  "index.loadError": "Impossible de charger le catalogue ({msg}).",
+  "card.add": "Ajouter",
+  "card.toast": "« {name} » ajouté au panier",
+  "card.article": "Article",
+  "card.perUnit": "l'unité",
+  "card.noPhoto": "Photo à venir",
+  "stock.out": "Rupture de stock",
+  "stock.low": "Plus que {n} en stock",
+  "stock.ok": "En stock",
+  "cart.title": "Panier",
+  "cart.docTitle": "Panier et commande",
+  "cart.docPrefix": "Panier",
+  "cart.empty": "Votre panier est vide.",
+  "cart.browse": "Voir le catalogue",
+  "cart.loadError": "Impossible de charger le panier ({msg}).",
+  "cart.decrease": "Diminuer",
+  "cart.increase": "Augmenter",
+  "cart.quantity": "Quantité",
+  "cart.remove": "Retirer",
+  "cart.subtotal": "Sous-total",
+  "cart.shipping": "Livraison",
+  "cart.free": "Offerte / retrait",
+  "cart.total": "Total",
+  "cart.contact": "Vos coordonnées",
+  "cart.name": "Nom complet",
+  "cart.email": "E-mail",
+  "cart.phone": "Téléphone",
+  "cart.deliveryTitle": "Livraison",
+  "cart.delivery": "Livraison à domicile",
+  "cart.freeOver": "Offerte dès {min} d'achat, sinon {price}",
+  "cart.pickup": "Retrait",
+  "cart.pickupNote": "Gratuit, sur rendez-vous après confirmation",
+  "cart.address": "Adresse",
+  "cart.city": "Ville",
+  "cart.postcode": "Code postal",
+  "cart.paymentTitle": "Paiement",
+  "cart.bankTransfer": "Virement bancaire",
+  "cart.bankNote": "Vous recevez les coordonnées et une référence de commande à indiquer dans le libellé. La commande est confirmée à réception du virement.",
+  "cart.submit": "Valider la commande",
+  "cart.hint": "Votre commande est enregistrée sur cet appareil. Envoyez-la ensuite par e-mail à la boutique depuis la page suivante.",
+  "err.name": "Le nom est obligatoire.",
+  "err.email": "Adresse e-mail invalide.",
+  "err.phone": "Numéro de téléphone invalide.",
+  "err.address": "L'adresse de livraison est incomplète.",
+  "order.title": "Ma commande",
+  "order.heading": "Commande {ref}",
+  "order.notFound": "Commande {ref} introuvable sur cet appareil. Si vous l'avez passée depuis un autre appareil, contactez la boutique avec votre référence.",
+  "order.error": "Erreur : {msg}",
+  "order.status": "En attente de paiement",
+  "order.placedOn": "Passée le {date}",
+  "order.step1": "1. Envoyez votre commande à la boutique",
+  "order.step1Text": "Cliquez sur le bouton ci-dessous pour envoyer la commande par e-mail. Si rien ne s'ouvre, écrivez à {email} en indiquant la référence.",
+  "order.sendEmail": "Envoyer la commande par e-mail",
+  "order.step2": "2. Effectuez le virement",
+  "order.exactAmount": "Montant exact à virer :",
+  "order.holder": "Titulaire",
+  "order.amount": "Montant",
+  "order.copy": "Copier",
+  "order.noBank": "Les coordonnées bancaires ne sont pas encore renseignées. Contactez la boutique avant de payer.",
+  "order.refLabel": "Référence à indiquer dans le libellé du virement",
+  "order.refNotice": "Sans la référence, le virement ne peut pas être rattaché à votre commande. La commande est confirmée à réception du virement.",
+  "order.summary": "Récapitulatif",
+  "order.copied": "Copié dans le presse-papiers",
+  "order.copyFailed": "Copie impossible : sélectionnez le texte manuellement",
+  "credits.title": "Crédits photos",
+  "credits.intro": "Certaines photos sont fournies par la boutique ; les autres proviennent de Wikimedia Commons, sous leur licence libre respective.",
+  "credits.product": "Produit",
+  "credits.author": "Auteur",
+  "credits.license": "Licence",
+  "credits.source": "Source",
+  "credits.sourceLink": "Source",
+  "credits.pending": "Photo à venir",
+  "credits.ownAuthor": "Auto Exchange (photo fournie)",
+  "credits.ownLicense": "Photo fournie par la boutique",
+  "cat.Freinage": "Freinage",
+  "cat.Entretien": "Entretien",
+  "cat.Allumage": "Allumage",
+  "cat.Électricité": "Électricité",
+  "cat.Suspension": "Suspension",
+  "cat.Moteur": "Moteur",
+  "cat.Refroidissement": "Refroidissement",
+  "cat.Visibilité": "Visibilité",
+  "cat.Éclairage": "Éclairage",
+  "cat.Pneumatiques": "Pneumatiques",
+  "cat.Transmission": "Transmission",
+  "cat.Roulements": "Roulements"
+ },
+ "products": {
+  "plaquettes-frein-avant": {
+   "name": "Jeu de plaquettes de frein avant",
+   "description": "Jeu de plaquettes de frein : garnitures et plaques support métalliques, avec ressorts de maintien. Montage direct."
+  },
+  "disque-frein-avant": {
+   "name": "Paire de disques de frein avant ventilés",
+   "description": "Paire de disques de frein ventilés, percés et rainurés. À monter avec des plaquettes neuves."
+  },
+  "filtre-huile": {
+   "name": "Filtre à huile moteur",
+   "description": "Filtre à huile à visser, boîtier noir et joint caoutchouc. Pour les vidanges moteur courantes."
+  },
+  "filtre-air": {
+   "name": "Filtre à air moteur",
+   "description": "Filtre à air plat à panneau plissé jaune, avec cadre noir en caoutchouc. Remplacement sans outil."
+  },
+  "filtre-habitacle": {
+   "name": "Filtre d’habitacle à charbon actif",
+   "description": "Filtre d’habitacle à média gris au charbon actif, avec cadre en mousse noire. Réduit les poussières et les odeurs dans l’habitacle."
+  },
+  "bougies-allumage": {
+   "name": "Jeu de 4 bougies d’allumage",
+   "description": "Jeu de 4 bougies d’allumage à isolant blanc en céramique et électrode de masse. Pour moteurs essence."
+  },
+  "batterie-12v-60ah": {
+   "name": "Batterie 12 V 70 Ah",
+   "description": "Batterie 12 V 70 Ah, 640 A, technologie calcium sans entretien. Vérifier les dimensions et la polarité avant achat."
+  },
+  "alternateur": {
+   "name": "Alternateur",
+   "description": "Alternateur avec poulie à gorges et connecteur à trois broches. Vérifier la référence constructeur avant commande."
+  },
+  "demarreur": {
+   "name": "Démarreur",
+   "description": "Démarreur avec solénoïde et pignon à engrènement. Vérifier la référence constructeur avant commande."
+  },
+  "amortisseur-avant": {
+   "name": "Paire d’amortisseurs",
+   "description": "Paire d’amortisseurs à gaz, tige chromée et soufflet de protection noir. Vérifier le train (avant ou arrière) avant commande."
+  },
+  "rotule-suspension": {
+   "name": "Rotule de suspension",
+   "description": "Rotule de suspension avec écrou crénelé, soufflet caoutchouc et embase à deux trous de fixation. Préciser le côté lors de la commande."
+  },
+  "bras-suspension": {
+   "name": "Bras de suspension inférieur (triangle)",
+   "description": "Bras de suspension en acier forgé, avec silent-blocs aux deux extrémités et rotule au sommet. Préciser le côté lors de la commande."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Biellette de barre stabilisatrice",
+   "description": "Biellette de barre stabilisatrice avec rotules et écrous aux deux extrémités, soufflet caoutchouc. Vendue à l’unité."
+  },
+  "roulement-moyeu": {
+   "name": "Moyeu de roue avant avec roulement",
+   "description": "Moyeu de roue avec roulement intégré, 5 goujons et connecteur de capteur ABS. Vérifier la référence constructeur avant commande."
+  },
+  "kit-distribution": {
+   "name": "Kit de distribution avec pompe à eau",
+   "description": "Kit de distribution : courroie crantée, pompe à eau, galet tendeur et galet enrouleur, avec visserie. Remplacement selon les préconisations du constructeur."
+  },
+  "sonde-lambda": {
+   "name": "Sonde lambda",
+   "description": "Sonde lambda avec câble et connecteur. Vérifier la position (amont ou aval) avant commande."
+  },
+  "radiateur": {
+   "name": "Radiateur de refroidissement",
+   "description": "Radiateur en aluminium à réservoirs plastiques, avec raccords de durites et pattes de fixation. Vidanger le circuit lors du remplacement."
+  },
+  "filtre-carburant": {
+   "name": "Filtre à carburant",
+   "description": "Filtre à carburant cylindrique en métal, raccords cannelés et flèche de sens de circulation."
+  },
+  "essuie-glace": {
+   "name": "Paire de balais d’essuie-glace",
+   "description": "Paire de balais plats avec adaptateurs. Vérifier les longueurs selon le modèle."
+  },
+  "kit-embrayage": {
+   "name": "Kit d’embrayage (mécanisme, disque, butée)",
+   "description": "Kit d’embrayage complet : mécanisme, disque et butée. Vérifier la compatibilité avec la boîte de vitesses avant commande."
+  }
+ }
+}

@@ -1,4 +1,4 @@
-import { applyLanguage, localeFor } from './i18n.js';
+import { initLanguage, localeFor } from './i18n.js';
 
 // Outils partagés : chargement des données, formatage, panier (localStorage).
 const CART_KEY = 'elecpieces.cart.v1';
@@ -64,8 +64,8 @@ export function renderCartBadge() {
   if (el) el.textContent = cartCount() || '';
 }
 
-// Traduction des textes statiques et sélecteur de langue, dès le chargement de la page.
-applyLanguage();
+// Chargement de la langue du client ; les pages attendent cette promesse avant d'afficher.
+export const languageReady = initLanguage();
 
 export function renderHeader(config) {
   document.querySelectorAll('.brand').forEach((el) => { el.textContent = config.shopName; });

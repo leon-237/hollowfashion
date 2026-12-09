@@ -1,7 +1,8 @@
-import { loadConfig, loadProducts, loadCredits, renderHeader, escapeHtml } from './common.js';
+import { loadConfig, loadProducts, loadCredits, renderHeader, escapeHtml, languageReady } from './common.js';
 import { t, productText } from './i18n.js';
 
 async function init() {
+  await languageReady;
   renderHeader(await loadConfig());
   const [products, credits] = await Promise.all([loadProducts(), loadCredits()]);
   const rows = products.map((p) => {

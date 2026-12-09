@@ -1,4 +1,4 @@
-import { loadConfig, loadProducts, money, toMinor, getCart, saveCart, renderHeader, escapeHtml, makeReference, saveOrder } from './common.js';
+import { loadConfig, loadProducts, money, toMinor, getCart, saveCart, renderHeader, escapeHtml, makeReference, saveOrder, languageReady } from './common.js';
 import { t, productText } from './i18n.js';
 
 const linesEl = document.getElementById('cart-lines');
@@ -157,6 +157,7 @@ form.addEventListener('submit', (event) => {
 });
 
 async function init() {
+  await languageReady;
   config = await loadConfig();
   renderHeader(config);
   document.title = `${t('cart.docPrefix')} — ${config.shopName}`;

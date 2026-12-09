@@ -1,4 +1,4 @@
-import { loadConfig, loadProducts, money, toMinor, addToCart, toast, renderHeader, escapeHtml } from './common.js';
+import { loadConfig, loadProducts, money, toMinor, addToCart, toast, renderHeader, escapeHtml, languageReady } from './common.js';
 import { t, productText, categoryLabel } from './i18n.js';
 
 const grid = document.getElementById('grid');
@@ -57,6 +57,7 @@ search.addEventListener('input', render);
 category.addEventListener('change', render);
 
 async function init() {
+  await languageReady;
   config = await loadConfig();
   renderHeader(config);
   document.getElementById('footer-text').textContent =
