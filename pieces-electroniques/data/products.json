@@ -172,24 +172,6 @@
       "image": "images/products/essuie-glace.jpg"
     },
     {
-      "slug": "feu-avant",
-      "name": "Optique de phare avant",
-      "category": "Éclairage",
-      "price": 69.9,
-      "stock": 3,
-      "description": "Optique de phare avant, sans ampoule. Côté gauche ou droit à préciser lors de la commande. Réglage à effectuer après montage.",
-      "image": "images/placeholder.svg"
-    },
-    {
-      "slug": "pneu-ete-205-55-r16",
-      "name": "Pneu été 205/55 R16 91V",
-      "category": "Pneumatiques",
-      "price": 59.9,
-      "stock": 16,
-      "description": "Pneu été 205/55 R16 91V, vendu à l’unité. Montage et équilibrage sur demande.",
-      "image": "images/placeholder.svg"
-    },
-    {
       "slug": "kit-embrayage",
       "name": "Kit d’embrayage (mécanisme, disque, butée)",
       "category": "Transmission",
