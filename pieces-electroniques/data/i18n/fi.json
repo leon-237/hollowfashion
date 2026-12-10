@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Tuotteet", "nav.cart": "Ostoskori", "lang.label": "Kieli",
-  "footer.credits": "Kuvien tekijät", "footer.rights": "Kaikki oikeudet pidätetään.",
-  "index.title": "Tuotteet — autojen varaosat", "index.metaDescription": "Autojen varaosat: jarrut, suodattimet, sytytys, sähköt ja paljon muuta.",
-  "index.h1": "Autojen varaosat", "index.tagline": "Varaosat henkilöautoihin. Maksu pankkisiirrolla tilausnumeron kanssa.",
-  "index.search": "Hae: jarrupalat, akku, vaihtovirtageneraattori…", "index.searchLabel": "Haku", "index.allCategories": "Kaikki kategoriat", "index.categoryLabel": "Kategoria",
-  "index.empty": "Hakuasi vastaavia tuotteita ei löytynyt.", "index.loadError": "Tuotteiden lataaminen epäonnistui ({msg}).",
-  "card.add": "Lisää", "card.toast": "«{name}» lisättiin ostoskoriin", "card.article": "Tuote", "card.perUnit": "kpl", "card.noPhoto": "Kuva tulossa",
-  "stock.out": "Loppuunmyyty", "stock.low": "Vain {n} jäljellä", "stock.ok": "Varastossa",
-  "cart.title": "Ostoskori", "cart.docTitle": "Ostoskori ja tilaus", "cart.docPrefix": "Ostoskori", "cart.empty": "Ostoskorisi on tyhjä.", "cart.browse": "Selaa tuotteita", "cart.loadError": "Ostoskorin lataaminen epäonnistui ({msg}).",
-  "cart.decrease": "Vähennä", "cart.increase": "Lisää", "cart.quantity": "Määrä", "cart.remove": "Poista",
-  "cart.subtotal": "Välisumma", "cart.shipping": "Toimitus", "cart.free": "Ilmainen / nouto myymälästä", "cart.total": "Yhteensä",
-  "cart.contact": "Tietosi", "cart.name": "Koko nimi", "cart.email": "Sähköposti", "cart.phone": "Puhelin",
-  "cart.deliveryTitle": "Toimitus", "cart.delivery": "Kotiinkuljetus", "cart.freeOver": "Ilmainen yli {min}, muuten {price}",
-  "cart.pickup": "Nouto myymälästä", "cart.pickupNote": "Ilmainen, aika sovitaan vahvistuksen jälkeen",
-  "cart.address": "Osoite", "cart.city": "Kaupunki", "cart.postcode": "Postinumero",
-  "cart.paymentTitle": "Maksu", "cart.bankTransfer": "Pankkisiirto",
+  "nav.catalogue": "Tuotteet",
+  "nav.cart": "Ostoskori",
+  "lang.label": "Kieli",
+  "footer.credits": "Kuvien tekijät",
+  "footer.rights": "Kaikki oikeudet pidätetään.",
+  "index.title": "Tuotteet — autojen varaosat",
+  "index.metaDescription": "Autojen varaosat: jarrut, suodattimet, sytytys, sähköt ja paljon muuta.",
+  "index.h1": "Autojen varaosat",
+  "index.tagline": "Varaosat henkilöautoihin. Maksu pankkisiirrolla tilausnumeron kanssa.",
+  "index.search": "Hae: jarrupalat, akku, vaihtovirtageneraattori…",
+  "index.searchLabel": "Haku",
+  "index.allCategories": "Kaikki kategoriat",
+  "index.categoryLabel": "Kategoria",
+  "index.empty": "Hakuasi vastaavia tuotteita ei löytynyt.",
+  "index.loadError": "Tuotteiden lataaminen epäonnistui ({msg}).",
+  "card.add": "Lisää",
+  "card.toast": "«{name}» lisättiin ostoskoriin",
+  "card.article": "Tuote",
+  "card.perUnit": "kpl",
+  "card.noPhoto": "Kuva tulossa",
+  "stock.out": "Loppuunmyyty",
+  "stock.low": "Vain {n} jäljellä",
+  "stock.ok": "Varastossa",
+  "cart.title": "Ostoskori",
+  "cart.docTitle": "Ostoskori ja tilaus",
+  "cart.docPrefix": "Ostoskori",
+  "cart.empty": "Ostoskorisi on tyhjä.",
+  "cart.browse": "Selaa tuotteita",
+  "cart.loadError": "Ostoskorin lataaminen epäonnistui ({msg}).",
+  "cart.decrease": "Vähennä",
+  "cart.increase": "Lisää",
+  "cart.quantity": "Määrä",
+  "cart.remove": "Poista",
+  "cart.subtotal": "Välisumma",
+  "cart.shipping": "Toimitus",
+  "cart.free": "Ilmainen / nouto myymälästä",
+  "cart.total": "Yhteensä",
+  "cart.contact": "Tietosi",
+  "cart.name": "Koko nimi",
+  "cart.email": "Sähköposti",
+  "cart.phone": "Puhelin",
+  "cart.deliveryTitle": "Toimitus",
+  "cart.delivery": "Kotiinkuljetus",
+  "cart.freeOver": "Ilmainen yli {min}, muuten {price}",
+  "cart.pickup": "Nouto myymälästä",
+  "cart.pickupNote": "Ilmainen, aika sovitaan vahvistuksen jälkeen",
+  "cart.address": "Osoite",
+  "cart.city": "Kaupunki",
+  "cart.postcode": "Postinumero",
+  "cart.paymentTitle": "Maksu",
+  "cart.bankTransfer": "Pankkisiirto",
   "cart.bankNote": "Saat pankkitiedot ja tilausnumeron, joka on mainittava siirron viestikentässä. Tilaus vahvistetaan, kun maksu on saapunut.",
-  "cart.submit": "Vahvista tilaus", "cart.hint": "Tilaus tallennetaan tähän laitteeseen. Lähetä se seuraavalla sivulla myymälälle sähköpostitse.",
-  "err.name": "Nimi on pakollinen.", "err.email": "Sähköpostiosoite on virheellinen.", "err.phone": "Puhelinnumero on virheellinen.", "err.address": "Toimitusosoite on puutteellinen.",
-  "order.title": "Tilaukseni", "order.heading": "Tilaus {ref}", "order.notFound": "Tilausta {ref} ei löytynyt tältä laitteelta. Jos tilasit toiselta laitteelta, ota yhteyttä myymälään tilausnumeron kanssa.", "order.error": "Virhe: {msg}",
-  "order.status": "Odottaa maksua", "order.placedOn": "Tehty {date}",
-  "order.step1": "1. Lähetä tilaus myymälälle", "order.step1Text": "Lähetä tilaus sähköpostitse painamalla alla olevaa painiketta. Jos mitään ei avaudu, kirjoita osoitteeseen {email} ja mainitse tilausnumero.", "order.sendEmail": "Lähetä tilaus sähköpostitse",
-  "order.step2": "2. Tee siirto", "order.exactAmount": "Siirrettävä tarkka summa:", "order.holder": "Tilin omistaja", "order.amount": "Summa", "order.copy": "Kopioi",
+  "cart.submit": "Vahvista tilaus",
+  "cart.hint": "Tilaus tallennetaan tähän laitteeseen. Lähetä se seuraavalla sivulla myymälälle sähköpostitse.",
+  "err.name": "Nimi on pakollinen.",
+  "err.email": "Sähköpostiosoite on virheellinen.",
+  "err.phone": "Puhelinnumero on virheellinen.",
+  "err.address": "Toimitusosoite on puutteellinen.",
+  "order.title": "Tilaukseni",
+  "order.heading": "Tilaus {ref}",
+  "order.notFound": "Tilausta {ref} ei löytynyt tältä laitteelta. Jos tilasit toiselta laitteelta, ota yhteyttä myymälään tilausnumeron kanssa.",
+  "order.error": "Virhe: {msg}",
+  "order.status": "Odottaa maksua",
+  "order.placedOn": "Tehty {date}",
+  "order.step1": "1. Lähetä tilaus myymälälle",
+  "order.step1Text": "Lähetä tilaus sähköpostitse painamalla alla olevaa painiketta. Jos mitään ei avaudu, kirjoita osoitteeseen {email} ja mainitse tilausnumero.",
+  "order.sendEmail": "Lähetä tilaus sähköpostitse",
+  "order.step2": "2. Tee siirto",
+  "order.exactAmount": "Siirrettävä tarkka summa:",
+  "order.holder": "Tilin omistaja",
+  "order.amount": "Summa",
+  "order.copy": "Kopioi",
   "order.noBank": "Pankkitiedot eivät ole vielä saatavilla. Ota ennen maksamista yhteyttä myymälään.",
   "order.refLabel": "Numero, joka on mainittava siirron viestikentässä",
   "order.refNotice": "Ilman tilausnumeroa siirtoa ei voida yhdistää tilaukseesi. Tilaus vahvistetaan, kun maksu on saapunut.",
-  "order.summary": "Tilauksen yhteenveto", "order.copied": "Kopioitu leikepöydälle", "order.copyFailed": "Kopiointi epäonnistui: valitse teksti käsin",
-  "credits.title": "Kuvien tekijät", "credits.intro": "Osan kuvista on toimittanut myymälä; loput ovat Wikimedia Commonsista niiden vapailla lisensseillä.",
-  "credits.product": "Tuote", "credits.author": "Tekijä", "credits.license": "Lisenssi", "credits.source": "Lähde", "credits.sourceLink": "Lähde", "credits.pending": "Kuva tulossa",
-  "credits.ownAuthor": "Auto Exchange (toimitettu kuva)", "credits.ownLicense": "Myymälän toimittama kuva",
-  "cat.Freinage": "Jarrut", "cat.Entretien": "Huolto", "cat.Allumage": "Sytytys", "cat.Électricité": "Sähköt", "cat.Suspension": "Jousitus", "cat.Moteur": "Moottori", "cat.Refroidissement": "Jäähdytys", "cat.Visibilité": "Näkyvyys", "cat.Éclairage": "Valaistus", "cat.Pneumatiques": "Renkaat", "cat.Transmission": "Voimansiirto", "cat.Roulements": "Laakerit"
+  "order.summary": "Tilauksen yhteenveto",
+  "order.copied": "Kopioitu leikepöydälle",
+  "order.copyFailed": "Kopiointi epäonnistui: valitse teksti käsin",
+  "credits.title": "Kuvien tekijät",
+  "credits.intro": "Osan kuvista on toimittanut myymälä; loput ovat Wikimedia Commonsista niiden vapailla lisensseillä.",
+  "credits.product": "Tuote",
+  "credits.author": "Tekijä",
+  "credits.license": "Lisenssi",
+  "credits.source": "Lähde",
+  "credits.sourceLink": "Lähde",
+  "credits.pending": "Kuva tulossa",
+  "credits.ownAuthor": "Auto Exchange (toimitettu kuva)",
+  "credits.ownLicense": "Myymälän toimittama kuva",
+  "cat.Freinage": "Jarrut",
+  "cat.Entretien": "Huolto",
+  "cat.Allumage": "Sytytys",
+  "cat.Électricité": "Sähköt",
+  "cat.Suspension": "Jousitus",
+  "cat.Moteur": "Moottori",
+  "cat.Refroidissement": "Jäähdytys",
+  "cat.Visibilité": "Näkyvyys",
+  "cat.Éclairage": "Valaistus",
+  "cat.Pneumatiques": "Renkaat",
+  "cat.Transmission": "Voimansiirto",
+  "cat.Roulements": "Laakerit",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Etujarrupalat (sarja)", "description": "Etujarrupalasarja: kitkamateriaali ja jousilla varustetut metallilevyt. Asennus suoraan."},
-  "disque-frein-avant": {"name": "Etutuuletetut jarrulevyt (pari)", "description": "Pari reikäisiä ja uurrettuja tuuletettuja jarrulevyjä. Suositellaan vaihdettavaksi uusien palojen kanssa."},
-  "filtre-huile": {"name": "Moottoriöljysuodatin", "description": "Kierrettävä öljysuodatin, musta runko ja kumitiiviste. Säännölliseen öljynvaihtoon."},
-  "filtre-air": {"name": "Moottorin ilmansuodatin", "description": "Litteä ilmansuodatin, keltainen laskostettu suodatinelementti ja musta kumikehys. Vaihto ilman työkaluja."},
-  "filtre-habitacle": {"name": "Aktiivihiilihuuhtelusuodatin (hytti)", "description": "Harmaa hytin suodatin aktiivihiilellä ja mustalla vaahtokehyksellä. Vähentää pölyä ja hajuja matkustamossa."},
-  "bougies-allumage": {"name": "Sytytystulppasarja (4 kpl)", "description": "Neljän sytytystulpan sarja, valkoinen keraaminen eriste ja maaelektrodi. Bensiinimoottoreihin."},
-  "batterie-12v-60ah": {"name": "12 V 70 Ah akku", "description": "12 V 70 Ah, 640 A, kalsium, huoltovapaa akku. Tarkista koko ja napaisuus ennen ostoa."},
-  "alternateur": {"name": "Vaihtovirtageneraattori", "description": "Generaattori uritetulla remmikiekolla ja kolminastaisella liittimellä. Tarkista valmistajan osanumero ennen tilausta."},
-  "demarreur": {"name": "Käynnistysmoottori", "description": "Käynnistysmoottori solenoidilla ja hammaspyörällä. Tarkista valmistajan osanumero ennen tilausta."},
-  "amortisseur-avant": {"name": "Iskunvaimentimet (pari)", "description": "Pari kaasuiskunvaimenninta kromatulla männänvarrella ja mustalla suojamansetilla. Ilmoita tilauksessa akseli (etu tai taka)."},
-  "rotule-suspension": {"name": "Jousituksen pallonivel", "description": "Pallonivel kruunumutterilla, kumisuojuksella ja laipalla, jossa on kaksi kiinnitysreikää. Ilmoita tilauksessa vasen tai oikea puoli."},
-  "bras-suspension": {"name": "Alempi tukivarsi (kolmio)", "description": "Taottua terästä oleva tukivarsi, kumihylsyt molemmissa päissä ja pallonivel yläpuolella. Ilmoita tilauksessa vasen tai oikea puoli."},
-  "biellette-stabilisatrice": {"name": "Stabilisaattorin tanko", "description": "Stabilisaattorin tanko, pallonivelet ja mutterit molemmissa päissä sekä kumisuojus. Myydään yksittäin."},
-  "roulement-moyeu": {"name": "Etupyörän napa laakerilla", "description": "Napa integroidulla laakerilla, 5 pultilla ja ABS-anturin liittimellä. Tarkista valmistajan osanumero ennen tilausta."},
-  "kit-distribution": {"name": "Jakohihnasarja vesipumpulla", "description": "Täydellinen jakohihnasarja: hammashihna, vesipumppu, jännitin ja ohjauskiekko pultteineen. Vaihda valmistajan suositusten mukaan."},
-  "sonde-lambda": {"name": "Lambda-anturi", "description": "Lambda-anturi johdolla ja liittimellä. Tarkista asennuspaikka (katalysaattorin edessä tai takana) ennen tilausta."},
-  "radiateur": {"name": "Moottorin jäähdytin", "description": "Alumiinijäähdytin muovisäiliöillä, letkuliitännöillä ja kiinnityslaipoilla. Tyhjennä jäähdytysneste vaihdon ajaksi."},
-  "filtre-carburant": {"name": "Polttoainesuodatin", "description": "Sylinterimäinen metallinen polttoainesuodatin letkuliitännöillä ja virtaussuuntanuolella."},
-  "essuie-glace": {"name": "Pyyhkijänsulat (pari)", "description": "Pari litteitä pyyhkijänsulkia adaptereilla. Tarkista pituus omalle mallillesi."},
-  "kit-embrayage": {"name": "Kytkinsarja (kansi, levy, irrotuslaakeri)", "description": "Täydellinen kytkinsarja: kytkinkansi, kytkinlevy ja irrotuslaakeri. Tarkista yhteensopivuus vaihteistoon ennen tilausta."}
+  "plaquettes-frein-avant": {
+   "name": "Etujarrupalat (sarja)",
+   "description": "Etujarrupalasarja: kitkamateriaali ja jousilla varustetut metallilevyt. Asennus suoraan."
+  },
+  "disque-frein-avant": {
+   "name": "Etutuuletetut jarrulevyt (pari)",
+   "description": "Pari reikäisiä ja uurrettuja tuuletettuja jarrulevyjä. Suositellaan vaihdettavaksi uusien palojen kanssa."
+  },
+  "filtre-huile": {
+   "name": "Moottoriöljysuodatin",
+   "description": "Kierrettävä öljysuodatin, musta runko ja kumitiiviste. Säännölliseen öljynvaihtoon."
+  },
+  "filtre-air": {
+   "name": "Moottorin ilmansuodatin",
+   "description": "Litteä ilmansuodatin, keltainen laskostettu suodatinelementti ja musta kumikehys. Vaihto ilman työkaluja."
+  },
+  "filtre-habitacle": {
+   "name": "Aktiivihiilihuuhtelusuodatin (hytti)",
+   "description": "Harmaa hytin suodatin aktiivihiilellä ja mustalla vaahtokehyksellä. Vähentää pölyä ja hajuja matkustamossa."
+  },
+  "bougies-allumage": {
+   "name": "Sytytystulppasarja (4 kpl)",
+   "description": "Neljän sytytystulpan sarja, valkoinen keraaminen eriste ja maaelektrodi. Bensiinimoottoreihin."
+  },
+  "batterie-12v-60ah": {
+   "name": "12 V 70 Ah akku",
+   "description": "12 V 70 Ah, 640 A, kalsium, huoltovapaa akku. Tarkista koko ja napaisuus ennen ostoa."
+  },
+  "alternateur": {
+   "name": "Vaihtovirtageneraattori",
+   "description": "Generaattori uritetulla remmikiekolla ja kolminastaisella liittimellä. Tarkista valmistajan osanumero ennen tilausta."
+  },
+  "demarreur": {
+   "name": "Käynnistysmoottori",
+   "description": "Käynnistysmoottori solenoidilla ja hammaspyörällä. Tarkista valmistajan osanumero ennen tilausta."
+  },
+  "amortisseur-avant": {
+   "name": "Iskunvaimentimet (pari)",
+   "description": "Pari kaasuiskunvaimenninta kromatulla männänvarrella ja mustalla suojamansetilla. Ilmoita tilauksessa akseli (etu tai taka)."
+  },
+  "rotule-suspension": {
+   "name": "Jousituksen pallonivel",
+   "description": "Pallonivel kruunumutterilla, kumisuojuksella ja laipalla, jossa on kaksi kiinnitysreikää. Ilmoita tilauksessa vasen tai oikea puoli."
+  },
+  "bras-suspension": {
+   "name": "Alempi tukivarsi (kolmio)",
+   "description": "Taottua terästä oleva tukivarsi, kumihylsyt molemmissa päissä ja pallonivel yläpuolella. Ilmoita tilauksessa vasen tai oikea puoli."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Stabilisaattorin tanko",
+   "description": "Stabilisaattorin tanko, pallonivelet ja mutterit molemmissa päissä sekä kumisuojus. Myydään yksittäin."
+  },
+  "roulement-moyeu": {
+   "name": "Etupyörän napa laakerilla",
+   "description": "Napa integroidulla laakerilla, 5 pultilla ja ABS-anturin liittimellä. Tarkista valmistajan osanumero ennen tilausta."
+  },
+  "kit-distribution": {
+   "name": "Jakohihnasarja vesipumpulla",
+   "description": "Täydellinen jakohihnasarja: hammashihna, vesipumppu, jännitin ja ohjauskiekko pultteineen. Vaihda valmistajan suositusten mukaan."
+  },
+  "sonde-lambda": {
+   "name": "Lambda-anturi",
+   "description": "Lambda-anturi johdolla ja liittimellä. Tarkista asennuspaikka (katalysaattorin edessä tai takana) ennen tilausta."
+  },
+  "radiateur": {
+   "name": "Moottorin jäähdytin",
+   "description": "Alumiinijäähdytin muovisäiliöillä, letkuliitännöillä ja kiinnityslaipoilla. Tyhjennä jäähdytysneste vaihdon ajaksi."
+  },
+  "filtre-carburant": {
+   "name": "Polttoainesuodatin",
+   "description": "Sylinterimäinen metallinen polttoainesuodatin letkuliitännöillä ja virtaussuuntanuolella."
+  },
+  "essuie-glace": {
+   "name": "Pyyhkijänsulat (pari)",
+   "description": "Pari litteitä pyyhkijänsulkia adaptereilla. Tarkista pituus omalle mallillesi."
+  },
+  "kit-embrayage": {
+   "name": "Kytkinsarja (kansi, levy, irrotuslaakeri)",
+   "description": "Täydellinen kytkinsarja: kytkinkansi, kytkinlevy ja irrotuslaakeri. Tarkista yhteensopivuus vaihteistoon ennen tilausta."
+  }
  }
 }

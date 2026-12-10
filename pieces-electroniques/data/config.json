@@ -11,5 +11,9 @@
     "accountHolder": "Arnauld Duvane",
     "iban": "BE07905988154666",
     "bic": "TRWIBEB1XXX"
+  },
+  "supabase": {
+    "url": "https://jzzawkurfulxpbpaozct.supabase.co",
+    "publishableKey": "sb_publishable_WAyxmZkUoy__5OEfNr214w_ETONhIKK"
   }
 }

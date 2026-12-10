@@ -99,7 +99,25 @@
   "cat.Éclairage": "Lighting",
   "cat.Pneumatiques": "Tyres",
   "cat.Transmission": "Transmission",
-  "cat.Roulements": "Bearings"
+  "cat.Roulements": "Bearings",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
   "plaquettes-frein-avant": {

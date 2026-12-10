@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Katalog", "nav.cart": "Troli", "lang.label": "Bahasa",
-  "footer.credits": "Kredit foto", "footer.rights": "Hak cipta terpelihara.",
-  "index.title": "Katalog — alat ganti kereta", "index.metaDescription": "Alat ganti kereta: brek, penapis, penyalaan, elektrik dan banyak lagi.",
-  "index.h1": "Alat ganti kereta", "index.tagline": "Alat ganti untuk kereta persendirian. Bayaran melalui pindahan bank dengan nombor pesanan.",
-  "index.search": "Cari: pad brek, bateri, alternator…", "index.searchLabel": "Cari", "index.allCategories": "Semua kategori", "index.categoryLabel": "Kategori",
-  "index.empty": "Tiada produk yang sepadan dengan carian anda.", "index.loadError": "Katalog tidak dapat dimuatkan ({msg}).",
-  "card.add": "Tambah", "card.toast": "«{name}» ditambah ke troli", "card.article": "Produk", "card.perUnit": "unit", "card.noPhoto": "Foto akan datang",
-  "stock.out": "Kehabisan stok", "stock.low": "Tinggal {n} unit", "stock.ok": "Ada stok",
-  "cart.title": "Troli", "cart.docTitle": "Troli dan pesanan", "cart.docPrefix": "Troli", "cart.empty": "Troli anda kosong.", "cart.browse": "Lihat katalog", "cart.loadError": "Troli tidak dapat dimuatkan ({msg}).",
-  "cart.decrease": "Kurang", "cart.increase": "Tambah", "cart.quantity": "Kuantiti", "cart.remove": "Buang",
-  "cart.subtotal": "Jumlah kecil", "cart.shipping": "Penghantaran", "cart.free": "Percuma / ambil di kedai", "cart.total": "Jumlah",
-  "cart.contact": "Maklumat anda", "cart.name": "Nama penuh", "cart.email": "E-mel", "cart.phone": "Telefon",
-  "cart.deliveryTitle": "Penghantaran", "cart.delivery": "Hantar ke rumah", "cart.freeOver": "Percuma untuk belian melebihi {min}, jika tidak {price}",
-  "cart.pickup": "Ambil di kedai", "cart.pickupNote": "Percuma, masa ditetapkan selepas pengesahan",
-  "cart.address": "Alamat", "cart.city": "Bandar", "cart.postcode": "Poskod",
-  "cart.paymentTitle": "Bayaran", "cart.bankTransfer": "Pindahan bank",
+  "nav.catalogue": "Katalog",
+  "nav.cart": "Troli",
+  "lang.label": "Bahasa",
+  "footer.credits": "Kredit foto",
+  "footer.rights": "Hak cipta terpelihara.",
+  "index.title": "Katalog — alat ganti kereta",
+  "index.metaDescription": "Alat ganti kereta: brek, penapis, penyalaan, elektrik dan banyak lagi.",
+  "index.h1": "Alat ganti kereta",
+  "index.tagline": "Alat ganti untuk kereta persendirian. Bayaran melalui pindahan bank dengan nombor pesanan.",
+  "index.search": "Cari: pad brek, bateri, alternator…",
+  "index.searchLabel": "Cari",
+  "index.allCategories": "Semua kategori",
+  "index.categoryLabel": "Kategori",
+  "index.empty": "Tiada produk yang sepadan dengan carian anda.",
+  "index.loadError": "Katalog tidak dapat dimuatkan ({msg}).",
+  "card.add": "Tambah",
+  "card.toast": "«{name}» ditambah ke troli",
+  "card.article": "Produk",
+  "card.perUnit": "unit",
+  "card.noPhoto": "Foto akan datang",
+  "stock.out": "Kehabisan stok",
+  "stock.low": "Tinggal {n} unit",
+  "stock.ok": "Ada stok",
+  "cart.title": "Troli",
+  "cart.docTitle": "Troli dan pesanan",
+  "cart.docPrefix": "Troli",
+  "cart.empty": "Troli anda kosong.",
+  "cart.browse": "Lihat katalog",
+  "cart.loadError": "Troli tidak dapat dimuatkan ({msg}).",
+  "cart.decrease": "Kurang",
+  "cart.increase": "Tambah",
+  "cart.quantity": "Kuantiti",
+  "cart.remove": "Buang",
+  "cart.subtotal": "Jumlah kecil",
+  "cart.shipping": "Penghantaran",
+  "cart.free": "Percuma / ambil di kedai",
+  "cart.total": "Jumlah",
+  "cart.contact": "Maklumat anda",
+  "cart.name": "Nama penuh",
+  "cart.email": "E-mel",
+  "cart.phone": "Telefon",
+  "cart.deliveryTitle": "Penghantaran",
+  "cart.delivery": "Hantar ke rumah",
+  "cart.freeOver": "Percuma untuk belian melebihi {min}, jika tidak {price}",
+  "cart.pickup": "Ambil di kedai",
+  "cart.pickupNote": "Percuma, masa ditetapkan selepas pengesahan",
+  "cart.address": "Alamat",
+  "cart.city": "Bandar",
+  "cart.postcode": "Poskod",
+  "cart.paymentTitle": "Bayaran",
+  "cart.bankTransfer": "Pindahan bank",
   "cart.bankNote": "Anda akan menerima butiran akaun dan nombor pesanan yang perlu dinyatakan dalam butiran pindahan. Pesanan disahkan selepas dana diterima.",
-  "cart.submit": "Sahkan pesanan", "cart.hint": "Pesanan akan disimpan pada peranti ini. Pada halaman seterusnya, hantarkannya kepada kedai melalui e-mel.",
-  "err.name": "Nama diperlukan.", "err.email": "E-mel tidak sah.", "err.phone": "Nombor telefon tidak sah.", "err.address": "Alamat penghantaran tidak lengkap.",
-  "order.title": "Pesanan saya", "order.heading": "Pesanan {ref}", "order.notFound": "Pesanan {ref} tidak dijumpai pada peranti ini. Jika anda membuat pesanan dari peranti lain, hubungi kedai dengan nombor pesanan.", "order.error": "Ralat: {msg}",
-  "order.status": "Menunggu bayaran", "order.placedOn": "Dibuat pada {date}",
-  "order.step1": "1. Hantar pesanan kepada kedai", "order.step1Text": "Tekan butang di bawah untuk menghantar pesanan melalui e-mel. Jika tiada apa yang terbuka, tulis kepada {email} dengan nombor pesanan.", "order.sendEmail": "Hantar pesanan melalui e-mel",
-  "order.step2": "2. Buat pindahan", "order.exactAmount": "Jumlah tepat untuk dipindahkan:", "order.holder": "Pemegang akaun", "order.amount": "Jumlah", "order.copy": "Salin",
+  "cart.submit": "Sahkan pesanan",
+  "cart.hint": "Pesanan akan disimpan pada peranti ini. Pada halaman seterusnya, hantarkannya kepada kedai melalui e-mel.",
+  "err.name": "Nama diperlukan.",
+  "err.email": "E-mel tidak sah.",
+  "err.phone": "Nombor telefon tidak sah.",
+  "err.address": "Alamat penghantaran tidak lengkap.",
+  "order.title": "Pesanan saya",
+  "order.heading": "Pesanan {ref}",
+  "order.notFound": "Pesanan {ref} tidak dijumpai pada peranti ini. Jika anda membuat pesanan dari peranti lain, hubungi kedai dengan nombor pesanan.",
+  "order.error": "Ralat: {msg}",
+  "order.status": "Menunggu bayaran",
+  "order.placedOn": "Dibuat pada {date}",
+  "order.step1": "1. Hantar pesanan kepada kedai",
+  "order.step1Text": "Tekan butang di bawah untuk menghantar pesanan melalui e-mel. Jika tiada apa yang terbuka, tulis kepada {email} dengan nombor pesanan.",
+  "order.sendEmail": "Hantar pesanan melalui e-mel",
+  "order.step2": "2. Buat pindahan",
+  "order.exactAmount": "Jumlah tepat untuk dipindahkan:",
+  "order.holder": "Pemegang akaun",
+  "order.amount": "Jumlah",
+  "order.copy": "Salin",
   "order.noBank": "Butiran bank belum tersedia. Hubungi kedai sebelum membuat bayaran.",
   "order.refLabel": "Nombor yang perlu dinyatakan dalam butiran pindahan",
   "order.refNotice": "Tanpa nombor pesanan, pindahan tidak dapat dipadankan dengan pesanan anda. Pesanan disahkan selepas dana diterima.",
-  "order.summary": "Ringkasan pesanan", "order.copied": "Disalin ke papan keratan", "order.copyFailed": "Gagal menyalin: pilih teks secara manual",
-  "credits.title": "Kredit foto", "credits.intro": "Sebahagian foto dibekalkan oleh kedai; selebihnya diambil daripada Wikimedia Commons di bawah lesen bebas masing-masing.",
-  "credits.product": "Produk", "credits.author": "Pengarang", "credits.license": "Lesen", "credits.source": "Sumber", "credits.sourceLink": "Sumber", "credits.pending": "Foto akan datang",
-  "credits.ownAuthor": "Auto Exchange (foto yang dibekalkan)", "credits.ownLicense": "Foto dibekalkan oleh kedai",
-  "cat.Freinage": "Brek", "cat.Entretien": "Penyelenggaraan", "cat.Allumage": "Penyalaan", "cat.Électricité": "Elektrik", "cat.Suspension": "Suspensi", "cat.Moteur": "Enjin", "cat.Refroidissement": "Penyejukan", "cat.Visibilité": "Penglihatan", "cat.Éclairage": "Pencahayaan", "cat.Pneumatiques": "Tayar", "cat.Transmission": "Transmisi", "cat.Roulements": "Galas"
+  "order.summary": "Ringkasan pesanan",
+  "order.copied": "Disalin ke papan keratan",
+  "order.copyFailed": "Gagal menyalin: pilih teks secara manual",
+  "credits.title": "Kredit foto",
+  "credits.intro": "Sebahagian foto dibekalkan oleh kedai; selebihnya diambil daripada Wikimedia Commons di bawah lesen bebas masing-masing.",
+  "credits.product": "Produk",
+  "credits.author": "Pengarang",
+  "credits.license": "Lesen",
+  "credits.source": "Sumber",
+  "credits.sourceLink": "Sumber",
+  "credits.pending": "Foto akan datang",
+  "credits.ownAuthor": "Auto Exchange (foto yang dibekalkan)",
+  "credits.ownLicense": "Foto dibekalkan oleh kedai",
+  "cat.Freinage": "Brek",
+  "cat.Entretien": "Penyelenggaraan",
+  "cat.Allumage": "Penyalaan",
+  "cat.Électricité": "Elektrik",
+  "cat.Suspension": "Suspensi",
+  "cat.Moteur": "Enjin",
+  "cat.Refroidissement": "Penyejukan",
+  "cat.Visibilité": "Penglihatan",
+  "cat.Éclairage": "Pencahayaan",
+  "cat.Pneumatiques": "Tayar",
+  "cat.Transmission": "Transmisi",
+  "cat.Roulements": "Galas",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Pad brek hadapan (set)", "description": "Set pad brek hadapan: bahan geseran dan plat logam bersama spring. Terus boleh dipasang."},
-  "disque-frein-avant": {"name": "Cakera brek hadapan berventilasi (sepasang)", "description": "Sepasang cakera brek berventilasi dengan lubang dan alur. Disarankan dipasang bersama pad brek baharu."},
-  "filtre-huile": {"name": "Penapis minyak enjin", "description": "Penapis minyak jenis skru dengan badan hitam dan sil getah. Untuk penukaran minyak berkala."},
-  "filtre-air": {"name": "Penapis udara enjin", "description": "Penapis udara leper dengan elemen berlipat kuning dan bingkai getah hitam. Boleh ditukar tanpa perkakas."},
-  "filtre-habitacle": {"name": "Penapis kabin karbon aktif", "description": "Penapis kabin kelabu dengan karbon aktif dan bingkai span hitam. Mengurangkan habuk dan bau dalam kabin."},
-  "bougies-allumage": {"name": "Palam pencucuh (set 4 biji)", "description": "Set 4 palam pencucuh dengan penebat seramik putih dan elektrod bumi. Untuk enjin petrol."},
-  "batterie-12v-60ah": {"name": "Bateri 12V 70Ah", "description": "Bateri 12V 70Ah, 640A, kalsium, bebas penyelenggaraan. Semak saiz dan kekutuban sebelum membeli."},
-  "alternateur": {"name": "Alternator", "description": "Alternator dengan takal beralur dan penyambung 3 pin. Sahkan nombor bahagian pengilang sebelum membuat pesanan."},
-  "demarreur": {"name": "Motor pemula", "description": "Motor pemula dengan solenoid dan pinion. Sahkan nombor bahagian pengilang sebelum membuat pesanan."},
-  "amortisseur-avant": {"name": "Penyerap hentakan (sepasang)", "description": "Sepasang penyerap hentakan gas dengan rod kromium dan penutup pelindung hitam. Semasa membuat pesanan, nyatakan gandar (depan atau belakang)."},
-  "rotule-suspension": {"name": "Sendi bola suspensi", "description": "Sendi bola dengan nat mahkota, but getah dan flensa dengan dua lubang pemasangan. Semasa membuat pesanan, nyatakan sebelah kiri atau kanan."},
-  "bras-suspension": {"name": "Lengan suspensi bawah (segi tiga)", "description": "Lengan suspensi keluli tempa dengan bushing getah di kedua-dua hujung dan sendi bola di atas. Semasa membuat pesanan, nyatakan sebelah kiri atau kanan."},
-  "biellette-stabilisatrice": {"name": "Pautan penstabil", "description": "Pautan penstabil dengan sendi bola dan nat di kedua-dua hujung, serta but getah. Dijual satu-satu."},
-  "roulement-moyeu": {"name": "Hab roda hadapan dengan galas", "description": "Hab dengan galas bersepadu, 5 stad dan penyambung sensor ABS. Sahkan nombor bahagian pengilang sebelum membuat pesanan."},
-  "kit-distribution": {"name": "Kit tali sawat pemasaan dengan pam air", "description": "Kit pemasaan lengkap: tali sawat bergigi, pam air, tegangan dan takal pemandu, beserta bolt. Gantikan mengikut cadangan pengilang."},
-  "sonde-lambda": {"name": "Sensor lambda", "description": "Sensor lambda dengan wayar dan penyambung. Semak kedudukan pemasangan (sebelum atau selepas pemangkin) sebelum membuat pesanan."},
-  "radiateur": {"name": "Radiator enjin", "description": "Radiator aluminium dengan tangki plastik, sambungan hos dan tab pemasangan. Semasa penggantian, keluarkan cecair penyejuk."},
-  "filtre-carburant": {"name": "Penapis bahan api", "description": "Penapis bahan api silinder logam dengan sambungan hos dan anak panah arah aliran."},
-  "essuie-glace": {"name": "Bilah wiper (sepasang)", "description": "Sepasang bilah wiper leper dengan penyesuai. Semak panjang yang sesuai dengan model kereta anda."},
-  "kit-embrayage": {"name": "Kit klac (kover, plat, galas lepas)", "description": "Kit klac lengkap: kover klac, plat klac dan galas lepas. Semak keserasian dengan gearbox sebelum membuat pesanan."}
+  "plaquettes-frein-avant": {
+   "name": "Pad brek hadapan (set)",
+   "description": "Set pad brek hadapan: bahan geseran dan plat logam bersama spring. Terus boleh dipasang."
+  },
+  "disque-frein-avant": {
+   "name": "Cakera brek hadapan berventilasi (sepasang)",
+   "description": "Sepasang cakera brek berventilasi dengan lubang dan alur. Disarankan dipasang bersama pad brek baharu."
+  },
+  "filtre-huile": {
+   "name": "Penapis minyak enjin",
+   "description": "Penapis minyak jenis skru dengan badan hitam dan sil getah. Untuk penukaran minyak berkala."
+  },
+  "filtre-air": {
+   "name": "Penapis udara enjin",
+   "description": "Penapis udara leper dengan elemen berlipat kuning dan bingkai getah hitam. Boleh ditukar tanpa perkakas."
+  },
+  "filtre-habitacle": {
+   "name": "Penapis kabin karbon aktif",
+   "description": "Penapis kabin kelabu dengan karbon aktif dan bingkai span hitam. Mengurangkan habuk dan bau dalam kabin."
+  },
+  "bougies-allumage": {
+   "name": "Palam pencucuh (set 4 biji)",
+   "description": "Set 4 palam pencucuh dengan penebat seramik putih dan elektrod bumi. Untuk enjin petrol."
+  },
+  "batterie-12v-60ah": {
+   "name": "Bateri 12V 70Ah",
+   "description": "Bateri 12V 70Ah, 640A, kalsium, bebas penyelenggaraan. Semak saiz dan kekutuban sebelum membeli."
+  },
+  "alternateur": {
+   "name": "Alternator",
+   "description": "Alternator dengan takal beralur dan penyambung 3 pin. Sahkan nombor bahagian pengilang sebelum membuat pesanan."
+  },
+  "demarreur": {
+   "name": "Motor pemula",
+   "description": "Motor pemula dengan solenoid dan pinion. Sahkan nombor bahagian pengilang sebelum membuat pesanan."
+  },
+  "amortisseur-avant": {
+   "name": "Penyerap hentakan (sepasang)",
+   "description": "Sepasang penyerap hentakan gas dengan rod kromium dan penutup pelindung hitam. Semasa membuat pesanan, nyatakan gandar (depan atau belakang)."
+  },
+  "rotule-suspension": {
+   "name": "Sendi bola suspensi",
+   "description": "Sendi bola dengan nat mahkota, but getah dan flensa dengan dua lubang pemasangan. Semasa membuat pesanan, nyatakan sebelah kiri atau kanan."
+  },
+  "bras-suspension": {
+   "name": "Lengan suspensi bawah (segi tiga)",
+   "description": "Lengan suspensi keluli tempa dengan bushing getah di kedua-dua hujung dan sendi bola di atas. Semasa membuat pesanan, nyatakan sebelah kiri atau kanan."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Pautan penstabil",
+   "description": "Pautan penstabil dengan sendi bola dan nat di kedua-dua hujung, serta but getah. Dijual satu-satu."
+  },
+  "roulement-moyeu": {
+   "name": "Hab roda hadapan dengan galas",
+   "description": "Hab dengan galas bersepadu, 5 stad dan penyambung sensor ABS. Sahkan nombor bahagian pengilang sebelum membuat pesanan."
+  },
+  "kit-distribution": {
+   "name": "Kit tali sawat pemasaan dengan pam air",
+   "description": "Kit pemasaan lengkap: tali sawat bergigi, pam air, tegangan dan takal pemandu, beserta bolt. Gantikan mengikut cadangan pengilang."
+  },
+  "sonde-lambda": {
+   "name": "Sensor lambda",
+   "description": "Sensor lambda dengan wayar dan penyambung. Semak kedudukan pemasangan (sebelum atau selepas pemangkin) sebelum membuat pesanan."
+  },
+  "radiateur": {
+   "name": "Radiator enjin",
+   "description": "Radiator aluminium dengan tangki plastik, sambungan hos dan tab pemasangan. Semasa penggantian, keluarkan cecair penyejuk."
+  },
+  "filtre-carburant": {
+   "name": "Penapis bahan api",
+   "description": "Penapis bahan api silinder logam dengan sambungan hos dan anak panah arah aliran."
+  },
+  "essuie-glace": {
+   "name": "Bilah wiper (sepasang)",
+   "description": "Sepasang bilah wiper leper dengan penyesuai. Semak panjang yang sesuai dengan model kereta anda."
+  },
+  "kit-embrayage": {
+   "name": "Kit klac (kover, plat, galas lepas)",
+   "description": "Kit klac lengkap: kover klac, plat klac dan galas lepas. Semak keserasian dengan gearbox sebelum membuat pesanan."
+  }
  }
 }

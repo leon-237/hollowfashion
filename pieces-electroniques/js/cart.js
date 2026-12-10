@@ -1,5 +1,26 @@
 import { loadConfig, loadProducts, money, toMinor, getCart, saveCart, renderHeader, escapeHtml, makeReference, saveOrder, languageReady } from './common.js';
 import { t, productText } from './i18n.js';
+import { getSupabase } from './supabase.js';
+
+// Si le client est connecté, la commande est aussi enregistrée sur son compte.
+// Un échec n'empêche pas la commande : elle reste enregistrée sur l'appareil.
+async function saveOrderForAccount(order) {
+  try {
+    const sb = await getSupabase();
+    if (!sb) return;
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session) return;
+    const { error } = await sb.from('orders').insert({
+      reference: order.reference,
+      total_minor: order.totalMinor,
+      currency: config.currency,
+      payload: order,
+    });
+    if (error) console.warn('Commande non enregistrée sur le compte :', error.message);
+  } catch (error) {
+    console.warn('Commande non enregistrée sur le compte :', error);
+  }
+}
 
 const linesEl = document.getElementById('cart-lines');
 const totalsEl = document.getElementById('totals');
@@ -116,7 +137,7 @@ function renderShipping() {
       <span><b>${escapeHtml(t('cart.pickup'))}</b><span class="muted">${escapeHtml(t('cart.pickupNote'))}</span></span></label>`;
 }
 
-form.addEventListener('submit', (event) => {
+form.addEventListener('submit', async (event) => {
   event.preventDefault();
   errorEl.innerHTML = '';
   const data = Object.fromEntries(new FormData(form).entries());
@@ -152,6 +173,7 @@ form.addEventListener('submit', (event) => {
   };
 
   saveOrder(order);
+  await saveOrderForAccount(order);
   saveCart([]);
   window.location.href = `order.html?ref=${encodeURIComponent(order.reference)}`;
 });

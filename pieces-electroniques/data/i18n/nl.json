@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Catalogus", "nav.cart": "Winkelwagen", "lang.label": "Taal",
-  "footer.credits": "Fotocredits", "footer.rights": "Alle rechten voorbehouden.",
-  "index.title": "Catalogus — auto-onderdelen", "index.metaDescription": "Vervangende auto-onderdelen: remmen, filters, ontsteking, elektra en meer.",
-  "index.h1": "Vervangende auto-onderdelen", "index.tagline": "Vervangende onderdelen voor particuliere voertuigen. Betaling per bankoverschrijving met bestelreferentie.",
-  "index.search": "Zoeken: remblokken, accu, dynamo…", "index.searchLabel": "Zoeken", "index.allCategories": "Alle categorieën", "index.categoryLabel": "Categorie",
-  "index.empty": "Geen product komt overeen met uw zoekopdracht.", "index.loadError": "De catalogus kan niet worden geladen ({msg}).",
-  "card.add": "Toevoegen", "card.toast": "«{name}» toegevoegd aan de winkelwagen", "card.article": "Artikel", "card.perUnit": "per stuk", "card.noPhoto": "Foto volgt",
-  "stock.out": "Niet op voorraad", "stock.low": "Nog maar {n} op voorraad", "stock.ok": "Op voorraad",
-  "cart.title": "Winkelwagen", "cart.docTitle": "Winkelwagen en bestelling", "cart.docPrefix": "Winkelwagen", "cart.empty": "Uw winkelwagen is leeg.", "cart.browse": "Naar de catalogus", "cart.loadError": "De winkelwagen kan niet worden geladen ({msg}).",
-  "cart.decrease": "Verminderen", "cart.increase": "Verhogen", "cart.quantity": "Aantal", "cart.remove": "Verwijderen",
-  "cart.subtotal": "Subtotaal", "cart.shipping": "Verzending", "cart.free": "Gratis / ophalen", "cart.total": "Totaal",
-  "cart.contact": "Uw gegevens", "cart.name": "Volledige naam", "cart.email": "E-mail", "cart.phone": "Telefoon",
-  "cart.deliveryTitle": "Levering", "cart.delivery": "Thuisbezorging", "cart.freeOver": "Gratis vanaf {min} aankoop, anders {price}",
-  "cart.pickup": "Ophalen", "cart.pickupNote": "Gratis, op afspraak na bevestiging",
-  "cart.address": "Adres", "cart.city": "Plaats", "cart.postcode": "Postcode",
-  "cart.paymentTitle": "Betaling", "cart.bankTransfer": "Bankoverschrijving",
+  "nav.catalogue": "Catalogus",
+  "nav.cart": "Winkelwagen",
+  "lang.label": "Taal",
+  "footer.credits": "Fotocredits",
+  "footer.rights": "Alle rechten voorbehouden.",
+  "index.title": "Catalogus — auto-onderdelen",
+  "index.metaDescription": "Vervangende auto-onderdelen: remmen, filters, ontsteking, elektra en meer.",
+  "index.h1": "Vervangende auto-onderdelen",
+  "index.tagline": "Vervangende onderdelen voor particuliere voertuigen. Betaling per bankoverschrijving met bestelreferentie.",
+  "index.search": "Zoeken: remblokken, accu, dynamo…",
+  "index.searchLabel": "Zoeken",
+  "index.allCategories": "Alle categorieën",
+  "index.categoryLabel": "Categorie",
+  "index.empty": "Geen product komt overeen met uw zoekopdracht.",
+  "index.loadError": "De catalogus kan niet worden geladen ({msg}).",
+  "card.add": "Toevoegen",
+  "card.toast": "«{name}» toegevoegd aan de winkelwagen",
+  "card.article": "Artikel",
+  "card.perUnit": "per stuk",
+  "card.noPhoto": "Foto volgt",
+  "stock.out": "Niet op voorraad",
+  "stock.low": "Nog maar {n} op voorraad",
+  "stock.ok": "Op voorraad",
+  "cart.title": "Winkelwagen",
+  "cart.docTitle": "Winkelwagen en bestelling",
+  "cart.docPrefix": "Winkelwagen",
+  "cart.empty": "Uw winkelwagen is leeg.",
+  "cart.browse": "Naar de catalogus",
+  "cart.loadError": "De winkelwagen kan niet worden geladen ({msg}).",
+  "cart.decrease": "Verminderen",
+  "cart.increase": "Verhogen",
+  "cart.quantity": "Aantal",
+  "cart.remove": "Verwijderen",
+  "cart.subtotal": "Subtotaal",
+  "cart.shipping": "Verzending",
+  "cart.free": "Gratis / ophalen",
+  "cart.total": "Totaal",
+  "cart.contact": "Uw gegevens",
+  "cart.name": "Volledige naam",
+  "cart.email": "E-mail",
+  "cart.phone": "Telefoon",
+  "cart.deliveryTitle": "Levering",
+  "cart.delivery": "Thuisbezorging",
+  "cart.freeOver": "Gratis vanaf {min} aankoop, anders {price}",
+  "cart.pickup": "Ophalen",
+  "cart.pickupNote": "Gratis, op afspraak na bevestiging",
+  "cart.address": "Adres",
+  "cart.city": "Plaats",
+  "cart.postcode": "Postcode",
+  "cart.paymentTitle": "Betaling",
+  "cart.bankTransfer": "Bankoverschrijving",
   "cart.bankNote": "U ontvangt de bankgegevens en een bestelreferentie om in de omschrijving te vermelden. De bestelling wordt bevestigd na ontvangst van de overschrijving.",
-  "cart.submit": "Bestelling plaatsen", "cart.hint": "Uw bestelling wordt op dit apparaat opgeslagen. Stuur haar daarna op de volgende pagina per e-mail naar de winkel.",
-  "err.name": "Naam is verplicht.", "err.email": "Ongeldig e-mailadres.", "err.phone": "Ongeldig telefoonnummer.", "err.address": "Het afleveradres is onvolledig.",
-  "order.title": "Mijn bestelling", "order.heading": "Bestelling {ref}", "order.notFound": "Bestelling {ref} is niet gevonden op dit apparaat. Als u hem vanaf een ander apparaat heeft geplaatst, neem dan contact op met de winkel met uw referentie.", "order.error": "Fout: {msg}",
-  "order.status": "Wacht op betaling", "order.placedOn": "Geplaatst op {date}",
-  "order.step1": "1. Stuur uw bestelling naar de winkel", "order.step1Text": "Klik op de knop hieronder om de bestelling per e-mail te versturen. Opent er niets, schrijf dan naar {email} met de referentie.", "order.sendEmail": "Bestelling per e-mail versturen",
-  "order.step2": "2. Maak de overschrijving", "order.exactAmount": "Exact over te maken bedrag:", "order.holder": "Rekeninghouder", "order.amount": "Bedrag", "order.copy": "Kopiëren",
+  "cart.submit": "Bestelling plaatsen",
+  "cart.hint": "Uw bestelling wordt op dit apparaat opgeslagen. Stuur haar daarna op de volgende pagina per e-mail naar de winkel.",
+  "err.name": "Naam is verplicht.",
+  "err.email": "Ongeldig e-mailadres.",
+  "err.phone": "Ongeldig telefoonnummer.",
+  "err.address": "Het afleveradres is onvolledig.",
+  "order.title": "Mijn bestelling",
+  "order.heading": "Bestelling {ref}",
+  "order.notFound": "Bestelling {ref} is niet gevonden op dit apparaat. Als u hem vanaf een ander apparaat heeft geplaatst, neem dan contact op met de winkel met uw referentie.",
+  "order.error": "Fout: {msg}",
+  "order.status": "Wacht op betaling",
+  "order.placedOn": "Geplaatst op {date}",
+  "order.step1": "1. Stuur uw bestelling naar de winkel",
+  "order.step1Text": "Klik op de knop hieronder om de bestelling per e-mail te versturen. Opent er niets, schrijf dan naar {email} met de referentie.",
+  "order.sendEmail": "Bestelling per e-mail versturen",
+  "order.step2": "2. Maak de overschrijving",
+  "order.exactAmount": "Exact over te maken bedrag:",
+  "order.holder": "Rekeninghouder",
+  "order.amount": "Bedrag",
+  "order.copy": "Kopiëren",
   "order.noBank": "De bankgegevens zijn nog niet beschikbaar. Neem contact op met de winkel voordat u betaalt.",
   "order.refLabel": "Referentie om in de omschrijving van de overschrijving te vermelden",
   "order.refNotice": "Zonder de referentie kan de overschrijving niet aan uw bestelling worden gekoppeld. De bestelling wordt bevestigd na ontvangst van de overschrijving.",
-  "order.summary": "Overzicht", "order.copied": "Gekopieerd naar het klembord", "order.copyFailed": "Kopiëren mislukt: selecteer de tekst handmatig",
-  "credits.title": "Fotocredits", "credits.intro": "Sommige foto's zijn door de winkel aangeleverd; de andere komen van Wikimedia Commons, onder hun eigen vrije licentie.",
-  "credits.product": "Product", "credits.author": "Auteur", "credits.license": "Licentie", "credits.source": "Bron", "credits.sourceLink": "Bron", "credits.pending": "Foto volgt",
-  "credits.ownAuthor": "Auto Exchange (aangeleverde foto)", "credits.ownLicense": "Door de winkel aangeleverde foto",
-  "cat.Freinage": "Remmen", "cat.Entretien": "Onderhoud", "cat.Allumage": "Ontsteking", "cat.Électricité": "Elektra", "cat.Suspension": "Wielophanging", "cat.Moteur": "Motor", "cat.Refroidissement": "Koeling", "cat.Visibilité": "Zicht", "cat.Éclairage": "Verlichting", "cat.Pneumatiques": "Banden", "cat.Transmission": "Aandrijving", "cat.Roulements": "Lagers"
+  "order.summary": "Overzicht",
+  "order.copied": "Gekopieerd naar het klembord",
+  "order.copyFailed": "Kopiëren mislukt: selecteer de tekst handmatig",
+  "credits.title": "Fotocredits",
+  "credits.intro": "Sommige foto's zijn door de winkel aangeleverd; de andere komen van Wikimedia Commons, onder hun eigen vrije licentie.",
+  "credits.product": "Product",
+  "credits.author": "Auteur",
+  "credits.license": "Licentie",
+  "credits.source": "Bron",
+  "credits.sourceLink": "Bron",
+  "credits.pending": "Foto volgt",
+  "credits.ownAuthor": "Auto Exchange (aangeleverde foto)",
+  "credits.ownLicense": "Door de winkel aangeleverde foto",
+  "cat.Freinage": "Remmen",
+  "cat.Entretien": "Onderhoud",
+  "cat.Allumage": "Ontsteking",
+  "cat.Électricité": "Elektra",
+  "cat.Suspension": "Wielophanging",
+  "cat.Moteur": "Motor",
+  "cat.Refroidissement": "Koeling",
+  "cat.Visibilité": "Zicht",
+  "cat.Éclairage": "Verlichting",
+  "cat.Pneumatiques": "Banden",
+  "cat.Transmission": "Aandrijving",
+  "cat.Roulements": "Lagers",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Set remblokken voor", "description": "Set remblokken voor: wrijfmateriaal en metalen dragerplaten met veren. Directe montage."},
-  "disque-frein-avant": {"name": "Set geventileerde remschijven voor (2 stuks)", "description": "Set geventileerde remschijven, geboord en gegroefd. Monteer met nieuwe remblokken."},
-  "filtre-huile": {"name": "Motoroliefilter", "description": "Schroeffilter voor olie met zwart huis en rubberen pakking. Voor normale olieverversingen."},
-  "filtre-air": {"name": "Motorluchtfilter", "description": "Platte luchtfilter met geel plooimateriaal en zwart rubberen frame. Vervangen zonder gereedschap."},
-  "filtre-habitacle": {"name": "Interieurfilter met actieve kool", "description": "Grijs interieurfilter met actieve kool en zwart schuimrubber frame. Vermindert stof en geuren in de cabine."},
-  "bougies-allumage": {"name": "Set van 4 bougies", "description": "Set van 4 bougies met witte keramische isolator en massa-elektrode. Voor benzinemotoren."},
-  "batterie-12v-60ah": {"name": "Accu 12 V 70 Ah", "description": "Accu 12 V 70 Ah, 640 A, calcium onderhoudsvrij. Controleer afmetingen en polariteit voor aankoop."},
-  "alternateur": {"name": "Dynamo (alternator)", "description": "Dynamo met poelie met groeven en driepolige connector. Controleer het referentienummer van de fabrikant voor bestelling."},
-  "demarreur": {"name": "Startmotor", "description": "Startmotor met magneetschakelaar en rondsel. Controleer het referentienummer van de fabrikant voor bestelling."},
-  "amortisseur-avant": {"name": "Set schokdempers", "description": "Set gasdrukschokdempers met verchroomde zuigerstang en zwarte stofkap. Controleer de as (voor of achter) voor bestelling."},
-  "rotule-suspension": {"name": "Wielophangingskogel", "description": "Wielophangingskogel met kroonmoer, rubberen stofkap en flens met twee bevestigingsgaten. Geef de zijde op bij bestelling."},
-  "bras-suspension": {"name": "Onderste draagarm (driehoek)", "description": "Draagarm van gesmeed staal, met rubberen bussen aan beide uiteinden en kogelgewricht bovenaan. Geef de zijde op bij bestelling."},
-  "biellette-stabilisatrice": {"name": "Stabilisatorstang (koppelstang)", "description": "Stabilisatorstang met kogelgewrichten en moeren aan beide uiteinden, rubberen stofkap. Per stuk verkocht."},
-  "roulement-moyeu": {"name": "Wielnaaf voor met lager", "description": "Wielnaaf met geïntegreerd lager, 5 wieltapbouten en ABS-sensorconnector. Controleer het referentienummer van de fabrikant voor bestelling."},
-  "kit-distribution": {"name": "Distributieset met waterpomp", "description": "Complete distributieset: tandriem, waterpomp, spanrol en geleirol, met bouten. Vervangen volgens de voorschriften van de fabrikant."},
-  "sonde-lambda": {"name": "Lambdasonde", "description": "Lambdasonde met kabel en connector. Controleer de positie (voor of na de katalysator) voor bestelling."},
-  "radiateur": {"name": "Motorradiator", "description": "Aluminium radiateur met kunststof tanks, slangaansluitingen en bevestigingsoren. Tap het koelsysteem af bij vervanging."},
-  "filtre-carburant": {"name": "Brandstoffilter", "description": "Cilindrisch metalen brandstoffilter met slangtule-aansluitingen en pijl voor de stroomrichting."},
-  "essuie-glace": {"name": "Set ruitenwissers", "description": "Set platte ruitenwisserbladen met adapters. Controleer de lengte voor uw model."},
-  "kit-embrayage": {"name": "Koppelingsset (drukplaat, schijf, uitrijklager)", "description": "Complete koppelingsset: drukplaat, koppelingsschijf en uitrijklager. Controleer de geschiktheid voor de versnellingsbak voor bestelling."}
+  "plaquettes-frein-avant": {
+   "name": "Set remblokken voor",
+   "description": "Set remblokken voor: wrijfmateriaal en metalen dragerplaten met veren. Directe montage."
+  },
+  "disque-frein-avant": {
+   "name": "Set geventileerde remschijven voor (2 stuks)",
+   "description": "Set geventileerde remschijven, geboord en gegroefd. Monteer met nieuwe remblokken."
+  },
+  "filtre-huile": {
+   "name": "Motoroliefilter",
+   "description": "Schroeffilter voor olie met zwart huis en rubberen pakking. Voor normale olieverversingen."
+  },
+  "filtre-air": {
+   "name": "Motorluchtfilter",
+   "description": "Platte luchtfilter met geel plooimateriaal en zwart rubberen frame. Vervangen zonder gereedschap."
+  },
+  "filtre-habitacle": {
+   "name": "Interieurfilter met actieve kool",
+   "description": "Grijs interieurfilter met actieve kool en zwart schuimrubber frame. Vermindert stof en geuren in de cabine."
+  },
+  "bougies-allumage": {
+   "name": "Set van 4 bougies",
+   "description": "Set van 4 bougies met witte keramische isolator en massa-elektrode. Voor benzinemotoren."
+  },
+  "batterie-12v-60ah": {
+   "name": "Accu 12 V 70 Ah",
+   "description": "Accu 12 V 70 Ah, 640 A, calcium onderhoudsvrij. Controleer afmetingen en polariteit voor aankoop."
+  },
+  "alternateur": {
+   "name": "Dynamo (alternator)",
+   "description": "Dynamo met poelie met groeven en driepolige connector. Controleer het referentienummer van de fabrikant voor bestelling."
+  },
+  "demarreur": {
+   "name": "Startmotor",
+   "description": "Startmotor met magneetschakelaar en rondsel. Controleer het referentienummer van de fabrikant voor bestelling."
+  },
+  "amortisseur-avant": {
+   "name": "Set schokdempers",
+   "description": "Set gasdrukschokdempers met verchroomde zuigerstang en zwarte stofkap. Controleer de as (voor of achter) voor bestelling."
+  },
+  "rotule-suspension": {
+   "name": "Wielophangingskogel",
+   "description": "Wielophangingskogel met kroonmoer, rubberen stofkap en flens met twee bevestigingsgaten. Geef de zijde op bij bestelling."
+  },
+  "bras-suspension": {
+   "name": "Onderste draagarm (driehoek)",
+   "description": "Draagarm van gesmeed staal, met rubberen bussen aan beide uiteinden en kogelgewricht bovenaan. Geef de zijde op bij bestelling."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Stabilisatorstang (koppelstang)",
+   "description": "Stabilisatorstang met kogelgewrichten en moeren aan beide uiteinden, rubberen stofkap. Per stuk verkocht."
+  },
+  "roulement-moyeu": {
+   "name": "Wielnaaf voor met lager",
+   "description": "Wielnaaf met geïntegreerd lager, 5 wieltapbouten en ABS-sensorconnector. Controleer het referentienummer van de fabrikant voor bestelling."
+  },
+  "kit-distribution": {
+   "name": "Distributieset met waterpomp",
+   "description": "Complete distributieset: tandriem, waterpomp, spanrol en geleirol, met bouten. Vervangen volgens de voorschriften van de fabrikant."
+  },
+  "sonde-lambda": {
+   "name": "Lambdasonde",
+   "description": "Lambdasonde met kabel en connector. Controleer de positie (voor of na de katalysator) voor bestelling."
+  },
+  "radiateur": {
+   "name": "Motorradiator",
+   "description": "Aluminium radiateur met kunststof tanks, slangaansluitingen en bevestigingsoren. Tap het koelsysteem af bij vervanging."
+  },
+  "filtre-carburant": {
+   "name": "Brandstoffilter",
+   "description": "Cilindrisch metalen brandstoffilter met slangtule-aansluitingen en pijl voor de stroomrichting."
+  },
+  "essuie-glace": {
+   "name": "Set ruitenwissers",
+   "description": "Set platte ruitenwisserbladen met adapters. Controleer de lengte voor uw model."
+  },
+  "kit-embrayage": {
+   "name": "Koppelingsset (drukplaat, schijf, uitrijklager)",
+   "description": "Complete koppelingsset: drukplaat, koppelingsschijf en uitrijklager. Controleer de geschiktheid voor de versnellingsbak voor bestelling."
+  }
  }
 }

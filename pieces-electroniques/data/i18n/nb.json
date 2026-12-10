@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Katalog", "nav.cart": "Handlekurv", "lang.label": "Språk",
-  "footer.credits": "Bildekreditering", "footer.rights": "Alle rettigheter forbeholdt.",
-  "index.title": "Katalog — reservedeler til bil", "index.metaDescription": "Reservedeler til bil: bremser, filtre, tenning, elektrisk og mer.",
-  "index.h1": "Reservedeler til bil", "index.tagline": "Reservedeler til personbiler. Betaling med banköverføring og ordrenummer.",
-  "index.search": "Søk: bremseklosser, batteri, dynamo…", "index.searchLabel": "Søk", "index.allCategories": "Alle kategorier", "index.categoryLabel": "Kategori",
-  "index.empty": "Ingen produkter samsvarer med søket ditt.", "index.loadError": "Katalogen kunne ikke lastes ({msg}).",
-  "card.add": "Legg i handlekurv", "card.toast": "«{name}» ble lagt i handlekurven", "card.article": "Artikkel", "card.perUnit": "stk.", "card.noPhoto": "Bilde kommer snart",
-  "stock.out": "Utsolgt", "stock.low": "Bare {n} igjen", "stock.ok": "På lager",
-  "cart.title": "Handlekurv", "cart.docTitle": "Handlekurv og bestilling", "cart.docPrefix": "Handlekurv", "cart.empty": "Handlekurven din er tom.", "cart.browse": "Gå til katalogen", "cart.loadError": "Handlekurven kunne ikke lastes ({msg}).",
-  "cart.decrease": "Reduser", "cart.increase": "Øk", "cart.quantity": "Antall", "cart.remove": "Fjern",
-  "cart.subtotal": "Delsum", "cart.shipping": "Frakt", "cart.free": "Gratis / hent i butikk", "cart.total": "Totalt",
-  "cart.contact": "Dine opplysninger", "cart.name": "Fullt navn", "cart.email": "E-post", "cart.phone": "Telefon",
-  "cart.deliveryTitle": "Levering", "cart.delivery": "Levering hjem", "cart.freeOver": "Gratis over {min}, ellers {price}",
-  "cart.pickup": "Hent i butikk", "cart.pickupNote": "Gratis, tid avtales etter bekreftelse",
-  "cart.address": "Adresse", "cart.city": "By", "cart.postcode": "Postnummer",
-  "cart.paymentTitle": "Betaling", "cart.bankTransfer": "Banköverføring",
+  "nav.catalogue": "Katalog",
+  "nav.cart": "Handlekurv",
+  "lang.label": "Språk",
+  "footer.credits": "Bildekreditering",
+  "footer.rights": "Alle rettigheter forbeholdt.",
+  "index.title": "Katalog — reservedeler til bil",
+  "index.metaDescription": "Reservedeler til bil: bremser, filtre, tenning, elektrisk og mer.",
+  "index.h1": "Reservedeler til bil",
+  "index.tagline": "Reservedeler til personbiler. Betaling med banköverføring og ordrenummer.",
+  "index.search": "Søk: bremseklosser, batteri, dynamo…",
+  "index.searchLabel": "Søk",
+  "index.allCategories": "Alle kategorier",
+  "index.categoryLabel": "Kategori",
+  "index.empty": "Ingen produkter samsvarer med søket ditt.",
+  "index.loadError": "Katalogen kunne ikke lastes ({msg}).",
+  "card.add": "Legg i handlekurv",
+  "card.toast": "«{name}» ble lagt i handlekurven",
+  "card.article": "Artikkel",
+  "card.perUnit": "stk.",
+  "card.noPhoto": "Bilde kommer snart",
+  "stock.out": "Utsolgt",
+  "stock.low": "Bare {n} igjen",
+  "stock.ok": "På lager",
+  "cart.title": "Handlekurv",
+  "cart.docTitle": "Handlekurv og bestilling",
+  "cart.docPrefix": "Handlekurv",
+  "cart.empty": "Handlekurven din er tom.",
+  "cart.browse": "Gå til katalogen",
+  "cart.loadError": "Handlekurven kunne ikke lastes ({msg}).",
+  "cart.decrease": "Reduser",
+  "cart.increase": "Øk",
+  "cart.quantity": "Antall",
+  "cart.remove": "Fjern",
+  "cart.subtotal": "Delsum",
+  "cart.shipping": "Frakt",
+  "cart.free": "Gratis / hent i butikk",
+  "cart.total": "Totalt",
+  "cart.contact": "Dine opplysninger",
+  "cart.name": "Fullt navn",
+  "cart.email": "E-post",
+  "cart.phone": "Telefon",
+  "cart.deliveryTitle": "Levering",
+  "cart.delivery": "Levering hjem",
+  "cart.freeOver": "Gratis over {min}, ellers {price}",
+  "cart.pickup": "Hent i butikk",
+  "cart.pickupNote": "Gratis, tid avtales etter bekreftelse",
+  "cart.address": "Adresse",
+  "cart.city": "By",
+  "cart.postcode": "Postnummer",
+  "cart.paymentTitle": "Betaling",
+  "cart.bankTransfer": "Banköverføring",
   "cart.bankNote": "Du får bankopplysninger og et ordrenummer som må oppgis i overføringens melding. Bestillingen bekreftes når betalingen er mottatt.",
-  "cart.submit": "Bekreft bestilling", "cart.hint": "Bestillingen lagres på denne enheten. På neste side sender du den til butikken på e-post.",
-  "err.name": "Navn er påkrevd.", "err.email": "Ugyldig e-postadresse.", "err.phone": "Ugyldig telefonnummer.", "err.address": "Leveringsadressen er ufullstendig.",
-  "order.title": "Min bestilling", "order.heading": "Bestilling {ref}", "order.notFound": "Bestilling {ref} ble ikke funnet på denne enheten. Hvis du bestilte fra en annen enhet, kontakt butikken med ordrenummeret.", "order.error": "Feil: {msg}",
-  "order.status": "Venter på betaling", "order.placedOn": "Bestilt {date}",
-  "order.step1": "1. Send bestillingen til butikken", "order.step1Text": "Trykk på knappen under for å sende bestillingen på e-post. Hvis ingenting åpnes, skriv til {email} med ordrenummeret.", "order.sendEmail": "Send bestilling på e-post",
-  "order.step2": "2. Gjør overføringen", "order.exactAmount": "Nøyaktig beløp å overføre:", "order.holder": "Kontoinnehaver", "order.amount": "Beløp", "order.copy": "Kopier",
+  "cart.submit": "Bekreft bestilling",
+  "cart.hint": "Bestillingen lagres på denne enheten. På neste side sender du den til butikken på e-post.",
+  "err.name": "Navn er påkrevd.",
+  "err.email": "Ugyldig e-postadresse.",
+  "err.phone": "Ugyldig telefonnummer.",
+  "err.address": "Leveringsadressen er ufullstendig.",
+  "order.title": "Min bestilling",
+  "order.heading": "Bestilling {ref}",
+  "order.notFound": "Bestilling {ref} ble ikke funnet på denne enheten. Hvis du bestilte fra en annen enhet, kontakt butikken med ordrenummeret.",
+  "order.error": "Feil: {msg}",
+  "order.status": "Venter på betaling",
+  "order.placedOn": "Bestilt {date}",
+  "order.step1": "1. Send bestillingen til butikken",
+  "order.step1Text": "Trykk på knappen under for å sende bestillingen på e-post. Hvis ingenting åpnes, skriv til {email} med ordrenummeret.",
+  "order.sendEmail": "Send bestilling på e-post",
+  "order.step2": "2. Gjør overføringen",
+  "order.exactAmount": "Nøyaktig beløp å overføre:",
+  "order.holder": "Kontoinnehaver",
+  "order.amount": "Beløp",
+  "order.copy": "Kopier",
   "order.noBank": "Bankopplysningene er ikke tilgjengelige ennå. Kontakt butikken før du betaler.",
   "order.refLabel": "Nummer som må oppgis i overføringens melding",
   "order.refNotice": "Uten ordrenummer kan vi ikke koble overføringen til bestillingen din. Bestillingen bekreftes når betalingen er mottatt.",
-  "order.summary": "Oppsummering", "order.copied": "Kopiert til utklippstavlen", "order.copyFailed": "Kunne ikke kopiere: marker teksten manuelt",
-  "credits.title": "Bildekreditering", "credits.intro": "Noen bilder er levert av butikken; resten er fra Wikimedia Commons under deres frie lisenser.",
-  "credits.product": "Produkt", "credits.author": "Opphavsperson", "credits.license": "Lisens", "credits.source": "Kilde", "credits.sourceLink": "Kilde", "credits.pending": "Bilde kommer snart",
-  "credits.ownAuthor": "Auto Exchange (levert bilde)", "credits.ownLicense": "Bilde levert av butikken",
-  "cat.Freinage": "Bremser", "cat.Entretien": "Vedlikehold", "cat.Allumage": "Tenning", "cat.Électricité": "Elektrisk", "cat.Suspension": "Fjæring", "cat.Moteur": "Motor", "cat.Refroidissement": "Kjøling", "cat.Visibilité": "Sikt", "cat.Éclairage": "Belysning", "cat.Pneumatiques": "Dekk", "cat.Transmission": "Transmisjon", "cat.Roulements": "Lager"
+  "order.summary": "Oppsummering",
+  "order.copied": "Kopiert til utklippstavlen",
+  "order.copyFailed": "Kunne ikke kopiere: marker teksten manuelt",
+  "credits.title": "Bildekreditering",
+  "credits.intro": "Noen bilder er levert av butikken; resten er fra Wikimedia Commons under deres frie lisenser.",
+  "credits.product": "Produkt",
+  "credits.author": "Opphavsperson",
+  "credits.license": "Lisens",
+  "credits.source": "Kilde",
+  "credits.sourceLink": "Kilde",
+  "credits.pending": "Bilde kommer snart",
+  "credits.ownAuthor": "Auto Exchange (levert bilde)",
+  "credits.ownLicense": "Bilde levert av butikken",
+  "cat.Freinage": "Bremser",
+  "cat.Entretien": "Vedlikehold",
+  "cat.Allumage": "Tenning",
+  "cat.Électricité": "Elektrisk",
+  "cat.Suspension": "Fjæring",
+  "cat.Moteur": "Motor",
+  "cat.Refroidissement": "Kjøling",
+  "cat.Visibilité": "Sikt",
+  "cat.Éclairage": "Belysning",
+  "cat.Pneumatiques": "Dekk",
+  "cat.Transmission": "Transmisjon",
+  "cat.Roulements": "Lager",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Bremseklosser foran (sett)", "description": "Sett med bremseklosser foran: friksjonsmateriale og metallplater med fjærer. Passer direkte."},
-  "disque-frein-avant": {"name": "Ventilerte bremseskiver foran (par)", "description": "Par ventilerte bremseskiver med hull og spor. Bør monteres sammen med nye bremseklosser."},
-  "filtre-huile": {"name": "Oljefilter til motor", "description": "Skrufilter med svart hus og gummipakning. For regelmessige oljeskift."},
-  "filtre-air": {"name": "Luftfilter til motor", "description": "Flatt luftfilter med gult folde-filterelement og svart gummiramme. Skiftes uten verktøy."},
-  "filtre-habitacle": {"name": "Kupéfilter med aktivt kull", "description": "Grått kupéfilter med aktivt kull og svart skumramme. Reduserer støv og lukt i kupeen."},
-  "bougies-allumage": {"name": "Tennpluggsett (4 stk.)", "description": "Sett med 4 tennplugger med hvit keramisk isolator og jordelektrode. Til bensinmotorer."},
-  "batterie-12v-60ah": {"name": "12 V 70 Ah batteri", "description": "12 V 70 Ah, 640 A, kalsium, vedlikeholdsfritt batteri. Kontroller størrelse og polaritet før kjøp."},
-  "alternateur": {"name": "Generator (alternator)", "description": "Alternator med rillet remskive og 3-pinners kontakt. Kontroller produsentens delenummer før bestilling."},
-  "demarreur": {"name": "Startmotor", "description": "Startmotor med magnetbryter og drev. Kontroller produsentens delenummer før bestilling."},
-  "amortisseur-avant": {"name": "Støtdempere (par)", "description": "Par gassdempere med forkromet stang og svart beskyttelsesmansjett. Oppgi ved bestilling om det gjelder for- eller bakaksel."},
-  "rotule-suspension": {"name": "Styrekule til fjæring", "description": "Kulledd med kronemutter, gummistøvel og flens med to monteringshull. Oppgi ved bestilling venstre eller høyre side."},
-  "bras-suspension": {"name": "Nedre bærearm (trekant)", "description": "Bærearm i smidd stål med gummibusninger i begge ender og kulledd på toppen. Oppgi ved bestilling venstre eller høyre side."},
-  "biellette-stabilisatrice": {"name": "Stabilisatorstag", "description": "Stabilisatorstag med kulledd og muttere i begge ender samt gummistøvel. Selges stykkvis."},
-  "roulement-moyeu": {"name": "Forhjulsnav med lager", "description": "Nav med integrert lager, 5 bolter og kontakt for ABS-sensor. Kontroller produsentens delenummer før bestilling."},
-  "kit-distribution": {"name": "Tannreimsett med vannpumpe", "description": "Komplett tannreimsett: tannreim, vannpumpe, stramme- og styrerulle med bolter. Skift etter produsentens anbefaling."},
-  "sonde-lambda": {"name": "Lambdasonde", "description": "Lambdasonde med ledning og kontakt. Kontroller monteringsposisjonen (før eller etter katalysatoren) før bestilling."},
-  "radiateur": {"name": "Motorkjøler", "description": "Aluminiumskjøler med plasttanker, slangetilkoblinger og monteringsfliker. Tapp av kjølevæske ved bytte."},
-  "filtre-carburant": {"name": "Drivstoffilter", "description": "Sylindrisk metalldrivstoffilter med slangetilkoblinger og pil for strømningsretning."},
-  "essuie-glace": {"name": "Viskerblader (par)", "description": "Par flate viskerblader med adaptere. Kontroller lengden for din bilmodell."},
-  "kit-embrayage": {"name": "Clutchsett (dekksel, lamell, utkoblingslager)", "description": "Komplett clutchsett: clutchdeksel, clutchlamell og utkoblingslager. Kontroller kompatibiliteten med girkassen før bestilling."}
+  "plaquettes-frein-avant": {
+   "name": "Bremseklosser foran (sett)",
+   "description": "Sett med bremseklosser foran: friksjonsmateriale og metallplater med fjærer. Passer direkte."
+  },
+  "disque-frein-avant": {
+   "name": "Ventilerte bremseskiver foran (par)",
+   "description": "Par ventilerte bremseskiver med hull og spor. Bør monteres sammen med nye bremseklosser."
+  },
+  "filtre-huile": {
+   "name": "Oljefilter til motor",
+   "description": "Skrufilter med svart hus og gummipakning. For regelmessige oljeskift."
+  },
+  "filtre-air": {
+   "name": "Luftfilter til motor",
+   "description": "Flatt luftfilter med gult folde-filterelement og svart gummiramme. Skiftes uten verktøy."
+  },
+  "filtre-habitacle": {
+   "name": "Kupéfilter med aktivt kull",
+   "description": "Grått kupéfilter med aktivt kull og svart skumramme. Reduserer støv og lukt i kupeen."
+  },
+  "bougies-allumage": {
+   "name": "Tennpluggsett (4 stk.)",
+   "description": "Sett med 4 tennplugger med hvit keramisk isolator og jordelektrode. Til bensinmotorer."
+  },
+  "batterie-12v-60ah": {
+   "name": "12 V 70 Ah batteri",
+   "description": "12 V 70 Ah, 640 A, kalsium, vedlikeholdsfritt batteri. Kontroller størrelse og polaritet før kjøp."
+  },
+  "alternateur": {
+   "name": "Generator (alternator)",
+   "description": "Alternator med rillet remskive og 3-pinners kontakt. Kontroller produsentens delenummer før bestilling."
+  },
+  "demarreur": {
+   "name": "Startmotor",
+   "description": "Startmotor med magnetbryter og drev. Kontroller produsentens delenummer før bestilling."
+  },
+  "amortisseur-avant": {
+   "name": "Støtdempere (par)",
+   "description": "Par gassdempere med forkromet stang og svart beskyttelsesmansjett. Oppgi ved bestilling om det gjelder for- eller bakaksel."
+  },
+  "rotule-suspension": {
+   "name": "Styrekule til fjæring",
+   "description": "Kulledd med kronemutter, gummistøvel og flens med to monteringshull. Oppgi ved bestilling venstre eller høyre side."
+  },
+  "bras-suspension": {
+   "name": "Nedre bærearm (trekant)",
+   "description": "Bærearm i smidd stål med gummibusninger i begge ender og kulledd på toppen. Oppgi ved bestilling venstre eller høyre side."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Stabilisatorstag",
+   "description": "Stabilisatorstag med kulledd og muttere i begge ender samt gummistøvel. Selges stykkvis."
+  },
+  "roulement-moyeu": {
+   "name": "Forhjulsnav med lager",
+   "description": "Nav med integrert lager, 5 bolter og kontakt for ABS-sensor. Kontroller produsentens delenummer før bestilling."
+  },
+  "kit-distribution": {
+   "name": "Tannreimsett med vannpumpe",
+   "description": "Komplett tannreimsett: tannreim, vannpumpe, stramme- og styrerulle med bolter. Skift etter produsentens anbefaling."
+  },
+  "sonde-lambda": {
+   "name": "Lambdasonde",
+   "description": "Lambdasonde med ledning og kontakt. Kontroller monteringsposisjonen (før eller etter katalysatoren) før bestilling."
+  },
+  "radiateur": {
+   "name": "Motorkjøler",
+   "description": "Aluminiumskjøler med plasttanker, slangetilkoblinger og monteringsfliker. Tapp av kjølevæske ved bytte."
+  },
+  "filtre-carburant": {
+   "name": "Drivstoffilter",
+   "description": "Sylindrisk metalldrivstoffilter med slangetilkoblinger og pil for strømningsretning."
+  },
+  "essuie-glace": {
+   "name": "Viskerblader (par)",
+   "description": "Par flate viskerblader med adaptere. Kontroller lengden for din bilmodell."
+  },
+  "kit-embrayage": {
+   "name": "Clutchsett (dekksel, lamell, utkoblingslager)",
+   "description": "Komplett clutchsett: clutchdeksel, clutchlamell og utkoblingslager. Kontroller kompatibiliteten med girkassen før bestilling."
+  }
  }
 }

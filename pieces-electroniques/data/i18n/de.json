@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Katalog", "nav.cart": "Warenkorb", "lang.label": "Sprache",
-  "footer.credits": "Bildnachweise", "footer.rights": "Alle Rechte vorbehalten.",
-  "index.title": "Katalog — Autoersatzteile", "index.metaDescription": "Autoersatzteile: Bremsen, Filter, Zündung, Elektrik und mehr.",
-  "index.h1": "Autoersatzteile", "index.tagline": "Ersatzteile für Privatfahrzeuge. Zahlung per Banküberweisung mit Bestellreferenz.",
-  "index.search": "Suchen: Bremsbeläge, Batterie, Lichtmaschine…", "index.searchLabel": "Suchen", "index.allCategories": "Alle Kategorien", "index.categoryLabel": "Kategorie",
-  "index.empty": "Kein Produkt entspricht Ihrer Suche.", "index.loadError": "Der Katalog konnte nicht geladen werden ({msg}).",
-  "card.add": "Hinzufügen", "card.toast": "„{name}“ wurde in den Warenkorb gelegt", "card.article": "Artikel", "card.perUnit": "je Stück", "card.noPhoto": "Foto folgt",
-  "stock.out": "Nicht auf Lager", "stock.low": "Nur noch {n} verfügbar", "stock.ok": "Auf Lager",
-  "cart.title": "Warenkorb", "cart.docTitle": "Warenkorb und Bestellung", "cart.docPrefix": "Warenkorb", "cart.empty": "Ihr Warenkorb ist leer.", "cart.browse": "Zum Katalog", "cart.loadError": "Der Warenkorb konnte nicht geladen werden ({msg}).",
-  "cart.decrease": "Verringern", "cart.increase": "Erhöhen", "cart.quantity": "Menge", "cart.remove": "Entfernen",
-  "cart.subtotal": "Zwischensumme", "cart.shipping": "Versand", "cart.free": "Kostenlos / Abholung", "cart.total": "Gesamt",
-  "cart.contact": "Ihre Angaben", "cart.name": "Vollständiger Name", "cart.email": "E-Mail", "cart.phone": "Telefon",
-  "cart.deliveryTitle": "Lieferung", "cart.delivery": "Lieferung nach Hause", "cart.freeOver": "Ab {min} Einkaufswert kostenlos, sonst {price}",
-  "cart.pickup": "Abholung", "cart.pickupNote": "Kostenlos, nach Terminvereinbarung nach Bestätigung",
-  "cart.address": "Adresse", "cart.city": "Ort", "cart.postcode": "Postleitzahl",
-  "cart.paymentTitle": "Zahlung", "cart.bankTransfer": "Banküberweisung",
+  "nav.catalogue": "Katalog",
+  "nav.cart": "Warenkorb",
+  "lang.label": "Sprache",
+  "footer.credits": "Bildnachweise",
+  "footer.rights": "Alle Rechte vorbehalten.",
+  "index.title": "Katalog — Autoersatzteile",
+  "index.metaDescription": "Autoersatzteile: Bremsen, Filter, Zündung, Elektrik und mehr.",
+  "index.h1": "Autoersatzteile",
+  "index.tagline": "Ersatzteile für Privatfahrzeuge. Zahlung per Banküberweisung mit Bestellreferenz.",
+  "index.search": "Suchen: Bremsbeläge, Batterie, Lichtmaschine…",
+  "index.searchLabel": "Suchen",
+  "index.allCategories": "Alle Kategorien",
+  "index.categoryLabel": "Kategorie",
+  "index.empty": "Kein Produkt entspricht Ihrer Suche.",
+  "index.loadError": "Der Katalog konnte nicht geladen werden ({msg}).",
+  "card.add": "Hinzufügen",
+  "card.toast": "„{name}“ wurde in den Warenkorb gelegt",
+  "card.article": "Artikel",
+  "card.perUnit": "je Stück",
+  "card.noPhoto": "Foto folgt",
+  "stock.out": "Nicht auf Lager",
+  "stock.low": "Nur noch {n} verfügbar",
+  "stock.ok": "Auf Lager",
+  "cart.title": "Warenkorb",
+  "cart.docTitle": "Warenkorb und Bestellung",
+  "cart.docPrefix": "Warenkorb",
+  "cart.empty": "Ihr Warenkorb ist leer.",
+  "cart.browse": "Zum Katalog",
+  "cart.loadError": "Der Warenkorb konnte nicht geladen werden ({msg}).",
+  "cart.decrease": "Verringern",
+  "cart.increase": "Erhöhen",
+  "cart.quantity": "Menge",
+  "cart.remove": "Entfernen",
+  "cart.subtotal": "Zwischensumme",
+  "cart.shipping": "Versand",
+  "cart.free": "Kostenlos / Abholung",
+  "cart.total": "Gesamt",
+  "cart.contact": "Ihre Angaben",
+  "cart.name": "Vollständiger Name",
+  "cart.email": "E-Mail",
+  "cart.phone": "Telefon",
+  "cart.deliveryTitle": "Lieferung",
+  "cart.delivery": "Lieferung nach Hause",
+  "cart.freeOver": "Ab {min} Einkaufswert kostenlos, sonst {price}",
+  "cart.pickup": "Abholung",
+  "cart.pickupNote": "Kostenlos, nach Terminvereinbarung nach Bestätigung",
+  "cart.address": "Adresse",
+  "cart.city": "Ort",
+  "cart.postcode": "Postleitzahl",
+  "cart.paymentTitle": "Zahlung",
+  "cart.bankTransfer": "Banküberweisung",
   "cart.bankNote": "Sie erhalten die Bankdaten und eine Bestellreferenz, die Sie im Verwendungszweck angeben. Die Bestellung wird nach Zahlungseingang bestätigt.",
-  "cart.submit": "Bestellung abschließen", "cart.hint": "Ihre Bestellung wird auf diesem Gerät gespeichert. Senden Sie sie anschließend auf der nächsten Seite per E-Mail an den Shop.",
-  "err.name": "Der Name ist erforderlich.", "err.email": "Ungültige E-Mail-Adresse.", "err.phone": "Ungültige Telefonnummer.", "err.address": "Die Lieferadresse ist unvollständig.",
-  "order.title": "Meine Bestellung", "order.heading": "Bestellung {ref}", "order.notFound": "Bestellung {ref} wurde auf diesem Gerät nicht gefunden. Falls Sie sie von einem anderen Gerät aus aufgegeben haben, kontaktieren Sie den Shop mit Ihrer Referenz.", "order.error": "Fehler: {msg}",
-  "order.status": "Zahlung ausstehend", "order.placedOn": "Aufgegeben am {date}",
-  "order.step1": "1. Bestellung an den Shop senden", "order.step1Text": "Klicken Sie unten auf die Schaltfläche, um die Bestellung per E-Mail zu senden. Öffnet sich nichts, schreiben Sie an {email} und geben Sie die Referenz an.", "order.sendEmail": "Bestellung per E-Mail senden",
-  "order.step2": "2. Überweisung tätigen", "order.exactAmount": "Genauer Überweisungsbetrag:", "order.holder": "Kontoinhaber", "order.amount": "Betrag", "order.copy": "Kopieren",
+  "cart.submit": "Bestellung abschließen",
+  "cart.hint": "Ihre Bestellung wird auf diesem Gerät gespeichert. Senden Sie sie anschließend auf der nächsten Seite per E-Mail an den Shop.",
+  "err.name": "Der Name ist erforderlich.",
+  "err.email": "Ungültige E-Mail-Adresse.",
+  "err.phone": "Ungültige Telefonnummer.",
+  "err.address": "Die Lieferadresse ist unvollständig.",
+  "order.title": "Meine Bestellung",
+  "order.heading": "Bestellung {ref}",
+  "order.notFound": "Bestellung {ref} wurde auf diesem Gerät nicht gefunden. Falls Sie sie von einem anderen Gerät aus aufgegeben haben, kontaktieren Sie den Shop mit Ihrer Referenz.",
+  "order.error": "Fehler: {msg}",
+  "order.status": "Zahlung ausstehend",
+  "order.placedOn": "Aufgegeben am {date}",
+  "order.step1": "1. Bestellung an den Shop senden",
+  "order.step1Text": "Klicken Sie unten auf die Schaltfläche, um die Bestellung per E-Mail zu senden. Öffnet sich nichts, schreiben Sie an {email} und geben Sie die Referenz an.",
+  "order.sendEmail": "Bestellung per E-Mail senden",
+  "order.step2": "2. Überweisung tätigen",
+  "order.exactAmount": "Genauer Überweisungsbetrag:",
+  "order.holder": "Kontoinhaber",
+  "order.amount": "Betrag",
+  "order.copy": "Kopieren",
   "order.noBank": "Die Bankdaten sind noch nicht verfügbar. Bitte kontaktieren Sie den Shop, bevor Sie zahlen.",
   "order.refLabel": "Referenz, die im Verwendungszweck der Überweisung angegeben werden muss",
   "order.refNotice": "Ohne die Referenz kann die Überweisung nicht Ihrer Bestellung zugeordnet werden. Die Bestellung wird nach Zahlungseingang bestätigt.",
-  "order.summary": "Übersicht", "order.copied": "In die Zwischenablage kopiert", "order.copyFailed": "Kopieren fehlgeschlagen: Text bitte manuell markieren",
-  "credits.title": "Bildnachweise", "credits.intro": "Einige Fotos stellt der Shop zur Verfügung; die übrigen stammen von Wikimedia Commons unter der jeweiligen freien Lizenz.",
-  "credits.product": "Produkt", "credits.author": "Urheber", "credits.license": "Lizenz", "credits.source": "Quelle", "credits.sourceLink": "Quelle", "credits.pending": "Foto folgt",
-  "credits.ownAuthor": "Auto Exchange (zur Verfügung gestelltes Foto)", "credits.ownLicense": "Vom Shop zur Verfügung gestelltes Foto",
-  "cat.Freinage": "Bremsen", "cat.Entretien": "Wartung", "cat.Allumage": "Zündung", "cat.Électricité": "Elektrik", "cat.Suspension": "Fahrwerk", "cat.Moteur": "Motor", "cat.Refroidissement": "Kühlung", "cat.Visibilité": "Sicht", "cat.Éclairage": "Beleuchtung", "cat.Pneumatiques": "Reifen", "cat.Transmission": "Antrieb", "cat.Roulements": "Lager"
+  "order.summary": "Übersicht",
+  "order.copied": "In die Zwischenablage kopiert",
+  "order.copyFailed": "Kopieren fehlgeschlagen: Text bitte manuell markieren",
+  "credits.title": "Bildnachweise",
+  "credits.intro": "Einige Fotos stellt der Shop zur Verfügung; die übrigen stammen von Wikimedia Commons unter der jeweiligen freien Lizenz.",
+  "credits.product": "Produkt",
+  "credits.author": "Urheber",
+  "credits.license": "Lizenz",
+  "credits.source": "Quelle",
+  "credits.sourceLink": "Quelle",
+  "credits.pending": "Foto folgt",
+  "credits.ownAuthor": "Auto Exchange (zur Verfügung gestelltes Foto)",
+  "credits.ownLicense": "Vom Shop zur Verfügung gestelltes Foto",
+  "cat.Freinage": "Bremsen",
+  "cat.Entretien": "Wartung",
+  "cat.Allumage": "Zündung",
+  "cat.Électricité": "Elektrik",
+  "cat.Suspension": "Fahrwerk",
+  "cat.Moteur": "Motor",
+  "cat.Refroidissement": "Kühlung",
+  "cat.Visibilité": "Sicht",
+  "cat.Éclairage": "Beleuchtung",
+  "cat.Pneumatiques": "Reifen",
+  "cat.Transmission": "Antrieb",
+  "cat.Roulements": "Lager",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Bremsbelagsatz vorne", "description": "Bremsbelagsatz vorne: Reibbeläge und Metallträgerplatten mit Haltefedern. Direkter Einbau."},
-  "disque-frein-avant": {"name": "Paar belüftete Bremsscheiben vorne", "description": "Paar belüftete Bremsscheiben, gebohrt und geschlitzt. Mit neuen Bremsbelägen montieren."},
-  "filtre-huile": {"name": "Motorölfilter", "description": "Ölfilter zum Anschrauben mit schwarzem Gehäuse und Gummidichtung. Für übliche Ölwechsel."},
-  "filtre-air": {"name": "Motorluftfilter", "description": "Flacher Luftfilter mit gelbem Faltenmedium und schwarzem Gummirahmen. Ohne Werkzeug wechselbar."},
-  "filtre-habitacle": {"name": "Innenraumfilter mit Aktivkohle", "description": "Grauer Innenraumfilter mit Aktivkohle und schwarzem Schaumrahmen. Reduziert Staub und Gerüche im Innenraum."},
-  "bougies-allumage": {"name": "Satz 4 Zündkerzen", "description": "Satz von 4 Zündkerzen mit weißem Keramikisolator und Massenelektrode. Für Benzinmotoren."},
-  "batterie-12v-60ah": {"name": "Batterie 12 V 70 Ah", "description": "Batterie 12 V 70 Ah, 640 A, wartungsfreie Calcium-Technik. Vor dem Kauf Maße und Polung prüfen."},
-  "alternateur": {"name": "Lichtmaschine", "description": "Lichtmaschine mit Keilriemenscheibe und dreipoligem Stecker. Herstellernummer vor der Bestellung prüfen."},
-  "demarreur": {"name": "Anlasser", "description": "Anlasser mit Magnetschalter und Ritzel. Herstellernummer vor der Bestellung prüfen."},
-  "amortisseur-avant": {"name": "Stoßdämpfer-Paar", "description": "Paar Gasdruckdämpfer mit verchromter Kolbenstange und schwarzem Schutzbalg. Achse (vorne oder hinten) vor der Bestellung prüfen."},
-  "rotule-suspension": {"name": "Traggelenk / Kugelgelenk", "description": "Kugelgelenk mit Kronenmutter, Gummimanschette und Flansch mit zwei Befestigungsbohrungen. Seite bei der Bestellung angeben."},
-  "bras-suspension": {"name": "Querlenker unten (Dreieck)", "description": "Querlenker aus geschmiedetem Stahl mit Gummilagern an beiden Enden und Kugelgelenk oben. Seite bei der Bestellung angeben."},
-  "biellette-stabilisatrice": {"name": "Stabilisatorstange (Koppelstange)", "description": "Koppelstange mit Kugelgelenken und Muttern an beiden Enden, Gummimanschette. Einzeln verkauft."},
-  "roulement-moyeu": {"name": "Radnabe vorne mit Lager", "description": "Radnabe mit integriertem Lager, 5 Radbolzen und ABS-Sensorstecker. Herstellernummer vor der Bestellung prüfen."},
-  "kit-distribution": {"name": "Zahnriemensatz mit Wasserpumpe", "description": "Zahnriemensatz: Zahnriemen, Wasserpumpe, Spannrolle und Umlenkrolle mit Schrauben. Gemäß Herstellervorgabe erneuern."},
-  "sonde-lambda": {"name": "Lambdasonde", "description": "Lambdasonde mit Kabel und Stecker. Position (vor oder nach dem Kat) vor der Bestellung prüfen."},
-  "radiateur": {"name": "Motorkühler", "description": "Aluminiumkühler mit Kunststoffbehältern, Schlauchanschlüssen und Befestigungslaschen. Beim Wechsel das Kühlsystem entleeren."},
-  "filtre-carburant": {"name": "Kraftstofffilter", "description": "Zylindrischer Kraftstofffilter aus Metall mit Schlauchtüllen und Durchflusspfeil."},
-  "essuie-glace": {"name": "Scheibenwischerblätter (Paar)", "description": "Paar flache Wischerblätter mit Adaptern. Länge für Ihr Modell prüfen."},
-  "kit-embrayage": {"name": "Kupplungssatz (Druckplatte, Scheibe, Ausrücklager)", "description": "Kompletter Kupplungssatz: Druckplatte, Kupplungsscheibe und Ausrücklager. Vor der Bestellung Eignung für das Getriebe prüfen."}
+  "plaquettes-frein-avant": {
+   "name": "Bremsbelagsatz vorne",
+   "description": "Bremsbelagsatz vorne: Reibbeläge und Metallträgerplatten mit Haltefedern. Direkter Einbau."
+  },
+  "disque-frein-avant": {
+   "name": "Paar belüftete Bremsscheiben vorne",
+   "description": "Paar belüftete Bremsscheiben, gebohrt und geschlitzt. Mit neuen Bremsbelägen montieren."
+  },
+  "filtre-huile": {
+   "name": "Motorölfilter",
+   "description": "Ölfilter zum Anschrauben mit schwarzem Gehäuse und Gummidichtung. Für übliche Ölwechsel."
+  },
+  "filtre-air": {
+   "name": "Motorluftfilter",
+   "description": "Flacher Luftfilter mit gelbem Faltenmedium und schwarzem Gummirahmen. Ohne Werkzeug wechselbar."
+  },
+  "filtre-habitacle": {
+   "name": "Innenraumfilter mit Aktivkohle",
+   "description": "Grauer Innenraumfilter mit Aktivkohle und schwarzem Schaumrahmen. Reduziert Staub und Gerüche im Innenraum."
+  },
+  "bougies-allumage": {
+   "name": "Satz 4 Zündkerzen",
+   "description": "Satz von 4 Zündkerzen mit weißem Keramikisolator und Massenelektrode. Für Benzinmotoren."
+  },
+  "batterie-12v-60ah": {
+   "name": "Batterie 12 V 70 Ah",
+   "description": "Batterie 12 V 70 Ah, 640 A, wartungsfreie Calcium-Technik. Vor dem Kauf Maße und Polung prüfen."
+  },
+  "alternateur": {
+   "name": "Lichtmaschine",
+   "description": "Lichtmaschine mit Keilriemenscheibe und dreipoligem Stecker. Herstellernummer vor der Bestellung prüfen."
+  },
+  "demarreur": {
+   "name": "Anlasser",
+   "description": "Anlasser mit Magnetschalter und Ritzel. Herstellernummer vor der Bestellung prüfen."
+  },
+  "amortisseur-avant": {
+   "name": "Stoßdämpfer-Paar",
+   "description": "Paar Gasdruckdämpfer mit verchromter Kolbenstange und schwarzem Schutzbalg. Achse (vorne oder hinten) vor der Bestellung prüfen."
+  },
+  "rotule-suspension": {
+   "name": "Traggelenk / Kugelgelenk",
+   "description": "Kugelgelenk mit Kronenmutter, Gummimanschette und Flansch mit zwei Befestigungsbohrungen. Seite bei der Bestellung angeben."
+  },
+  "bras-suspension": {
+   "name": "Querlenker unten (Dreieck)",
+   "description": "Querlenker aus geschmiedetem Stahl mit Gummilagern an beiden Enden und Kugelgelenk oben. Seite bei der Bestellung angeben."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Stabilisatorstange (Koppelstange)",
+   "description": "Koppelstange mit Kugelgelenken und Muttern an beiden Enden, Gummimanschette. Einzeln verkauft."
+  },
+  "roulement-moyeu": {
+   "name": "Radnabe vorne mit Lager",
+   "description": "Radnabe mit integriertem Lager, 5 Radbolzen und ABS-Sensorstecker. Herstellernummer vor der Bestellung prüfen."
+  },
+  "kit-distribution": {
+   "name": "Zahnriemensatz mit Wasserpumpe",
+   "description": "Zahnriemensatz: Zahnriemen, Wasserpumpe, Spannrolle und Umlenkrolle mit Schrauben. Gemäß Herstellervorgabe erneuern."
+  },
+  "sonde-lambda": {
+   "name": "Lambdasonde",
+   "description": "Lambdasonde mit Kabel und Stecker. Position (vor oder nach dem Kat) vor der Bestellung prüfen."
+  },
+  "radiateur": {
+   "name": "Motorkühler",
+   "description": "Aluminiumkühler mit Kunststoffbehältern, Schlauchanschlüssen und Befestigungslaschen. Beim Wechsel das Kühlsystem entleeren."
+  },
+  "filtre-carburant": {
+   "name": "Kraftstofffilter",
+   "description": "Zylindrischer Kraftstofffilter aus Metall mit Schlauchtüllen und Durchflusspfeil."
+  },
+  "essuie-glace": {
+   "name": "Scheibenwischerblätter (Paar)",
+   "description": "Paar flache Wischerblätter mit Adaptern. Länge für Ihr Modell prüfen."
+  },
+  "kit-embrayage": {
+   "name": "Kupplungssatz (Druckplatte, Scheibe, Ausrücklager)",
+   "description": "Kompletter Kupplungssatz: Druckplatte, Kupplungsscheibe und Ausrücklager. Vor der Bestellung Eignung für das Getriebe prüfen."
+  }
  }
 }

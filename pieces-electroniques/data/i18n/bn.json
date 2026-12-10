@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "ক্যাটালগ", "nav.cart": "কার্ট", "lang.label": "ভাষা",
-  "footer.credits": "ছবির কৃতিত্ব", "footer.rights": "সর্বস্বত্ব সংরক্ষিত।",
-  "index.title": "ক্যাটালগ — গাড়ির যন্ত্রাংশ", "index.metaDescription": "গাড়ির যন্ত্রাংশ: ব্রেক, ফিল্টার, ইগনিশন, বৈদ্যুতিক যন্ত্রাংশ এবং আরও অনেক কিছু।",
-  "index.h1": "গাড়ির যন্ত্রাংশ", "index.tagline": "ব্যক্তিগত গাড়ির যন্ত্রাংশ। অর্ডার নম্বরসহ ব্যাংক ট্রান্সফারে পেমেন্ট।",
-  "index.search": "খুঁজুন: প্যাড, ব্যাটারি, অল্টারনেটর…", "index.searchLabel": "খুঁজুন", "index.allCategories": "সব বিভাগ", "index.categoryLabel": "বিভাগ",
-  "index.empty": "আপনার অনুসন্ধানের সঙ্গে মেলে এমন কোনো পণ্য নেই।", "index.loadError": "ক্যাটালগ লোড করা যায়নি ({msg})।",
-  "card.add": "যোগ করুন", "card.toast": "«{name}» কার্টে যোগ হয়েছে", "card.article": "পণ্য", "card.perUnit": "প্রতি পিস", "card.noPhoto": "ছবি শীঘ্রই আসছে",
-  "stock.out": "স্টকে নেই", "stock.low": "মাত্র {n} টি বাকি", "stock.ok": "স্টকে আছে",
-  "cart.title": "কার্ট", "cart.docTitle": "কার্ট ও অর্ডার", "cart.docPrefix": "কার্ট", "cart.empty": "আপনার কার্ট খালি।", "cart.browse": "ক্যাটালগে যান", "cart.loadError": "কার্ট লোড করা যায়নি ({msg})।",
-  "cart.decrease": "কমান", "cart.increase": "বাড়ান", "cart.quantity": "পরিমাণ", "cart.remove": "সরান",
-  "cart.subtotal": "উপমোট", "cart.shipping": "শিপিং", "cart.free": "বিনামূল্যে / নিজে সংগ্রহ", "cart.total": "মোট",
-  "cart.contact": "আপনার তথ্য", "cart.name": "পুরো নাম", "cart.email": "ইমেইল", "cart.phone": "ফোন",
-  "cart.deliveryTitle": "ডেলিভারি", "cart.delivery": "বাসায় ডেলিভারি", "cart.freeOver": "{min} এর বেশি হলে বিনামূল্যে, নতুবা {price}",
-  "cart.pickup": "দোকান থেকে সংগ্রহ", "cart.pickupNote": "বিনামূল্যে, নিশ্চিতকরণের পর সময় ঠিক হবে",
-  "cart.address": "ঠিকানা", "cart.city": "শহর", "cart.postcode": "পোস্ট কোড",
-  "cart.paymentTitle": "পেমেন্ট", "cart.bankTransfer": "ব্যাংক ট্রান্সফার",
+  "nav.catalogue": "ক্যাটালগ",
+  "nav.cart": "কার্ট",
+  "lang.label": "ভাষা",
+  "footer.credits": "ছবির কৃতিত্ব",
+  "footer.rights": "সর্বস্বত্ব সংরক্ষিত।",
+  "index.title": "ক্যাটালগ — গাড়ির যন্ত্রাংশ",
+  "index.metaDescription": "গাড়ির যন্ত্রাংশ: ব্রেক, ফিল্টার, ইগনিশন, বৈদ্যুতিক যন্ত্রাংশ এবং আরও অনেক কিছু।",
+  "index.h1": "গাড়ির যন্ত্রাংশ",
+  "index.tagline": "ব্যক্তিগত গাড়ির যন্ত্রাংশ। অর্ডার নম্বরসহ ব্যাংক ট্রান্সফারে পেমেন্ট।",
+  "index.search": "খুঁজুন: প্যাড, ব্যাটারি, অল্টারনেটর…",
+  "index.searchLabel": "খুঁজুন",
+  "index.allCategories": "সব বিভাগ",
+  "index.categoryLabel": "বিভাগ",
+  "index.empty": "আপনার অনুসন্ধানের সঙ্গে মেলে এমন কোনো পণ্য নেই।",
+  "index.loadError": "ক্যাটালগ লোড করা যায়নি ({msg})।",
+  "card.add": "যোগ করুন",
+  "card.toast": "«{name}» কার্টে যোগ হয়েছে",
+  "card.article": "পণ্য",
+  "card.perUnit": "প্রতি পিস",
+  "card.noPhoto": "ছবি শীঘ্রই আসছে",
+  "stock.out": "স্টকে নেই",
+  "stock.low": "মাত্র {n} টি বাকি",
+  "stock.ok": "স্টকে আছে",
+  "cart.title": "কার্ট",
+  "cart.docTitle": "কার্ট ও অর্ডার",
+  "cart.docPrefix": "কার্ট",
+  "cart.empty": "আপনার কার্ট খালি।",
+  "cart.browse": "ক্যাটালগে যান",
+  "cart.loadError": "কার্ট লোড করা যায়নি ({msg})।",
+  "cart.decrease": "কমান",
+  "cart.increase": "বাড়ান",
+  "cart.quantity": "পরিমাণ",
+  "cart.remove": "সরান",
+  "cart.subtotal": "উপমোট",
+  "cart.shipping": "শিপিং",
+  "cart.free": "বিনামূল্যে / নিজে সংগ্রহ",
+  "cart.total": "মোট",
+  "cart.contact": "আপনার তথ্য",
+  "cart.name": "পুরো নাম",
+  "cart.email": "ইমেইল",
+  "cart.phone": "ফোন",
+  "cart.deliveryTitle": "ডেলিভারি",
+  "cart.delivery": "বাসায় ডেলিভারি",
+  "cart.freeOver": "{min} এর বেশি হলে বিনামূল্যে, নতুবা {price}",
+  "cart.pickup": "দোকান থেকে সংগ্রহ",
+  "cart.pickupNote": "বিনামূল্যে, নিশ্চিতকরণের পর সময় ঠিক হবে",
+  "cart.address": "ঠিকানা",
+  "cart.city": "শহর",
+  "cart.postcode": "পোস্ট কোড",
+  "cart.paymentTitle": "পেমেন্ট",
+  "cart.bankTransfer": "ব্যাংক ট্রান্সফার",
   "cart.bankNote": "আপনি ব্যাংকের বিবরণ ও একটি অর্ডার নম্বর পাবেন, যা ট্রান্সফারের বিবরণে লিখতে হবে। ট্রান্সফার পাওয়ার পর অর্ডার নিশ্চিত হবে।",
-  "cart.submit": "অর্ডার দিন", "cart.hint": "আপনার অর্ডার এই ডিভাইসে সংরক্ষিত হবে। পরের পাতায় ইমেইলের মাধ্যমে দোকানে পাঠান।",
-  "err.name": "নাম আবশ্যক।", "err.email": "ইমেইল সঠিক নয়।", "err.phone": "ফোন নম্বর সঠিক নয়।", "err.address": "ডেলিভারির ঠিকানা অসম্পূর্ণ।",
-  "order.title": "আমার অর্ডার", "order.heading": "অর্ডার {ref}", "order.notFound": "অর্ডার {ref} এই ডিভাইসে পাওয়া যায়নি। অন্য ডিভাইস থেকে দিয়ে থাকলে নম্বরসহ দোকানে যোগাযোগ করুন।", "order.error": "ত্রুটি: {msg}",
-  "order.status": "পেমেন্টের অপেক্ষায়", "order.placedOn": "{date} তারিখে দেওয়া",
-  "order.step1": "১. দোকানে অর্ডার পাঠান", "order.step1Text": "ইমেইলে অর্ডার পাঠাতে নিচের বোতামে ক্লিক করুন। কিছু না খুললে {email} ঠিকানায় অর্ডার নম্বরসহ লিখুন।", "order.sendEmail": "ইমেইলে অর্ডার পাঠান",
-  "order.step2": "২. ট্রান্সফার করুন", "order.exactAmount": "ট্রান্সফারের সঠিক পরিমাণ:", "order.holder": "হিসাবধারী", "order.amount": "পরিমাণ", "order.copy": "কপি",
+  "cart.submit": "অর্ডার দিন",
+  "cart.hint": "আপনার অর্ডার এই ডিভাইসে সংরক্ষিত হবে। পরের পাতায় ইমেইলের মাধ্যমে দোকানে পাঠান।",
+  "err.name": "নাম আবশ্যক।",
+  "err.email": "ইমেইল সঠিক নয়।",
+  "err.phone": "ফোন নম্বর সঠিক নয়।",
+  "err.address": "ডেলিভারির ঠিকানা অসম্পূর্ণ।",
+  "order.title": "আমার অর্ডার",
+  "order.heading": "অর্ডার {ref}",
+  "order.notFound": "অর্ডার {ref} এই ডিভাইসে পাওয়া যায়নি। অন্য ডিভাইস থেকে দিয়ে থাকলে নম্বরসহ দোকানে যোগাযোগ করুন।",
+  "order.error": "ত্রুটি: {msg}",
+  "order.status": "পেমেন্টের অপেক্ষায়",
+  "order.placedOn": "{date} তারিখে দেওয়া",
+  "order.step1": "১. দোকানে অর্ডার পাঠান",
+  "order.step1Text": "ইমেইলে অর্ডার পাঠাতে নিচের বোতামে ক্লিক করুন। কিছু না খুললে {email} ঠিকানায় অর্ডার নম্বরসহ লিখুন।",
+  "order.sendEmail": "ইমেইলে অর্ডার পাঠান",
+  "order.step2": "২. ট্রান্সফার করুন",
+  "order.exactAmount": "ট্রান্সফারের সঠিক পরিমাণ:",
+  "order.holder": "হিসাবধারী",
+  "order.amount": "পরিমাণ",
+  "order.copy": "কপি",
   "order.noBank": "ব্যাংকের বিবরণ এখনও প্রস্তুত নয়। পেমেন্টের আগে দোকানে যোগাযোগ করুন।",
   "order.refLabel": "ট্রান্সফারের বিবরণে যে নম্বর লিখতে হবে",
   "order.refNotice": "অর্ডার নম্বর ছাড়া ট্রান্সফার আপনার অর্ডারের সঙ্গে মেলানো যাবে না। ট্রান্সফার পাওয়ার পর অর্ডার নিশ্চিত হবে।",
-  "order.summary": "অর্ডারের সারাংশ", "order.copied": "ক্লিপবোর্ডে কপি হয়েছে", "order.copyFailed": "কপি করা যায়নি: লেখাটি হাতে সিলেক্ট করুন",
-  "credits.title": "ছবির কৃতিত্ব", "credits.intro": "কিছু ছবি দোকান সরবরাহ করেছে; বাকিগুলো Wikimedia Commons থেকে তাদের মুক্ত লাইসেন্সে নেওয়া।",
-  "credits.product": "পণ্য", "credits.author": "লেখক", "credits.license": "লাইসেন্স", "credits.source": "উৎস", "credits.sourceLink": "উৎস", "credits.pending": "ছবি শীঘ্রই আসছে",
-  "credits.ownAuthor": "Auto Exchange (সরবরাহকৃত ছবি)", "credits.ownLicense": "দোকান কর্তৃক সরবরাহকৃত ছবি",
-  "cat.Freinage": "ব্রেক", "cat.Entretien": "রক্ষণাবেক্ষণ", "cat.Allumage": "ইগনিশন", "cat.Électricité": "বিদ্যুৎ", "cat.Suspension": "সাসপেনশন", "cat.Moteur": "ইঞ্জিন", "cat.Refroidissement": "কুলিং", "cat.Visibilité": "দৃশ্যমানতা", "cat.Éclairage": "আলো", "cat.Pneumatiques": "টায়ার", "cat.Transmission": "ট্রান্সমিশন", "cat.Roulements": "বিয়ারিং"
+  "order.summary": "অর্ডারের সারাংশ",
+  "order.copied": "ক্লিপবোর্ডে কপি হয়েছে",
+  "order.copyFailed": "কপি করা যায়নি: লেখাটি হাতে সিলেক্ট করুন",
+  "credits.title": "ছবির কৃতিত্ব",
+  "credits.intro": "কিছু ছবি দোকান সরবরাহ করেছে; বাকিগুলো Wikimedia Commons থেকে তাদের মুক্ত লাইসেন্সে নেওয়া।",
+  "credits.product": "পণ্য",
+  "credits.author": "লেখক",
+  "credits.license": "লাইসেন্স",
+  "credits.source": "উৎস",
+  "credits.sourceLink": "উৎস",
+  "credits.pending": "ছবি শীঘ্রই আসছে",
+  "credits.ownAuthor": "Auto Exchange (সরবরাহকৃত ছবি)",
+  "credits.ownLicense": "দোকান কর্তৃক সরবরাহকৃত ছবি",
+  "cat.Freinage": "ব্রেক",
+  "cat.Entretien": "রক্ষণাবেক্ষণ",
+  "cat.Allumage": "ইগনিশন",
+  "cat.Électricité": "বিদ্যুৎ",
+  "cat.Suspension": "সাসপেনশন",
+  "cat.Moteur": "ইঞ্জিন",
+  "cat.Refroidissement": "কুলিং",
+  "cat.Visibilité": "দৃশ্যমানতা",
+  "cat.Éclairage": "আলো",
+  "cat.Pneumatiques": "টায়ার",
+  "cat.Transmission": "ট্রান্সমিশন",
+  "cat.Roulements": "বিয়ারিং",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "সামনের ব্রেক প্যাড (সেট)", "description": "সামনের ব্রেক প্যাডের সেট: ঘর্ষণ উপাদান ও স্প্রিংযুক্ত ধাতব প্লেট। সরাসরি লাগানো যায়।"},
-  "disque-frein-avant": {"name": "সামনের ভেন্টিলেটেড ব্রেক ডিস্ক (জোড়া)", "description": "ছিদ্র ও খাঁজযুক্ত ভেন্টিলেটেড ব্রেক ডিস্কের জোড়া। নতুন প্যাডের সঙ্গে লাগান।"},
-  "filtre-huile": {"name": "ইঞ্জিন অয়েল ফিল্টার", "description": "কালো বডি ও রাবার সিলসহ স্ক্রু-অন অয়েল ফিল্টার। নিয়মিত তেল পরিবর্তনের জন্য।"},
-  "filtre-air": {"name": "ইঞ্জিন এয়ার ফিল্টার", "description": "হলুদ প্লিটেড উপাদান ও কালো রাবার ফ্রেমের সমতল এয়ার ফিল্টার। যন্ত্র ছাড়াই বদলানো যায়।"},
-  "filtre-habitacle": {"name": "সক্রিয় কার্বন কেবিন ফিল্টার", "description": "সক্রিয় কার্বনসহ ধূসর কেবিন ফিল্টার, কালো ফোম ফ্রেমে। কেবিনের ধুলো ও গন্ধ কমায়।"},
-  "bougies-allumage": {"name": "৪টি স্পার্ক প্লাগের সেট", "description": "সাদা সিরামিক ইনসুলেটর ও গ্রাউন্ড ইলেকট্রোডসহ ৪টি স্পার্ক প্লাগ। পেট্রোল ইঞ্জিনের জন্য।"},
-  "batterie-12v-60ah": {"name": "১২ ভোল্ট ৭০ Ah ব্যাটারি", "description": "১২ ভোল্ট ৭০ Ah, ৬৪০ A, ক্যালসিয়াম, মেইনটেন্যান্স-ফ্রি ব্যাটারি। কেনার আগে আকার ও পোলারিটি দেখুন।"},
-  "alternateur": {"name": "অল্টারনেটর", "description": "খাঁজযুক্ত পুলি ও তিন-পিন কানেক্টরসহ অল্টারনেটর। অর্ডারের আগে প্রস্তুতকারকের পার্ট নম্বর মিলিয়ে নিন।"},
-  "demarreur": {"name": "স্টার্টার মোটর", "description": "সোলেনয়েড ও পিনিয়নসহ স্টার্টার মোটর। অর্ডারের আগে প্রস্তুতকারকের পার্ট নম্বর মিলিয়ে নিন।"},
-  "amortisseur-avant": {"name": "শক অ্যাবজরবার (জোড়া)", "description": "ক্রোম রড ও কালো সুরক্ষা কভারসহ গ্যাস শক অ্যাবজরবারের জোড়া। অর্ডারের আগে অ্যাক্সেল (সামনে বা পিছনে) উল্লেখ করুন।"},
-  "rotule-suspension": {"name": "সাসপেনশন বল জয়েন্ট", "description": "ক্রাউন নাট, রাবার বুট ও দুটি মাউন্টিং ছিদ্রসহ ফ্ল্যাঞ্জের বল জয়েন্ট। অর্ডারে দিক উল্লেখ করুন।"},
-  "bras-suspension": {"name": "নিচের সাসপেনশন আর্ম (ত্রিভুজাকার)", "description": "ফোরজড স্টিলের সাসপেনশন আর্ম, দু'প্রান্তে রাবার বুশ ও উপরে বল জয়েন্টসহ। অর্ডারে দিক উল্লেখ করুন।"},
-  "biellette-stabilisatrice": {"name": "স্ট্যাবিলাইজার লিংক", "description": "দু'প্রান্তে বল জয়েন্ট ও নাটসহ স্ট্যাবিলাইজার লিংক, রাবার বুটসহ। একটি করে বিক্রি হয়।"},
-  "roulement-moyeu": {"name": "বিয়ারিংসহ সামনের হুইল হাব", "description": "সংযুক্ত বিয়ারিং, ৫টি স্টাড ও ABS সেন্সর কানেক্টরসহ হাব। অর্ডারের আগে প্রস্তুতকারকের পার্ট নম্বর মিলিয়ে নিন।"},
-  "kit-distribution": {"name": "ওয়াটার পাম্পসহ টাইমিং বেল্ট কিট", "description": "সম্পূর্ণ টাইমিং কিট: দাঁতালো বেল্ট, ওয়াটার পাম্প, টেনশনার ও আইডলার পুলি, বোল্টসহ। প্রস্তুতকারকের সুপারিশ অনুযায়ী বদলান।"},
-  "sonde-lambda": {"name": "ল্যাম্বডা সেন্সর", "description": "তার ও কানেক্টরসহ ল্যাম্বডা সেন্সর। অর্ডারের আগে অবস্থান (ক্যাটালিটিক কনভার্টারের আগে বা পরে) দেখে নিন।"},
-  "radiateur": {"name": "ইঞ্জিন রেডিয়েটর", "description": "প্লাস্টিক ট্যাঙ্ক, হোস সংযোগ ও মাউন্টিং ট্যাবসহ অ্যালুমিনিয়াম রেডিয়েটর। বদলানোর সময় কুল্যান্ট বের করুন।"},
-  "filtre-carburant": {"name": "ফুয়েল ফিল্টার", "description": "হোস ফিটিং ও প্রবাহ দিক নির্দেশক তীরসহ ধাতব নলাকার ফুয়েল ফিল্টার।"},
-  "essuie-glace": {"name": "ওয়াইপার ব্লেড (জোড়া)", "description": "অ্যাডাপ্টারসহ সমতল ওয়াইপার ব্লেডের জোড়া। আপনার মডেলের দৈর্ঘ্য যাচাই করুন।"},
-  "kit-embrayage": {"name": "ক্লাচ কিট (কভার, ডিস্ক, রিলিজ বিয়ারিং)", "description": "সম্পূর্ণ ক্লাচ কিট: ক্লাচ কভার, ক্লাচ ডিস্ক ও রিলিজ বিয়ারিং। অর্ডারের আগে গিয়ারবক্সের সঙ্গে মিল দেখুন।"}
+  "plaquettes-frein-avant": {
+   "name": "সামনের ব্রেক প্যাড (সেট)",
+   "description": "সামনের ব্রেক প্যাডের সেট: ঘর্ষণ উপাদান ও স্প্রিংযুক্ত ধাতব প্লেট। সরাসরি লাগানো যায়।"
+  },
+  "disque-frein-avant": {
+   "name": "সামনের ভেন্টিলেটেড ব্রেক ডিস্ক (জোড়া)",
+   "description": "ছিদ্র ও খাঁজযুক্ত ভেন্টিলেটেড ব্রেক ডিস্কের জোড়া। নতুন প্যাডের সঙ্গে লাগান।"
+  },
+  "filtre-huile": {
+   "name": "ইঞ্জিন অয়েল ফিল্টার",
+   "description": "কালো বডি ও রাবার সিলসহ স্ক্রু-অন অয়েল ফিল্টার। নিয়মিত তেল পরিবর্তনের জন্য।"
+  },
+  "filtre-air": {
+   "name": "ইঞ্জিন এয়ার ফিল্টার",
+   "description": "হলুদ প্লিটেড উপাদান ও কালো রাবার ফ্রেমের সমতল এয়ার ফিল্টার। যন্ত্র ছাড়াই বদলানো যায়।"
+  },
+  "filtre-habitacle": {
+   "name": "সক্রিয় কার্বন কেবিন ফিল্টার",
+   "description": "সক্রিয় কার্বনসহ ধূসর কেবিন ফিল্টার, কালো ফোম ফ্রেমে। কেবিনের ধুলো ও গন্ধ কমায়।"
+  },
+  "bougies-allumage": {
+   "name": "৪টি স্পার্ক প্লাগের সেট",
+   "description": "সাদা সিরামিক ইনসুলেটর ও গ্রাউন্ড ইলেকট্রোডসহ ৪টি স্পার্ক প্লাগ। পেট্রোল ইঞ্জিনের জন্য।"
+  },
+  "batterie-12v-60ah": {
+   "name": "১২ ভোল্ট ৭০ Ah ব্যাটারি",
+   "description": "১২ ভোল্ট ৭০ Ah, ৬৪০ A, ক্যালসিয়াম, মেইনটেন্যান্স-ফ্রি ব্যাটারি। কেনার আগে আকার ও পোলারিটি দেখুন।"
+  },
+  "alternateur": {
+   "name": "অল্টারনেটর",
+   "description": "খাঁজযুক্ত পুলি ও তিন-পিন কানেক্টরসহ অল্টারনেটর। অর্ডারের আগে প্রস্তুতকারকের পার্ট নম্বর মিলিয়ে নিন।"
+  },
+  "demarreur": {
+   "name": "স্টার্টার মোটর",
+   "description": "সোলেনয়েড ও পিনিয়নসহ স্টার্টার মোটর। অর্ডারের আগে প্রস্তুতকারকের পার্ট নম্বর মিলিয়ে নিন।"
+  },
+  "amortisseur-avant": {
+   "name": "শক অ্যাবজরবার (জোড়া)",
+   "description": "ক্রোম রড ও কালো সুরক্ষা কভারসহ গ্যাস শক অ্যাবজরবারের জোড়া। অর্ডারের আগে অ্যাক্সেল (সামনে বা পিছনে) উল্লেখ করুন।"
+  },
+  "rotule-suspension": {
+   "name": "সাসপেনশন বল জয়েন্ট",
+   "description": "ক্রাউন নাট, রাবার বুট ও দুটি মাউন্টিং ছিদ্রসহ ফ্ল্যাঞ্জের বল জয়েন্ট। অর্ডারে দিক উল্লেখ করুন।"
+  },
+  "bras-suspension": {
+   "name": "নিচের সাসপেনশন আর্ম (ত্রিভুজাকার)",
+   "description": "ফোরজড স্টিলের সাসপেনশন আর্ম, দু'প্রান্তে রাবার বুশ ও উপরে বল জয়েন্টসহ। অর্ডারে দিক উল্লেখ করুন।"
+  },
+  "biellette-stabilisatrice": {
+   "name": "স্ট্যাবিলাইজার লিংক",
+   "description": "দু'প্রান্তে বল জয়েন্ট ও নাটসহ স্ট্যাবিলাইজার লিংক, রাবার বুটসহ। একটি করে বিক্রি হয়।"
+  },
+  "roulement-moyeu": {
+   "name": "বিয়ারিংসহ সামনের হুইল হাব",
+   "description": "সংযুক্ত বিয়ারিং, ৫টি স্টাড ও ABS সেন্সর কানেক্টরসহ হাব। অর্ডারের আগে প্রস্তুতকারকের পার্ট নম্বর মিলিয়ে নিন।"
+  },
+  "kit-distribution": {
+   "name": "ওয়াটার পাম্পসহ টাইমিং বেল্ট কিট",
+   "description": "সম্পূর্ণ টাইমিং কিট: দাঁতালো বেল্ট, ওয়াটার পাম্প, টেনশনার ও আইডলার পুলি, বোল্টসহ। প্রস্তুতকারকের সুপারিশ অনুযায়ী বদলান।"
+  },
+  "sonde-lambda": {
+   "name": "ল্যাম্বডা সেন্সর",
+   "description": "তার ও কানেক্টরসহ ল্যাম্বডা সেন্সর। অর্ডারের আগে অবস্থান (ক্যাটালিটিক কনভার্টারের আগে বা পরে) দেখে নিন।"
+  },
+  "radiateur": {
+   "name": "ইঞ্জিন রেডিয়েটর",
+   "description": "প্লাস্টিক ট্যাঙ্ক, হোস সংযোগ ও মাউন্টিং ট্যাবসহ অ্যালুমিনিয়াম রেডিয়েটর। বদলানোর সময় কুল্যান্ট বের করুন।"
+  },
+  "filtre-carburant": {
+   "name": "ফুয়েল ফিল্টার",
+   "description": "হোস ফিটিং ও প্রবাহ দিক নির্দেশক তীরসহ ধাতব নলাকার ফুয়েল ফিল্টার।"
+  },
+  "essuie-glace": {
+   "name": "ওয়াইপার ব্লেড (জোড়া)",
+   "description": "অ্যাডাপ্টারসহ সমতল ওয়াইপার ব্লেডের জোড়া। আপনার মডেলের দৈর্ঘ্য যাচাই করুন।"
+  },
+  "kit-embrayage": {
+   "name": "ক্লাচ কিট (কভার, ডিস্ক, রিলিজ বিয়ারিং)",
+   "description": "সম্পূর্ণ ক্লাচ কিট: ক্লাচ কভার, ক্লাচ ডিস্ক ও রিলিজ বিয়ারিং। অর্ডারের আগে গিয়ারবক্সের সঙ্গে মিল দেখুন।"
+  }
  }
 }

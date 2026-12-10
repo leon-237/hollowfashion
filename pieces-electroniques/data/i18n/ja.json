@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "カタログ", "nav.cart": "カート", "lang.label": "言語",
-  "footer.credits": "写真のクレジット", "footer.rights": "All rights reserved.",
-  "index.title": "カタログ — 自動車部品", "index.metaDescription": "自動車部品：ブレーキ、フィルター、点火系、電装品など。",
-  "index.h1": "自動車部品", "index.tagline": "乗用車向けの補修部品。注文番号を添えた銀行振込でお支払いいただけます。",
-  "index.search": "検索：ブレーキパッド、バッテリー、オルタネーター…", "index.searchLabel": "検索", "index.allCategories": "すべてのカテゴリー", "index.categoryLabel": "カテゴリー",
-  "index.empty": "検索条件に一致する商品はありません。", "index.loadError": "カタログを読み込めませんでした（{msg}）。",
-  "card.add": "カートに入れる", "card.toast": "「{name}」をカートに追加しました", "card.article": "商品", "card.perUnit": "個", "card.noPhoto": "写真は近日公開",
-  "stock.out": "在庫切れ", "stock.low": "残り {n} 点", "stock.ok": "在庫あり",
-  "cart.title": "カート", "cart.docTitle": "カートと注文", "cart.docPrefix": "カート", "cart.empty": "カートは空です。", "cart.browse": "カタログを見る", "cart.loadError": "カートを読み込めませんでした（{msg}）。",
-  "cart.decrease": "減らす", "cart.increase": "増やす", "cart.quantity": "数量", "cart.remove": "削除",
-  "cart.subtotal": "小計", "cart.shipping": "送料", "cart.free": "無料 / 店頭受け取り", "cart.total": "合計",
-  "cart.contact": "お客様情報", "cart.name": "氏名", "cart.email": "メールアドレス", "cart.phone": "電話番号",
-  "cart.deliveryTitle": "配送方法", "cart.delivery": "自宅へ配送", "cart.freeOver": "{min} 以上で送料無料、それ以外は {price}",
-  "cart.pickup": "店頭受け取り", "cart.pickupNote": "無料、確認後に日時を調整します",
-  "cart.address": "住所", "cart.city": "市区町村", "cart.postcode": "郵便番号",
-  "cart.paymentTitle": "お支払い", "cart.bankTransfer": "銀行振込",
+  "nav.catalogue": "カタログ",
+  "nav.cart": "カート",
+  "lang.label": "言語",
+  "footer.credits": "写真のクレジット",
+  "footer.rights": "All rights reserved.",
+  "index.title": "カタログ — 自動車部品",
+  "index.metaDescription": "自動車部品：ブレーキ、フィルター、点火系、電装品など。",
+  "index.h1": "自動車部品",
+  "index.tagline": "乗用車向けの補修部品。注文番号を添えた銀行振込でお支払いいただけます。",
+  "index.search": "検索：ブレーキパッド、バッテリー、オルタネーター…",
+  "index.searchLabel": "検索",
+  "index.allCategories": "すべてのカテゴリー",
+  "index.categoryLabel": "カテゴリー",
+  "index.empty": "検索条件に一致する商品はありません。",
+  "index.loadError": "カタログを読み込めませんでした（{msg}）。",
+  "card.add": "カートに入れる",
+  "card.toast": "「{name}」をカートに追加しました",
+  "card.article": "商品",
+  "card.perUnit": "個",
+  "card.noPhoto": "写真は近日公開",
+  "stock.out": "在庫切れ",
+  "stock.low": "残り {n} 点",
+  "stock.ok": "在庫あり",
+  "cart.title": "カート",
+  "cart.docTitle": "カートと注文",
+  "cart.docPrefix": "カート",
+  "cart.empty": "カートは空です。",
+  "cart.browse": "カタログを見る",
+  "cart.loadError": "カートを読み込めませんでした（{msg}）。",
+  "cart.decrease": "減らす",
+  "cart.increase": "増やす",
+  "cart.quantity": "数量",
+  "cart.remove": "削除",
+  "cart.subtotal": "小計",
+  "cart.shipping": "送料",
+  "cart.free": "無料 / 店頭受け取り",
+  "cart.total": "合計",
+  "cart.contact": "お客様情報",
+  "cart.name": "氏名",
+  "cart.email": "メールアドレス",
+  "cart.phone": "電話番号",
+  "cart.deliveryTitle": "配送方法",
+  "cart.delivery": "自宅へ配送",
+  "cart.freeOver": "{min} 以上で送料無料、それ以外は {price}",
+  "cart.pickup": "店頭受け取り",
+  "cart.pickupNote": "無料、確認後に日時を調整します",
+  "cart.address": "住所",
+  "cart.city": "市区町村",
+  "cart.postcode": "郵便番号",
+  "cart.paymentTitle": "お支払い",
+  "cart.bankTransfer": "銀行振込",
   "cart.bankNote": "振込先情報と、振込時の摘要欄に記入する注文番号が表示されます。入金確認後に注文を確定します。",
-  "cart.submit": "注文を確定する", "cart.hint": "注文はこの端末に保存されます。次のページでメールにより店舗へ送信してください。",
-  "err.name": "氏名を入力してください。", "err.email": "メールアドレスの形式が正しくありません。", "err.phone": "電話番号の形式が正しくありません。", "err.address": "配送先住所が未入力の項目があります。",
-  "order.title": "注文内容", "order.heading": "注文 {ref}", "order.notFound": "この端末に注文 {ref} は見つかりません。別の端末で注文した場合は、注文番号を添えて店舗へお問い合わせください。", "order.error": "エラー：{msg}",
-  "order.status": "お支払い待ち", "order.placedOn": "{date} に注文",
-  "order.step1": "1. 店舗へ注文を送信", "order.step1Text": "下のボタンを押すとメールで注文を送信できます。メールが開かない場合は、{email} 宛に注文番号を記載してご連絡ください。", "order.sendEmail": "メールで注文を送る",
-  "order.step2": "2. 振込を行う", "order.exactAmount": "振込金額（正確な金額）：", "order.holder": "口座名義", "order.amount": "金額", "order.copy": "コピー",
+  "cart.submit": "注文を確定する",
+  "cart.hint": "注文はこの端末に保存されます。次のページでメールにより店舗へ送信してください。",
+  "err.name": "氏名を入力してください。",
+  "err.email": "メールアドレスの形式が正しくありません。",
+  "err.phone": "電話番号の形式が正しくありません。",
+  "err.address": "配送先住所が未入力の項目があります。",
+  "order.title": "注文内容",
+  "order.heading": "注文 {ref}",
+  "order.notFound": "この端末に注文 {ref} は見つかりません。別の端末で注文した場合は、注文番号を添えて店舗へお問い合わせください。",
+  "order.error": "エラー：{msg}",
+  "order.status": "お支払い待ち",
+  "order.placedOn": "{date} に注文",
+  "order.step1": "1. 店舗へ注文を送信",
+  "order.step1Text": "下のボタンを押すとメールで注文を送信できます。メールが開かない場合は、{email} 宛に注文番号を記載してご連絡ください。",
+  "order.sendEmail": "メールで注文を送る",
+  "order.step2": "2. 振込を行う",
+  "order.exactAmount": "振込金額（正確な金額）：",
+  "order.holder": "口座名義",
+  "order.amount": "金額",
+  "order.copy": "コピー",
   "order.noBank": "振込先情報は現在準備中です。お支払い前に店舗へお問い合わせください。",
   "order.refLabel": "振込の摘要欄に記入する番号",
   "order.refNotice": "注文番号がないと振込をご注文と照合できません。入金確認後に注文を確定します。",
-  "order.summary": "注文の内容", "order.copied": "クリップボードにコピーしました", "order.copyFailed": "コピーできませんでした。文字を手動で選択してください",
-  "credits.title": "写真のクレジット", "credits.intro": "一部の写真は店舗より提供されたものです。その他は Wikimedia Commons から、各自の自由ライセンスに基づいて使用しています。",
-  "credits.product": "商品", "credits.author": "作者", "credits.license": "ライセンス", "credits.source": "出典", "credits.sourceLink": "出典", "credits.pending": "写真は近日公開",
-  "credits.ownAuthor": "Auto Exchange（提供写真）", "credits.ownLicense": "店舗提供の写真",
-  "cat.Freinage": "ブレーキ", "cat.Entretien": "メンテナンス", "cat.Allumage": "点火系", "cat.Électricité": "電装品", "cat.Suspension": "サスペンション", "cat.Moteur": "エンジン", "cat.Refroidissement": "冷却系", "cat.Visibilité": "視界", "cat.Éclairage": "灯火類", "cat.Pneumatiques": "タイヤ", "cat.Transmission": "トランスミッション", "cat.Roulements": "ベアリング"
+  "order.summary": "注文の内容",
+  "order.copied": "クリップボードにコピーしました",
+  "order.copyFailed": "コピーできませんでした。文字を手動で選択してください",
+  "credits.title": "写真のクレジット",
+  "credits.intro": "一部の写真は店舗より提供されたものです。その他は Wikimedia Commons から、各自の自由ライセンスに基づいて使用しています。",
+  "credits.product": "商品",
+  "credits.author": "作者",
+  "credits.license": "ライセンス",
+  "credits.source": "出典",
+  "credits.sourceLink": "出典",
+  "credits.pending": "写真は近日公開",
+  "credits.ownAuthor": "Auto Exchange（提供写真）",
+  "credits.ownLicense": "店舗提供の写真",
+  "cat.Freinage": "ブレーキ",
+  "cat.Entretien": "メンテナンス",
+  "cat.Allumage": "点火系",
+  "cat.Électricité": "電装品",
+  "cat.Suspension": "サスペンション",
+  "cat.Moteur": "エンジン",
+  "cat.Refroidissement": "冷却系",
+  "cat.Visibilité": "視界",
+  "cat.Éclairage": "灯火類",
+  "cat.Pneumatiques": "タイヤ",
+  "cat.Transmission": "トランスミッション",
+  "cat.Roulements": "ベアリング",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "フロントブレーキパッド（セット）", "description": "フロントブレーキパッドのセット。摩擦材とスプリング付き金属プレートで構成。取り付けはそのままで可能です。"},
-  "disque-frein-avant": {"name": "フロントベンチレーテッドブレーキディスク（2枚組）", "description": "穴あき・溝入りのベンチレーテッドブレーキディスク2枚組。新しいパッドと一緒に交換してください。"},
-  "filtre-huile": {"name": "エンジンオイルフィルター", "description": "黒いケースとゴムシール付きのスピンオン式オイルフィルター。定期的なオイル交換用。"},
-  "filtre-air": {"name": "エアクリーナーエレメント", "description": "黄色いプリーツ素材と黒いゴム枠の平型エアフィルター。工具不要で交換できます。"},
-  "filtre-habitacle": {"name": "活性炭入りキャビンフィルター", "description": "活性炭入りのグレーのキャビンフィルター。黒いフォーム枠付き。車内のホコリや臭いを低減します。"},
-  "bougies-allumage": {"name": "スパークプラグ（4本セット）", "description": "白いセラミック絶縁体と接地電極を備えた4本セット。ガソリンエンジン用。"},
-  "batterie-12v-60ah": {"name": "12V 70Ah バッテリー", "description": "12V 70Ah、640A、カルシウム系のメンテナンスフリーバッテリー。購入前にサイズと極性をご確認ください。"},
-  "alternateur": {"name": "オルタネーター（発電機）", "description": "溝付きプーリーと3極コネクターを備えたオルタネーター。ご注文前にメーカー品番をご確認ください。"},
-  "demarreur": {"name": "スターターモーター", "description": "ソレノイドとピニオンを備えたスターターモーター。ご注文前にメーカー品番をご確認ください。"},
-  "amortisseur-avant": {"name": "ショックアブソーバー（2本組）", "description": "クロームロッドと黒い保護ブーツ付きのガス封入式ショックアブソーバー2本組。ご注文時に車軸（前または後）をお知らせください。"},
-  "rotule-suspension": {"name": "サスペンションボールジョイント", "description": "クラウンナット、ゴムブーツ、2つの取付穴を持つフランジ付きボールジョイント。ご注文時に左右をお知らせください。"},
-  "bras-suspension": {"name": "ロワアーム（三角形）", "description": "両端にゴムブッシュ、上部にボールジョイントを備えた鍛造スチール製のサスペンションアーム。ご注文時に左右をお知らせください。"},
-  "biellette-stabilisatrice": {"name": "スタビライザーリンク", "description": "両端にボールジョイントとナット、ゴムブーツを備えたスタビライザーリンク。1本単位で販売。"},
-  "roulement-moyeu": {"name": "ベアリング一体型フロントハブ", "description": "一体型ベアリング、5本のスタッド、ABSセンサーコネクターを備えたハブ。ご注文前にメーカー品番をご確認ください。"},
-  "kit-distribution": {"name": "ウォーターポンプ付きタイミングベルトキット", "description": "タイミングベルト、ウォーターポンプ、テンショナーとアイドラープーリーを、ボルト付きで一式にしたキット。メーカー推奨に従って交換してください。"},
-  "sonde-lambda": {"name": "O2センサー（ラムダセンサー）", "description": "ハーネスとコネクター付きのO2センサー。ご注文前に取付位置（触媒の前後）をご確認ください。"},
-  "radiateur": {"name": "エンジンラジエーター", "description": "樹脂製タンク、ホース接続部、取付タブを備えたアルミ製ラジエーター。交換時はクーラントを抜いてください。"},
-  "filtre-carburant": {"name": "燃料フィルター", "description": "ホース継手と流れ方向の矢印を備えた金属製の円筒型燃料フィルター。"},
-  "essuie-glace": {"name": "ワイパーブレード（2本組）", "description": "アダプター付きのフラット型ワイパーブレード2本組。お車の機種に合う長さかご確認ください。"},
-  "kit-embrayage": {"name": "クラッチキット（カバー、ディスク、レリーズベアリング）", "description": "クラッチカバー、クラッチディスク、レリーズベアリングの一式キット。ご注文前にトランスミッションとの適合をご確認ください。"}
+  "plaquettes-frein-avant": {
+   "name": "フロントブレーキパッド（セット）",
+   "description": "フロントブレーキパッドのセット。摩擦材とスプリング付き金属プレートで構成。取り付けはそのままで可能です。"
+  },
+  "disque-frein-avant": {
+   "name": "フロントベンチレーテッドブレーキディスク（2枚組）",
+   "description": "穴あき・溝入りのベンチレーテッドブレーキディスク2枚組。新しいパッドと一緒に交換してください。"
+  },
+  "filtre-huile": {
+   "name": "エンジンオイルフィルター",
+   "description": "黒いケースとゴムシール付きのスピンオン式オイルフィルター。定期的なオイル交換用。"
+  },
+  "filtre-air": {
+   "name": "エアクリーナーエレメント",
+   "description": "黄色いプリーツ素材と黒いゴム枠の平型エアフィルター。工具不要で交換できます。"
+  },
+  "filtre-habitacle": {
+   "name": "活性炭入りキャビンフィルター",
+   "description": "活性炭入りのグレーのキャビンフィルター。黒いフォーム枠付き。車内のホコリや臭いを低減します。"
+  },
+  "bougies-allumage": {
+   "name": "スパークプラグ（4本セット）",
+   "description": "白いセラミック絶縁体と接地電極を備えた4本セット。ガソリンエンジン用。"
+  },
+  "batterie-12v-60ah": {
+   "name": "12V 70Ah バッテリー",
+   "description": "12V 70Ah、640A、カルシウム系のメンテナンスフリーバッテリー。購入前にサイズと極性をご確認ください。"
+  },
+  "alternateur": {
+   "name": "オルタネーター（発電機）",
+   "description": "溝付きプーリーと3極コネクターを備えたオルタネーター。ご注文前にメーカー品番をご確認ください。"
+  },
+  "demarreur": {
+   "name": "スターターモーター",
+   "description": "ソレノイドとピニオンを備えたスターターモーター。ご注文前にメーカー品番をご確認ください。"
+  },
+  "amortisseur-avant": {
+   "name": "ショックアブソーバー（2本組）",
+   "description": "クロームロッドと黒い保護ブーツ付きのガス封入式ショックアブソーバー2本組。ご注文時に車軸（前または後）をお知らせください。"
+  },
+  "rotule-suspension": {
+   "name": "サスペンションボールジョイント",
+   "description": "クラウンナット、ゴムブーツ、2つの取付穴を持つフランジ付きボールジョイント。ご注文時に左右をお知らせください。"
+  },
+  "bras-suspension": {
+   "name": "ロワアーム（三角形）",
+   "description": "両端にゴムブッシュ、上部にボールジョイントを備えた鍛造スチール製のサスペンションアーム。ご注文時に左右をお知らせください。"
+  },
+  "biellette-stabilisatrice": {
+   "name": "スタビライザーリンク",
+   "description": "両端にボールジョイントとナット、ゴムブーツを備えたスタビライザーリンク。1本単位で販売。"
+  },
+  "roulement-moyeu": {
+   "name": "ベアリング一体型フロントハブ",
+   "description": "一体型ベアリング、5本のスタッド、ABSセンサーコネクターを備えたハブ。ご注文前にメーカー品番をご確認ください。"
+  },
+  "kit-distribution": {
+   "name": "ウォーターポンプ付きタイミングベルトキット",
+   "description": "タイミングベルト、ウォーターポンプ、テンショナーとアイドラープーリーを、ボルト付きで一式にしたキット。メーカー推奨に従って交換してください。"
+  },
+  "sonde-lambda": {
+   "name": "O2センサー（ラムダセンサー）",
+   "description": "ハーネスとコネクター付きのO2センサー。ご注文前に取付位置（触媒の前後）をご確認ください。"
+  },
+  "radiateur": {
+   "name": "エンジンラジエーター",
+   "description": "樹脂製タンク、ホース接続部、取付タブを備えたアルミ製ラジエーター。交換時はクーラントを抜いてください。"
+  },
+  "filtre-carburant": {
+   "name": "燃料フィルター",
+   "description": "ホース継手と流れ方向の矢印を備えた金属製の円筒型燃料フィルター。"
+  },
+  "essuie-glace": {
+   "name": "ワイパーブレード（2本組）",
+   "description": "アダプター付きのフラット型ワイパーブレード2本組。お車の機種に合う長さかご確認ください。"
+  },
+  "kit-embrayage": {
+   "name": "クラッチキット（カバー、ディスク、レリーズベアリング）",
+   "description": "クラッチカバー、クラッチディスク、レリーズベアリングの一式キット。ご注文前にトランスミッションとの適合をご確認ください。"
+  }
  }
 }
