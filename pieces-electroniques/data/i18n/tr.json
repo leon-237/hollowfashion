@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Katalog", "nav.cart": "Sepet", "lang.label": "Dil",
-  "footer.credits": "Fotoğraf kredileri", "footer.rights": "Tüm hakları saklıdır.",
-  "index.title": "Katalog — oto yedek parça", "index.metaDescription": "Oto yedek parçalar: fren, filtre, ateşleme, elektrik ve daha fazlası.",
-  "index.h1": "Oto yedek parçalar", "index.tagline": "Binek araçlar için yedek parçalar. Sipariş referansıyla banka havalesi ile ödeme.",
-  "index.search": "Ara: balata, akü, alternatör…", "index.searchLabel": "Ara", "index.allCategories": "Tüm kategoriler", "index.categoryLabel": "Kategori",
-  "index.empty": "Aramanızla eşleşen ürün yok.", "index.loadError": "Katalog yüklenemedi ({msg}).",
-  "card.add": "Ekle", "card.toast": "«{name}» sepete eklendi", "card.article": "Ürün", "card.perUnit": "adet", "card.noPhoto": "Fotoğraf yakında",
-  "stock.out": "Stokta yok", "stock.low": "Yalnızca {n} adet kaldı", "stock.ok": "Stokta",
-  "cart.title": "Sepet", "cart.docTitle": "Sepet ve sipariş", "cart.docPrefix": "Sepet", "cart.empty": "Sepetiniz boş.", "cart.browse": "Kataloğa git", "cart.loadError": "Sepet yüklenemedi ({msg}).",
-  "cart.decrease": "Azalt", "cart.increase": "Artır", "cart.quantity": "Adet", "cart.remove": "Kaldır",
-  "cart.subtotal": "Ara toplam", "cart.shipping": "Kargo", "cart.free": "Ücretsiz / teslim alma", "cart.total": "Toplam",
-  "cart.contact": "Bilgileriniz", "cart.name": "Ad soyad", "cart.email": "E-posta", "cart.phone": "Telefon",
-  "cart.deliveryTitle": "Teslimat", "cart.delivery": "Adrese teslimat", "cart.freeOver": "{min} üzeri alışverişte ücretsiz, aksi halde {price}",
-  "cart.pickup": "Teslim alma", "cart.pickupNote": "Ücretsiz, onaydan sonra randevuyla",
-  "cart.address": "Adres", "cart.city": "Şehir", "cart.postcode": "Posta kodu",
-  "cart.paymentTitle": "Ödeme", "cart.bankTransfer": "Banka havalesi",
+  "nav.catalogue": "Katalog",
+  "nav.cart": "Sepet",
+  "lang.label": "Dil",
+  "footer.credits": "Fotoğraf kredileri",
+  "footer.rights": "Tüm hakları saklıdır.",
+  "index.title": "Katalog — oto yedek parça",
+  "index.metaDescription": "Oto yedek parçalar: fren, filtre, ateşleme, elektrik ve daha fazlası.",
+  "index.h1": "Oto yedek parçalar",
+  "index.tagline": "Binek araçlar için yedek parçalar. Sipariş referansıyla banka havalesi ile ödeme.",
+  "index.search": "Ara: balata, akü, alternatör…",
+  "index.searchLabel": "Ara",
+  "index.allCategories": "Tüm kategoriler",
+  "index.categoryLabel": "Kategori",
+  "index.empty": "Aramanızla eşleşen ürün yok.",
+  "index.loadError": "Katalog yüklenemedi ({msg}).",
+  "card.add": "Ekle",
+  "card.toast": "«{name}» sepete eklendi",
+  "card.article": "Ürün",
+  "card.perUnit": "adet",
+  "card.noPhoto": "Fotoğraf yakında",
+  "stock.out": "Stokta yok",
+  "stock.low": "Yalnızca {n} adet kaldı",
+  "stock.ok": "Stokta",
+  "cart.title": "Sepet",
+  "cart.docTitle": "Sepet ve sipariş",
+  "cart.docPrefix": "Sepet",
+  "cart.empty": "Sepetiniz boş.",
+  "cart.browse": "Kataloğa git",
+  "cart.loadError": "Sepet yüklenemedi ({msg}).",
+  "cart.decrease": "Azalt",
+  "cart.increase": "Artır",
+  "cart.quantity": "Adet",
+  "cart.remove": "Kaldır",
+  "cart.subtotal": "Ara toplam",
+  "cart.shipping": "Kargo",
+  "cart.free": "Ücretsiz / teslim alma",
+  "cart.total": "Toplam",
+  "cart.contact": "Bilgileriniz",
+  "cart.name": "Ad soyad",
+  "cart.email": "E-posta",
+  "cart.phone": "Telefon",
+  "cart.deliveryTitle": "Teslimat",
+  "cart.delivery": "Adrese teslimat",
+  "cart.freeOver": "{min} üzeri alışverişte ücretsiz, aksi halde {price}",
+  "cart.pickup": "Teslim alma",
+  "cart.pickupNote": "Ücretsiz, onaydan sonra randevuyla",
+  "cart.address": "Adres",
+  "cart.city": "Şehir",
+  "cart.postcode": "Posta kodu",
+  "cart.paymentTitle": "Ödeme",
+  "cart.bankTransfer": "Banka havalesi",
   "cart.bankNote": "Banka bilgilerini ve açıklamaya yazmanız gereken bir sipariş referansı alacaksınız. Sipariş, havale ulaştığında onaylanır.",
-  "cart.submit": "Siparişi onayla", "cart.hint": "Siparişiniz bu cihazda kaydedilir. Ardından bir sonraki sayfadan e-posta ile mağazaya gönderin.",
-  "err.name": "Ad soyad zorunludur.", "err.email": "Geçersiz e-posta adresi.", "err.phone": "Geçersiz telefon numarası.", "err.address": "Teslimat adresi eksik.",
-  "order.title": "Siparişim", "order.heading": "Sipariş {ref}", "order.notFound": "{ref} numaralı sipariş bu cihazda bulunamadı. Başka bir cihazdan verdiyseniz referansınızla mağazaya başvurun.", "order.error": "Hata: {msg}",
-  "order.status": "Ödeme bekleniyor", "order.placedOn": "{date} tarihinde verildi",
-  "order.step1": "1. Siparişi mağazaya gönderin", "order.step1Text": "Siparişi e-posta ile göndermek için aşağıdaki düğmeye tıklayın. Hiçbir şey açılmazsa {email} adresine referansınızla yazın.", "order.sendEmail": "Siparişi e-postayla gönder",
-  "order.step2": "2. Havaleyi yapın", "order.exactAmount": "Havale edilecek tam tutar:", "order.holder": "Hesap sahibi", "order.amount": "Tutar", "order.copy": "Kopyala",
+  "cart.submit": "Siparişi onayla",
+  "cart.hint": "Siparişiniz bu cihazda kaydedilir. Ardından bir sonraki sayfadan e-posta ile mağazaya gönderin.",
+  "err.name": "Ad soyad zorunludur.",
+  "err.email": "Geçersiz e-posta adresi.",
+  "err.phone": "Geçersiz telefon numarası.",
+  "err.address": "Teslimat adresi eksik.",
+  "order.title": "Siparişim",
+  "order.heading": "Sipariş {ref}",
+  "order.notFound": "{ref} numaralı sipariş bu cihazda bulunamadı. Başka bir cihazdan verdiyseniz referansınızla mağazaya başvurun.",
+  "order.error": "Hata: {msg}",
+  "order.status": "Ödeme bekleniyor",
+  "order.placedOn": "{date} tarihinde verildi",
+  "order.step1": "1. Siparişi mağazaya gönderin",
+  "order.step1Text": "Siparişi e-posta ile göndermek için aşağıdaki düğmeye tıklayın. Hiçbir şey açılmazsa {email} adresine referansınızla yazın.",
+  "order.sendEmail": "Siparişi e-postayla gönder",
+  "order.step2": "2. Havaleyi yapın",
+  "order.exactAmount": "Havale edilecek tam tutar:",
+  "order.holder": "Hesap sahibi",
+  "order.amount": "Tutar",
+  "order.copy": "Kopyala",
   "order.noBank": "Banka bilgileri henüz hazır değil. Ödeme yapmadan önce mağazayla iletişime geçin.",
   "order.refLabel": "Havale açıklamasına yazılacak referans",
   "order.refNotice": "Referans olmadan havale siparişinizle eşleştirilemez. Sipariş, havale ulaştığında onaylanır.",
-  "order.summary": "Özet", "order.copied": "Panoya kopyalandı", "order.copyFailed": "Kopyalanamadı: metni elle seçin",
-  "credits.title": "Fotoğraf kredileri", "credits.intro": "Bazı fotoğrafları mağaza sağlamıştır; diğerleri, kendi özgür lisansları altında Wikimedia Commons'tan alınmıştır.",
-  "credits.product": "Ürün", "credits.author": "Yazar", "credits.license": "Lisans", "credits.source": "Kaynak", "credits.sourceLink": "Kaynak", "credits.pending": "Fotoğraf yakında",
-  "credits.ownAuthor": "Auto Exchange (sağlanan fotoğraf)", "credits.ownLicense": "Mağaza tarafından sağlanan fotoğraf",
-  "cat.Freinage": "Fren", "cat.Entretien": "Bakım", "cat.Allumage": "Ateşleme", "cat.Électricité": "Elektrik", "cat.Suspension": "Süspansiyon", "cat.Moteur": "Motor", "cat.Refroidissement": "Soğutma", "cat.Visibilité": "Görüş", "cat.Éclairage": "Aydınlatma", "cat.Pneumatiques": "Lastik", "cat.Transmission": "Şanzıman", "cat.Roulements": "Rulmanlar"
+  "order.summary": "Özet",
+  "order.copied": "Panoya kopyalandı",
+  "order.copyFailed": "Kopyalanamadı: metni elle seçin",
+  "credits.title": "Fotoğraf kredileri",
+  "credits.intro": "Bazı fotoğrafları mağaza sağlamıştır; diğerleri, kendi özgür lisansları altında Wikimedia Commons'tan alınmıştır.",
+  "credits.product": "Ürün",
+  "credits.author": "Yazar",
+  "credits.license": "Lisans",
+  "credits.source": "Kaynak",
+  "credits.sourceLink": "Kaynak",
+  "credits.pending": "Fotoğraf yakında",
+  "credits.ownAuthor": "Auto Exchange (sağlanan fotoğraf)",
+  "credits.ownLicense": "Mağaza tarafından sağlanan fotoğraf",
+  "cat.Freinage": "Fren",
+  "cat.Entretien": "Bakım",
+  "cat.Allumage": "Ateşleme",
+  "cat.Électricité": "Elektrik",
+  "cat.Suspension": "Süspansiyon",
+  "cat.Moteur": "Motor",
+  "cat.Refroidissement": "Soğutma",
+  "cat.Visibilité": "Görüş",
+  "cat.Éclairage": "Aydınlatma",
+  "cat.Pneumatiques": "Lastik",
+  "cat.Transmission": "Şanzıman",
+  "cat.Roulements": "Rulmanlar",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Ön fren balata takımı", "description": "Ön fren balata takımı: sürtünme malzemesi ve yaylı metal taban plakaları. Doğrudan montaj."},
-  "disque-frein-avant": {"name": "Ön havalandırmalı fren diski (çift)", "description": "Delikli ve oluklu havalandırmalı fren diski çifti. Yeni balatalarla birlikte takın."},
-  "filtre-huile": {"name": "Motor yağ filtresi", "description": "Siyah gövdeli, kauçuk contalı vidalı yağ filtresi. Düzenli yağ değişimleri için."},
-  "filtre-air": {"name": "Motor hava filtresi", "description": "Sarı kıvrımlı filtre malzemeli, siyah kauçuk çerçeveli yassı hava filtresi. Aletsiz değiştirilir."},
-  "filtre-habitacle": {"name": "Aktif karbonlu kabin filtresi", "description": "Gri aktif karbonlu kabin filtresi, siyah köpük çerçeveli. Kabindeki toz ve kokuyu azaltır."},
-  "bougies-allumage": {"name": "4'lü buji takımı", "description": "Beyaz seramik izolatörlü ve toprak elektrodlu 4 buji takımı. Benzinli motorlar için."},
-  "batterie-12v-60ah": {"name": "12 V 70 Ah akü", "description": "12 V 70 Ah, 640 A, kalsiyumlu, bakım gerektirmeyen akü. Satın almadan önce boyutları ve kutup yönünü kontrol edin."},
-  "alternateur": {"name": "Alternatör", "description": "Oluklu kasnaklı ve üç pinli konnektörlü alternatör. Sipariş öncesi üretici referans numarasını kontrol edin."},
-  "demarreur": {"name": "Marş motoru", "description": "Solenoidli ve pinyonlu marş motoru. Sipariş öncesi üretici referans numarasını kontrol edin."},
-  "amortisseur-avant": {"name": "Amortisör çifti", "description": "Krom mil ve siyah koruyucu körüklü gazlı amortisör çifti. Sipariş öncesi aksı (ön veya arka) kontrol edin."},
-  "rotule-suspension": {"name": "Süspansiyon rotu", "description": "Taçlı somun, kauçuk körük ve iki montaj deliği olan flanşlı süspansiyon rotu. Siparişte tarafı belirtin."},
-  "bras-suspension": {"name": "Alt salıncak (üçgen)", "description": "Dövme çelikten salıncak; iki ucunda kauçuk burçlu ve üstte rotlu. Siparişte tarafı belirtin."},
-  "biellette-stabilisatrice": {"name": "Stabilizatör bağlantı çubuğu", "description": "İki ucunda rotlu ve somunlu stabilizatör bağlantı çubuğu, kauçuk körük. Tekli satılır."},
-  "roulement-moyeu": {"name": "Rulmanlı ön göbek", "description": "Entegre rulmanlı göbek, 5 cıvatalı ve ABS sensör konnektörlü. Sipariş öncesi üretici referans numarasını kontrol edin."},
-  "kit-distribution": {"name": "Su pompalı triger seti", "description": "Komple triger seti: triger kayışı, su pompası, gergi ve kılavuz makaraları, cıvatalarıyla birlikte. Üretici önerisine göre değiştirin."},
-  "sonde-lambda": {"name": "Lambda sensörü", "description": "Kablolu ve konnektörlü lambda sensörü. Sipariş öncesi konumunu (katalizör öncesi veya sonrası) kontrol edin."},
-  "radiateur": {"name": "Motor radyatörü", "description": "Plastik depolu alüminyum radyatör, hortum bağlantıları ve montaj kulakçıklarıyla. Değişimde soğutma sistemini boşaltın."},
-  "filtre-carburant": {"name": "Yakıt filtresi", "description": "Hortum bağlantılı, metal silindirik yakıt filtresi ve akış yönü oku."},
-  "essuie-glace": {"name": "Silecek lastiği takımı (çift)", "description": "Adaptörlü, düz tip silecek lastiği çifti. Modelinize uygun uzunluğu kontrol edin."},
-  "kit-embrayage": {"name": "Debriyaj seti (kapak, disk, rulman)", "description": "Komple debriyaj seti: baskı pabucu, debriyaj diski ve debriyaj rulmanı. Sipariş öncesi şanzımanla uyumluluğu kontrol edin."}
+  "plaquettes-frein-avant": {
+   "name": "Ön fren balata takımı",
+   "description": "Ön fren balata takımı: sürtünme malzemesi ve yaylı metal taban plakaları. Doğrudan montaj."
+  },
+  "disque-frein-avant": {
+   "name": "Ön havalandırmalı fren diski (çift)",
+   "description": "Delikli ve oluklu havalandırmalı fren diski çifti. Yeni balatalarla birlikte takın."
+  },
+  "filtre-huile": {
+   "name": "Motor yağ filtresi",
+   "description": "Siyah gövdeli, kauçuk contalı vidalı yağ filtresi. Düzenli yağ değişimleri için."
+  },
+  "filtre-air": {
+   "name": "Motor hava filtresi",
+   "description": "Sarı kıvrımlı filtre malzemeli, siyah kauçuk çerçeveli yassı hava filtresi. Aletsiz değiştirilir."
+  },
+  "filtre-habitacle": {
+   "name": "Aktif karbonlu kabin filtresi",
+   "description": "Gri aktif karbonlu kabin filtresi, siyah köpük çerçeveli. Kabindeki toz ve kokuyu azaltır."
+  },
+  "bougies-allumage": {
+   "name": "4'lü buji takımı",
+   "description": "Beyaz seramik izolatörlü ve toprak elektrodlu 4 buji takımı. Benzinli motorlar için."
+  },
+  "batterie-12v-60ah": {
+   "name": "12 V 70 Ah akü",
+   "description": "12 V 70 Ah, 640 A, kalsiyumlu, bakım gerektirmeyen akü. Satın almadan önce boyutları ve kutup yönünü kontrol edin."
+  },
+  "alternateur": {
+   "name": "Alternatör",
+   "description": "Oluklu kasnaklı ve üç pinli konnektörlü alternatör. Sipariş öncesi üretici referans numarasını kontrol edin."
+  },
+  "demarreur": {
+   "name": "Marş motoru",
+   "description": "Solenoidli ve pinyonlu marş motoru. Sipariş öncesi üretici referans numarasını kontrol edin."
+  },
+  "amortisseur-avant": {
+   "name": "Amortisör çifti",
+   "description": "Krom mil ve siyah koruyucu körüklü gazlı amortisör çifti. Sipariş öncesi aksı (ön veya arka) kontrol edin."
+  },
+  "rotule-suspension": {
+   "name": "Süspansiyon rotu",
+   "description": "Taçlı somun, kauçuk körük ve iki montaj deliği olan flanşlı süspansiyon rotu. Siparişte tarafı belirtin."
+  },
+  "bras-suspension": {
+   "name": "Alt salıncak (üçgen)",
+   "description": "Dövme çelikten salıncak; iki ucunda kauçuk burçlu ve üstte rotlu. Siparişte tarafı belirtin."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Stabilizatör bağlantı çubuğu",
+   "description": "İki ucunda rotlu ve somunlu stabilizatör bağlantı çubuğu, kauçuk körük. Tekli satılır."
+  },
+  "roulement-moyeu": {
+   "name": "Rulmanlı ön göbek",
+   "description": "Entegre rulmanlı göbek, 5 cıvatalı ve ABS sensör konnektörlü. Sipariş öncesi üretici referans numarasını kontrol edin."
+  },
+  "kit-distribution": {
+   "name": "Su pompalı triger seti",
+   "description": "Komple triger seti: triger kayışı, su pompası, gergi ve kılavuz makaraları, cıvatalarıyla birlikte. Üretici önerisine göre değiştirin."
+  },
+  "sonde-lambda": {
+   "name": "Lambda sensörü",
+   "description": "Kablolu ve konnektörlü lambda sensörü. Sipariş öncesi konumunu (katalizör öncesi veya sonrası) kontrol edin."
+  },
+  "radiateur": {
+   "name": "Motor radyatörü",
+   "description": "Plastik depolu alüminyum radyatör, hortum bağlantıları ve montaj kulakçıklarıyla. Değişimde soğutma sistemini boşaltın."
+  },
+  "filtre-carburant": {
+   "name": "Yakıt filtresi",
+   "description": "Hortum bağlantılı, metal silindirik yakıt filtresi ve akış yönü oku."
+  },
+  "essuie-glace": {
+   "name": "Silecek lastiği takımı (çift)",
+   "description": "Adaptörlü, düz tip silecek lastiği çifti. Modelinize uygun uzunluğu kontrol edin."
+  },
+  "kit-embrayage": {
+   "name": "Debriyaj seti (kapak, disk, rulman)",
+   "description": "Komple debriyaj seti: baskı pabucu, debriyaj diski ve debriyaj rulmanı. Sipariş öncesi şanzımanla uyumluluğu kontrol edin."
+  }
  }
 }

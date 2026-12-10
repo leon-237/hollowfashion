@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Katalóg", "nav.cart": "Košík", "lang.label": "Jazyk",
-  "footer.credits": "Autori fotografií", "footer.rights": "Všetky práva vyhradené.",
-  "index.title": "Katalóg — náhradné diely pre autá", "index.metaDescription": "Náhradné diely pre autá: brzdy, filtre, zapaľovanie, elektrika a ďalšie.",
-  "index.h1": "Náhradné diely pre autá", "index.tagline": "Náhradné diely pre osobné autá. Platba bankovým prevodom s číslom objednávky.",
-  "index.search": "Hľadať: brzdové doštičky, batéria, alternátor…", "index.searchLabel": "Hľadať", "index.allCategories": "Všetky kategórie", "index.categoryLabel": "Kategória",
-  "index.empty": "Vášmu hľadaniu nezodpovedá žiadny produkt.", "index.loadError": "Katalóg sa nepodarilo načítať ({msg}).",
-  "card.add": "Pridať", "card.toast": "«{name}» bol pridaný do košíka", "card.article": "Položka", "card.perUnit": "ks", "card.noPhoto": "Fotografia čoskoro",
-  "stock.out": "Vypredané", "stock.low": "Zostáva len {n} ks", "stock.ok": "Skladom",
-  "cart.title": "Košík", "cart.docTitle": "Košík a objednávka", "cart.docPrefix": "Košík", "cart.empty": "Váš košík je prázdny.", "cart.browse": "Prejsť do katalógu", "cart.loadError": "Košík sa nepodarilo načítať ({msg}).",
-  "cart.decrease": "Znížiť", "cart.increase": "Zvýšiť", "cart.quantity": "Množstvo", "cart.remove": "Odstrániť",
-  "cart.subtotal": "Medzisúčet", "cart.shipping": "Doprava", "cart.free": "Zadarmo / osobný odber", "cart.total": "Celkom",
-  "cart.contact": "Vaše údaje", "cart.name": "Celé meno", "cart.email": "E-mail", "cart.phone": "Telefón",
-  "cart.deliveryTitle": "Doručenie", "cart.delivery": "Doručenie domov", "cart.freeOver": "Zadarmo nad {min}, inak {price}",
-  "cart.pickup": "Osobný odber", "cart.pickupNote": "Zadarmo, termín po potvrdení",
-  "cart.address": "Adresa", "cart.city": "Mesto", "cart.postcode": "PSČ",
-  "cart.paymentTitle": "Platba", "cart.bankTransfer": "Bankový prevod",
+  "nav.catalogue": "Katalóg",
+  "nav.cart": "Košík",
+  "lang.label": "Jazyk",
+  "footer.credits": "Autori fotografií",
+  "footer.rights": "Všetky práva vyhradené.",
+  "index.title": "Katalóg — náhradné diely pre autá",
+  "index.metaDescription": "Náhradné diely pre autá: brzdy, filtre, zapaľovanie, elektrika a ďalšie.",
+  "index.h1": "Náhradné diely pre autá",
+  "index.tagline": "Náhradné diely pre osobné autá. Platba bankovým prevodom s číslom objednávky.",
+  "index.search": "Hľadať: brzdové doštičky, batéria, alternátor…",
+  "index.searchLabel": "Hľadať",
+  "index.allCategories": "Všetky kategórie",
+  "index.categoryLabel": "Kategória",
+  "index.empty": "Vášmu hľadaniu nezodpovedá žiadny produkt.",
+  "index.loadError": "Katalóg sa nepodarilo načítať ({msg}).",
+  "card.add": "Pridať",
+  "card.toast": "«{name}» bol pridaný do košíka",
+  "card.article": "Položka",
+  "card.perUnit": "ks",
+  "card.noPhoto": "Fotografia čoskoro",
+  "stock.out": "Vypredané",
+  "stock.low": "Zostáva len {n} ks",
+  "stock.ok": "Skladom",
+  "cart.title": "Košík",
+  "cart.docTitle": "Košík a objednávka",
+  "cart.docPrefix": "Košík",
+  "cart.empty": "Váš košík je prázdny.",
+  "cart.browse": "Prejsť do katalógu",
+  "cart.loadError": "Košík sa nepodarilo načítať ({msg}).",
+  "cart.decrease": "Znížiť",
+  "cart.increase": "Zvýšiť",
+  "cart.quantity": "Množstvo",
+  "cart.remove": "Odstrániť",
+  "cart.subtotal": "Medzisúčet",
+  "cart.shipping": "Doprava",
+  "cart.free": "Zadarmo / osobný odber",
+  "cart.total": "Celkom",
+  "cart.contact": "Vaše údaje",
+  "cart.name": "Celé meno",
+  "cart.email": "E-mail",
+  "cart.phone": "Telefón",
+  "cart.deliveryTitle": "Doručenie",
+  "cart.delivery": "Doručenie domov",
+  "cart.freeOver": "Zadarmo nad {min}, inak {price}",
+  "cart.pickup": "Osobný odber",
+  "cart.pickupNote": "Zadarmo, termín po potvrdení",
+  "cart.address": "Adresa",
+  "cart.city": "Mesto",
+  "cart.postcode": "PSČ",
+  "cart.paymentTitle": "Platba",
+  "cart.bankTransfer": "Bankový prevod",
   "cart.bankNote": "Dostanete bankové údaje a číslo objednávky, ktoré musíte uviesť do správy pre príjemcu. Objednávka sa potvrdí po prijatí platby.",
-  "cart.submit": "Potvrdiť objednávku", "cart.hint": "Objednávka sa uloží v tomto zariadení. Na ďalšej stránke ju odošlite obchodu e-mailom.",
-  "err.name": "Zadajte meno.", "err.email": "Neplatný e-mail.", "err.phone": "Neplatné telefónne číslo.", "err.address": "Doručovacia adresa nie je úplná.",
-  "order.title": "Moja objednávka", "order.heading": "Objednávka {ref}", "order.notFound": "Objednávka {ref} nebola v tomto zariadení nájdená. Ak ste objednávali z iného zariadenia, kontaktujte obchod a uveďte číslo objednávky.", "order.error": "Chyba: {msg}",
-  "order.status": "Čaká na platbu", "order.placedOn": "Vytvorené {date}",
-  "order.step1": "1. Odošlite objednávku obchodu", "order.step1Text": "Kliknutím na tlačidlo nižšie odošlite objednávku e-mailom. Ak sa nič neotvorí, napíšte na {email} a uveďte číslo objednávky.", "order.sendEmail": "Odoslať objednávku e-mailom",
-  "order.step2": "2. Uskutočnite prevod", "order.exactAmount": "Presná suma na prevod:", "order.holder": "Majiteľ účtu", "order.amount": "Suma", "order.copy": "Kopírovať",
+  "cart.submit": "Potvrdiť objednávku",
+  "cart.hint": "Objednávka sa uloží v tomto zariadení. Na ďalšej stránke ju odošlite obchodu e-mailom.",
+  "err.name": "Zadajte meno.",
+  "err.email": "Neplatný e-mail.",
+  "err.phone": "Neplatné telefónne číslo.",
+  "err.address": "Doručovacia adresa nie je úplná.",
+  "order.title": "Moja objednávka",
+  "order.heading": "Objednávka {ref}",
+  "order.notFound": "Objednávka {ref} nebola v tomto zariadení nájdená. Ak ste objednávali z iného zariadenia, kontaktujte obchod a uveďte číslo objednávky.",
+  "order.error": "Chyba: {msg}",
+  "order.status": "Čaká na platbu",
+  "order.placedOn": "Vytvorené {date}",
+  "order.step1": "1. Odošlite objednávku obchodu",
+  "order.step1Text": "Kliknutím na tlačidlo nižšie odošlite objednávku e-mailom. Ak sa nič neotvorí, napíšte na {email} a uveďte číslo objednávky.",
+  "order.sendEmail": "Odoslať objednávku e-mailom",
+  "order.step2": "2. Uskutočnite prevod",
+  "order.exactAmount": "Presná suma na prevod:",
+  "order.holder": "Majiteľ účtu",
+  "order.amount": "Suma",
+  "order.copy": "Kopírovať",
   "order.noBank": "Bankové údaje zatiaľ nie sú k dispozícii. Pred platbou kontaktujte obchod.",
   "order.refLabel": "Číslo, ktoré musíte uviesť do správy pre príjemcu",
   "order.refNotice": "Bez čísla objednávky nie je možné prevod priradiť k vašej objednávke. Objednávka sa potvrdí po prijatí platby.",
-  "order.summary": "Zhrnutie objednávky", "order.copied": "Skopírované do schránky", "order.copyFailed": "Kopírovanie zlyhalo: text označte ručne",
-  "credits.title": "Autori fotografií", "credits.intro": "Niektoré fotografie poskytol obchod; ostatné pochádzajú z Wikimedia Commons pod ich voľnými licenciami.",
-  "credits.product": "Produkt", "credits.author": "Autor", "credits.license": "Licencia", "credits.source": "Zdroj", "credits.sourceLink": "Zdroj", "credits.pending": "Fotografia čoskoro",
-  "credits.ownAuthor": "Auto Exchange (poskytnutá fotografia)", "credits.ownLicense": "Fotografia poskytnutá obchodom",
-  "cat.Freinage": "Brzdy", "cat.Entretien": "Údržba", "cat.Allumage": "Zapaľovanie", "cat.Électricité": "Elektrika", "cat.Suspension": "Podvozok", "cat.Moteur": "Motor", "cat.Refroidissement": "Chladenie", "cat.Visibilité": "Výhľad", "cat.Éclairage": "Osvetlenie", "cat.Pneumatiques": "Pneumatiky", "cat.Transmission": "Prevodovka", "cat.Roulements": "Ložiská"
+  "order.summary": "Zhrnutie objednávky",
+  "order.copied": "Skopírované do schránky",
+  "order.copyFailed": "Kopírovanie zlyhalo: text označte ručne",
+  "credits.title": "Autori fotografií",
+  "credits.intro": "Niektoré fotografie poskytol obchod; ostatné pochádzajú z Wikimedia Commons pod ich voľnými licenciami.",
+  "credits.product": "Produkt",
+  "credits.author": "Autor",
+  "credits.license": "Licencia",
+  "credits.source": "Zdroj",
+  "credits.sourceLink": "Zdroj",
+  "credits.pending": "Fotografia čoskoro",
+  "credits.ownAuthor": "Auto Exchange (poskytnutá fotografia)",
+  "credits.ownLicense": "Fotografia poskytnutá obchodom",
+  "cat.Freinage": "Brzdy",
+  "cat.Entretien": "Údržba",
+  "cat.Allumage": "Zapaľovanie",
+  "cat.Électricité": "Elektrika",
+  "cat.Suspension": "Podvozok",
+  "cat.Moteur": "Motor",
+  "cat.Refroidissement": "Chladenie",
+  "cat.Visibilité": "Výhľad",
+  "cat.Éclairage": "Osvetlenie",
+  "cat.Pneumatiques": "Pneumatiky",
+  "cat.Transmission": "Prevodovka",
+  "cat.Roulements": "Ložiská",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Predné brzdové doštičky (sada)", "description": "Sada predných brzdových doštičiek: trecí materiál a kovové podložky s pružinami. Priama montáž."},
-  "disque-frein-avant": {"name": "Predné vetrané brzdové kotúče (pár)", "description": "Pár vetraných brzdových kotúčov s otvormi a drážkami. Odporúčame montovať spolu s novými doštičkami."},
-  "filtre-huile": {"name": "Olejový filter motora", "description": "Našróbovateľný olejový filter s čiernym telesom a gumovým tesnením. Na pravidelnú výmenu oleja."},
-  "filtre-air": {"name": "Vzduchový filter motora", "description": "Plochý vzduchový filter so žltou plisovanou vložkou a čiernym gumovým rámom. Výmena bez náradia."},
-  "filtre-habitacle": {"name": "Kabínový filter s aktívnym uhlím", "description": "Sivý kabínový filter s aktívnym uhlím a čiernym penovým rámom. Znižuje prach a zápach v kabíne."},
-  "bougies-allumage": {"name": "Sada zapaľovacích sviečok (4 ks)", "description": "Sada 4 zapaľovacích sviečok s bielym keramickým izolátorom a zemniacou elektródou. Pre benzínové motory."},
-  "batterie-12v-60ah": {"name": "Batéria 12 V 70 Ah", "description": "Batéria 12 V 70 Ah, 640 A, vápniková, bezúdržbová. Pred kúpou skontrolujte rozmery a polaritu."},
-  "alternateur": {"name": "Alternátor", "description": "Alternátor s drážkovanou remenicou a trojkolíkovým konektorom. Pred objednaním overte katalógové číslo výrobcu."},
-  "demarreur": {"name": "Štartér", "description": "Štartér so solenoidom a pastorkom. Pred objednaním overte katalógové číslo výrobcu."},
-  "amortisseur-avant": {"name": "Tlmiče pruženia (pár)", "description": "Pár plynových tlmičov s chrómovaným piestnicou a čiernym ochranným návlekom. Pri objednávke uveďte nápravu (predná alebo zadná)."},
-  "rotule-suspension": {"name": "Guľový čap podvozku", "description": "Guľový čap s korunkovou maticou, gumovou manžetou a prírubou s dvoma montážnymi otvormi. Pri objednávke uveďte ľavú alebo pravú stranu."},
-  "bras-suspension": {"name": "Spodné rameno podvozku (trojuholníkové)", "description": "Rameno z kovanej ocele s gumovými puzdrami na oboch koncoch a guľovým čapom hore. Pri objednávke uveďte ľavú alebo pravú stranu."},
-  "biellette-stabilisatrice": {"name": "Tyčka stabilizátora", "description": "Tyčka stabilizátora s guľovými čapmi a maticami na oboch koncoch a gumovou manžetou. Predáva sa jednotlivo."},
-  "roulement-moyeu": {"name": "Predné ložisko náboja kolesa", "description": "Náboj s integrovaným ložiskom, 5 skrutkami a konektorom snímača ABS. Pred objednaním overte katalógové číslo výrobcu."},
-  "kit-distribution": {"name": "Sada rozvodového remeňa s vodným čerpadlom", "description": "Kompletná sada rozvodov: ozubený remeň, vodné čerpadlo, napínacia a vodiaca kladka so skrutkami. Vymeňte podľa odporúčania výrobcu."},
-  "sonde-lambda": {"name": "Lambda sonda", "description": "Lambda sonda s káblom a konektorom. Pred objednaním overte polohu montáže (pred alebo za katalyzátorom)."},
-  "radiateur": {"name": "Chladič motora", "description": "Hliníkový chladič s plastovými nádržkami, hadicovými pripojeniami a montážnymi úchytmi. Pri výmene vypustite chladiacu kvapalinu."},
-  "filtre-carburant": {"name": "Palivový filter", "description": "Valcový kovový palivový filter s hadicovými nátrubkami a šípkou smeru prúdenia."},
-  "essuie-glace": {"name": "Stierače (pár)", "description": "Pár plochých stieračov s adaptérmi. Skontrolujte dĺžku pre váš model vozidla."},
-  "kit-embrayage": {"name": "Sada spojky (kôš, lamela, výstredné ložisko)", "description": "Kompletná sada spojky: spojkový kôš, lamela a výstredné ložisko. Pred objednaním overte kompatibilitu s prevodovkou."}
+  "plaquettes-frein-avant": {
+   "name": "Predné brzdové doštičky (sada)",
+   "description": "Sada predných brzdových doštičiek: trecí materiál a kovové podložky s pružinami. Priama montáž."
+  },
+  "disque-frein-avant": {
+   "name": "Predné vetrané brzdové kotúče (pár)",
+   "description": "Pár vetraných brzdových kotúčov s otvormi a drážkami. Odporúčame montovať spolu s novými doštičkami."
+  },
+  "filtre-huile": {
+   "name": "Olejový filter motora",
+   "description": "Našróbovateľný olejový filter s čiernym telesom a gumovým tesnením. Na pravidelnú výmenu oleja."
+  },
+  "filtre-air": {
+   "name": "Vzduchový filter motora",
+   "description": "Plochý vzduchový filter so žltou plisovanou vložkou a čiernym gumovým rámom. Výmena bez náradia."
+  },
+  "filtre-habitacle": {
+   "name": "Kabínový filter s aktívnym uhlím",
+   "description": "Sivý kabínový filter s aktívnym uhlím a čiernym penovým rámom. Znižuje prach a zápach v kabíne."
+  },
+  "bougies-allumage": {
+   "name": "Sada zapaľovacích sviečok (4 ks)",
+   "description": "Sada 4 zapaľovacích sviečok s bielym keramickým izolátorom a zemniacou elektródou. Pre benzínové motory."
+  },
+  "batterie-12v-60ah": {
+   "name": "Batéria 12 V 70 Ah",
+   "description": "Batéria 12 V 70 Ah, 640 A, vápniková, bezúdržbová. Pred kúpou skontrolujte rozmery a polaritu."
+  },
+  "alternateur": {
+   "name": "Alternátor",
+   "description": "Alternátor s drážkovanou remenicou a trojkolíkovým konektorom. Pred objednaním overte katalógové číslo výrobcu."
+  },
+  "demarreur": {
+   "name": "Štartér",
+   "description": "Štartér so solenoidom a pastorkom. Pred objednaním overte katalógové číslo výrobcu."
+  },
+  "amortisseur-avant": {
+   "name": "Tlmiče pruženia (pár)",
+   "description": "Pár plynových tlmičov s chrómovaným piestnicou a čiernym ochranným návlekom. Pri objednávke uveďte nápravu (predná alebo zadná)."
+  },
+  "rotule-suspension": {
+   "name": "Guľový čap podvozku",
+   "description": "Guľový čap s korunkovou maticou, gumovou manžetou a prírubou s dvoma montážnymi otvormi. Pri objednávke uveďte ľavú alebo pravú stranu."
+  },
+  "bras-suspension": {
+   "name": "Spodné rameno podvozku (trojuholníkové)",
+   "description": "Rameno z kovanej ocele s gumovými puzdrami na oboch koncoch a guľovým čapom hore. Pri objednávke uveďte ľavú alebo pravú stranu."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Tyčka stabilizátora",
+   "description": "Tyčka stabilizátora s guľovými čapmi a maticami na oboch koncoch a gumovou manžetou. Predáva sa jednotlivo."
+  },
+  "roulement-moyeu": {
+   "name": "Predné ložisko náboja kolesa",
+   "description": "Náboj s integrovaným ložiskom, 5 skrutkami a konektorom snímača ABS. Pred objednaním overte katalógové číslo výrobcu."
+  },
+  "kit-distribution": {
+   "name": "Sada rozvodového remeňa s vodným čerpadlom",
+   "description": "Kompletná sada rozvodov: ozubený remeň, vodné čerpadlo, napínacia a vodiaca kladka so skrutkami. Vymeňte podľa odporúčania výrobcu."
+  },
+  "sonde-lambda": {
+   "name": "Lambda sonda",
+   "description": "Lambda sonda s káblom a konektorom. Pred objednaním overte polohu montáže (pred alebo za katalyzátorom)."
+  },
+  "radiateur": {
+   "name": "Chladič motora",
+   "description": "Hliníkový chladič s plastovými nádržkami, hadicovými pripojeniami a montážnymi úchytmi. Pri výmene vypustite chladiacu kvapalinu."
+  },
+  "filtre-carburant": {
+   "name": "Palivový filter",
+   "description": "Valcový kovový palivový filter s hadicovými nátrubkami a šípkou smeru prúdenia."
+  },
+  "essuie-glace": {
+   "name": "Stierače (pár)",
+   "description": "Pár plochých stieračov s adaptérmi. Skontrolujte dĺžku pre váš model vozidla."
+  },
+  "kit-embrayage": {
+   "name": "Sada spojky (kôš, lamela, výstredné ložisko)",
+   "description": "Kompletná sada spojky: spojkový kôš, lamela a výstredné ložisko. Pred objednaním overte kompatibilitu s prevodovkou."
+  }
  }
 }

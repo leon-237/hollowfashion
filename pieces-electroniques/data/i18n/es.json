@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Catálogo", "nav.cart": "Carrito", "lang.label": "Idioma",
-  "footer.credits": "Créditos de las fotos", "footer.rights": "Todos los derechos reservados.",
-  "index.title": "Catálogo — recambios de coche", "index.metaDescription": "Recambios de automóvil: frenos, filtros, encendido, electricidad y más.",
-  "index.h1": "Recambios de coche", "index.tagline": "Recambios para turismos particulares. Pago por transferencia bancaria con referencia de pedido.",
-  "index.search": "Buscar: pastillas, batería, alternador…", "index.searchLabel": "Buscar", "index.allCategories": "Todas las categorías", "index.categoryLabel": "Categoría",
-  "index.empty": "Ningún producto coincide con su búsqueda.", "index.loadError": "No se puede cargar el catálogo ({msg}).",
-  "card.add": "Añadir", "card.toast": "«{name}» añadido al carrito", "card.article": "Artículo", "card.perUnit": "la unidad", "card.noPhoto": "Foto próximamente",
-  "stock.out": "Agotado", "stock.low": "Solo quedan {n}", "stock.ok": "En stock",
-  "cart.title": "Carrito", "cart.docTitle": "Carrito y pedido", "cart.docPrefix": "Carrito", "cart.empty": "Su carrito está vacío.", "cart.browse": "Ver el catálogo", "cart.loadError": "No se puede cargar el carrito ({msg}).",
-  "cart.decrease": "Reducir", "cart.increase": "Aumentar", "cart.quantity": "Cantidad", "cart.remove": "Quitar",
-  "cart.subtotal": "Subtotal", "cart.shipping": "Envío", "cart.free": "Gratis / recogida", "cart.total": "Total",
-  "cart.contact": "Sus datos", "cart.name": "Nombre completo", "cart.email": "Correo electrónico", "cart.phone": "Teléfono",
-  "cart.deliveryTitle": "Entrega", "cart.delivery": "Entrega a domicilio", "cart.freeOver": "Gratis a partir de {min} de compra, si no {price}",
-  "cart.pickup": "Recogida", "cart.pickupNote": "Gratis, con cita tras la confirmación",
-  "cart.address": "Dirección", "cart.city": "Localidad", "cart.postcode": "Código postal",
-  "cart.paymentTitle": "Pago", "cart.bankTransfer": "Transferencia bancaria",
+  "nav.catalogue": "Catálogo",
+  "nav.cart": "Carrito",
+  "lang.label": "Idioma",
+  "footer.credits": "Créditos de las fotos",
+  "footer.rights": "Todos los derechos reservados.",
+  "index.title": "Catálogo — recambios de coche",
+  "index.metaDescription": "Recambios de automóvil: frenos, filtros, encendido, electricidad y más.",
+  "index.h1": "Recambios de coche",
+  "index.tagline": "Recambios para turismos particulares. Pago por transferencia bancaria con referencia de pedido.",
+  "index.search": "Buscar: pastillas, batería, alternador…",
+  "index.searchLabel": "Buscar",
+  "index.allCategories": "Todas las categorías",
+  "index.categoryLabel": "Categoría",
+  "index.empty": "Ningún producto coincide con su búsqueda.",
+  "index.loadError": "No se puede cargar el catálogo ({msg}).",
+  "card.add": "Añadir",
+  "card.toast": "«{name}» añadido al carrito",
+  "card.article": "Artículo",
+  "card.perUnit": "la unidad",
+  "card.noPhoto": "Foto próximamente",
+  "stock.out": "Agotado",
+  "stock.low": "Solo quedan {n}",
+  "stock.ok": "En stock",
+  "cart.title": "Carrito",
+  "cart.docTitle": "Carrito y pedido",
+  "cart.docPrefix": "Carrito",
+  "cart.empty": "Su carrito está vacío.",
+  "cart.browse": "Ver el catálogo",
+  "cart.loadError": "No se puede cargar el carrito ({msg}).",
+  "cart.decrease": "Reducir",
+  "cart.increase": "Aumentar",
+  "cart.quantity": "Cantidad",
+  "cart.remove": "Quitar",
+  "cart.subtotal": "Subtotal",
+  "cart.shipping": "Envío",
+  "cart.free": "Gratis / recogida",
+  "cart.total": "Total",
+  "cart.contact": "Sus datos",
+  "cart.name": "Nombre completo",
+  "cart.email": "Correo electrónico",
+  "cart.phone": "Teléfono",
+  "cart.deliveryTitle": "Entrega",
+  "cart.delivery": "Entrega a domicilio",
+  "cart.freeOver": "Gratis a partir de {min} de compra, si no {price}",
+  "cart.pickup": "Recogida",
+  "cart.pickupNote": "Gratis, con cita tras la confirmación",
+  "cart.address": "Dirección",
+  "cart.city": "Localidad",
+  "cart.postcode": "Código postal",
+  "cart.paymentTitle": "Pago",
+  "cart.bankTransfer": "Transferencia bancaria",
   "cart.bankNote": "Recibirá los datos bancarios y una referencia de pedido que debe indicar en el concepto. El pedido se confirma al recibir la transferencia.",
-  "cart.submit": "Confirmar el pedido", "cart.hint": "Su pedido queda guardado en este dispositivo. Después, envíelo por correo a la tienda desde la página siguiente.",
-  "err.name": "El nombre es obligatorio.", "err.email": "Correo electrónico no válido.", "err.phone": "Número de teléfono no válido.", "err.address": "La dirección de entrega está incompleta.",
-  "order.title": "Mi pedido", "order.heading": "Pedido {ref}", "order.notFound": "No se encuentra el pedido {ref} en este dispositivo. Si lo hizo desde otro dispositivo, contacte con la tienda con su referencia.", "order.error": "Error: {msg}",
-  "order.status": "Pendiente de pago", "order.placedOn": "Realizado el {date}",
-  "order.step1": "1. Envíe su pedido a la tienda", "order.step1Text": "Pulse el botón para enviar el pedido por correo. Si no se abre nada, escriba a {email} indicando la referencia.", "order.sendEmail": "Enviar el pedido por correo",
-  "order.step2": "2. Realice la transferencia", "order.exactAmount": "Importe exacto a transferir:", "order.holder": "Titular", "order.amount": "Importe", "order.copy": "Copiar",
+  "cart.submit": "Confirmar el pedido",
+  "cart.hint": "Su pedido queda guardado en este dispositivo. Después, envíelo por correo a la tienda desde la página siguiente.",
+  "err.name": "El nombre es obligatorio.",
+  "err.email": "Correo electrónico no válido.",
+  "err.phone": "Número de teléfono no válido.",
+  "err.address": "La dirección de entrega está incompleta.",
+  "order.title": "Mi pedido",
+  "order.heading": "Pedido {ref}",
+  "order.notFound": "No se encuentra el pedido {ref} en este dispositivo. Si lo hizo desde otro dispositivo, contacte con la tienda con su referencia.",
+  "order.error": "Error: {msg}",
+  "order.status": "Pendiente de pago",
+  "order.placedOn": "Realizado el {date}",
+  "order.step1": "1. Envíe su pedido a la tienda",
+  "order.step1Text": "Pulse el botón para enviar el pedido por correo. Si no se abre nada, escriba a {email} indicando la referencia.",
+  "order.sendEmail": "Enviar el pedido por correo",
+  "order.step2": "2. Realice la transferencia",
+  "order.exactAmount": "Importe exacto a transferir:",
+  "order.holder": "Titular",
+  "order.amount": "Importe",
+  "order.copy": "Copiar",
   "order.noBank": "Los datos bancarios aún no están disponibles. Contacte con la tienda antes de pagar.",
   "order.refLabel": "Referencia que debe indicar en el concepto de la transferencia",
   "order.refNotice": "Sin la referencia, la transferencia no puede asociarse a su pedido. El pedido se confirma al recibir la transferencia.",
-  "order.summary": "Resumen", "order.copied": "Copiado al portapapeles", "order.copyFailed": "No se pudo copiar: seleccione el texto manualmente",
-  "credits.title": "Créditos de las fotos", "credits.intro": "Algunas fotos las facilita la tienda; las demás proceden de Wikimedia Commons, bajo sus licencias libres respectivas.",
-  "credits.product": "Producto", "credits.author": "Autor", "credits.license": "Licencia", "credits.source": "Fuente", "credits.sourceLink": "Fuente", "credits.pending": "Foto próximamente",
-  "credits.ownAuthor": "Auto Exchange (foto facilitada)", "credits.ownLicense": "Foto facilitada por la tienda",
-  "cat.Freinage": "Frenos", "cat.Entretien": "Mantenimiento", "cat.Allumage": "Encendido", "cat.Électricité": "Electricidad", "cat.Suspension": "Suspensión", "cat.Moteur": "Motor", "cat.Refroidissement": "Refrigeración", "cat.Visibilité": "Visibilidad", "cat.Éclairage": "Iluminación", "cat.Pneumatiques": "Neumáticos", "cat.Transmission": "Transmisión", "cat.Roulements": "Rodamientos"
+  "order.summary": "Resumen",
+  "order.copied": "Copiado al portapapeles",
+  "order.copyFailed": "No se pudo copiar: seleccione el texto manualmente",
+  "credits.title": "Créditos de las fotos",
+  "credits.intro": "Algunas fotos las facilita la tienda; las demás proceden de Wikimedia Commons, bajo sus licencias libres respectivas.",
+  "credits.product": "Producto",
+  "credits.author": "Autor",
+  "credits.license": "Licencia",
+  "credits.source": "Fuente",
+  "credits.sourceLink": "Fuente",
+  "credits.pending": "Foto próximamente",
+  "credits.ownAuthor": "Auto Exchange (foto facilitada)",
+  "credits.ownLicense": "Foto facilitada por la tienda",
+  "cat.Freinage": "Frenos",
+  "cat.Entretien": "Mantenimiento",
+  "cat.Allumage": "Encendido",
+  "cat.Électricité": "Electricidad",
+  "cat.Suspension": "Suspensión",
+  "cat.Moteur": "Motor",
+  "cat.Refroidissement": "Refrigeración",
+  "cat.Visibilité": "Visibilidad",
+  "cat.Éclairage": "Iluminación",
+  "cat.Pneumatiques": "Neumáticos",
+  "cat.Transmission": "Transmisión",
+  "cat.Roulements": "Rodamientos",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Juego de pastillas de freno delanteras", "description": "Juego de pastillas de freno delanteras: forros de fricción y placas soporte metálicas, con muelles de sujeción. Montaje directo."},
-  "disque-frein-avant": {"name": "Par de discos de freno delanteros ventilados", "description": "Par de discos de freno ventilados, perforados y ranurados. Montar con pastillas nuevas."},
-  "filtre-huile": {"name": "Filtro de aceite del motor", "description": "Filtro de aceite de rosca, carcasa negra y junta de caucho. Para cambios de aceite habituales."},
-  "filtre-air": {"name": "Filtro de aire del motor", "description": "Filtro de aire plano de papel plisado amarillo, con marco de caucho negro. Sustitución sin herramientas."},
-  "filtre-habitacle": {"name": "Filtro de habitáculo con carbón activo", "description": "Filtro de habitáculo de carbón activo gris, con marco de espuma negra. Reduce el polvo y los olores en el interior."},
-  "bougies-allumage": {"name": "Juego de 4 bujías de encendido", "description": "Juego de 4 bujías con aislante de cerámica blanca y electrodo de masa. Para motores de gasolina."},
-  "batterie-12v-60ah": {"name": "Batería 12 V 70 Ah", "description": "Batería 12 V 70 Ah, 640 A, de calcio sin mantenimiento. Compruebe las dimensiones y la polaridad antes de comprar."},
-  "alternateur": {"name": "Alternador", "description": "Alternador con polea de canales y conector de tres pines. Compruebe la referencia del fabricante antes de pedir."},
-  "demarreur": {"name": "Motor de arranque", "description": "Motor de arranque con solenoide y piñón de engrane. Compruebe la referencia del fabricante antes de pedir."},
-  "amortisseur-avant": {"name": "Par de amortiguadores", "description": "Par de amortiguadores de gas con vástago cromado y fuelle de protección negro. Compruebe el eje (delantero o trasero) antes de pedir."},
-  "rotule-suspension": {"name": "Rótula de suspensión", "description": "Rótula de suspensión con tuerca almenada, fuelle de caucho y brida con dos orificios de fijación. Indique el lado al pedir."},
-  "bras-suspension": {"name": "Brazo de suspensión inferior (trapecio)", "description": "Brazo de suspensión de acero forjado, con silentblocs en ambos extremos y rótula en la parte superior. Indique el lado al pedir."},
-  "biellette-stabilisatrice": {"name": "Bieleta de barra estabilizadora", "description": "Bieleta de barra estabilizadora con rótulas y tuercas en ambos extremos, fuelle de caucho. Se vende por unidad."},
-  "roulement-moyeu": {"name": "Buje de rueda delantero con rodamiento", "description": "Buje de rueda con rodamiento integrado, 5 espárragos y conector del sensor ABS. Compruebe la referencia del fabricante antes de pedir."},
-  "kit-distribution": {"name": "Kit de distribución con bomba de agua", "description": "Kit de distribución: correa dentada, bomba de agua, polea tensora y polea loca, con tornillería. Sustituir según las indicaciones del fabricante."},
-  "sonde-lambda": {"name": "Sonda lambda", "description": "Sonda lambda con cable y conector. Compruebe la posición (anterior o posterior al catalizador) antes de pedir."},
-  "radiateur": {"name": "Radiador del motor", "description": "Radiador de aluminio con depósitos de plástico, conexiones de manguito y pestañas de fijación. Vacíe el circuito de refrigeración al sustituirlo."},
-  "filtre-carburant": {"name": "Filtro de combustible", "description": "Filtro de combustible cilíndrico de metal, con racores acanalados y flecha de sentido de circulación."},
-  "essuie-glace": {"name": "Par de escobillas limpiaparabrisas", "description": "Par de escobillas planas con adaptadores. Compruebe la longitud para su modelo."},
-  "kit-embrayage": {"name": "Kit de embrague (tapa, disco, collarín)", "description": "Kit de embrague completo: plato de presión, disco de embrague y collarín. Compruebe la compatibilidad con la caja de cambios antes de pedir."}
+  "plaquettes-frein-avant": {
+   "name": "Juego de pastillas de freno delanteras",
+   "description": "Juego de pastillas de freno delanteras: forros de fricción y placas soporte metálicas, con muelles de sujeción. Montaje directo."
+  },
+  "disque-frein-avant": {
+   "name": "Par de discos de freno delanteros ventilados",
+   "description": "Par de discos de freno ventilados, perforados y ranurados. Montar con pastillas nuevas."
+  },
+  "filtre-huile": {
+   "name": "Filtro de aceite del motor",
+   "description": "Filtro de aceite de rosca, carcasa negra y junta de caucho. Para cambios de aceite habituales."
+  },
+  "filtre-air": {
+   "name": "Filtro de aire del motor",
+   "description": "Filtro de aire plano de papel plisado amarillo, con marco de caucho negro. Sustitución sin herramientas."
+  },
+  "filtre-habitacle": {
+   "name": "Filtro de habitáculo con carbón activo",
+   "description": "Filtro de habitáculo de carbón activo gris, con marco de espuma negra. Reduce el polvo y los olores en el interior."
+  },
+  "bougies-allumage": {
+   "name": "Juego de 4 bujías de encendido",
+   "description": "Juego de 4 bujías con aislante de cerámica blanca y electrodo de masa. Para motores de gasolina."
+  },
+  "batterie-12v-60ah": {
+   "name": "Batería 12 V 70 Ah",
+   "description": "Batería 12 V 70 Ah, 640 A, de calcio sin mantenimiento. Compruebe las dimensiones y la polaridad antes de comprar."
+  },
+  "alternateur": {
+   "name": "Alternador",
+   "description": "Alternador con polea de canales y conector de tres pines. Compruebe la referencia del fabricante antes de pedir."
+  },
+  "demarreur": {
+   "name": "Motor de arranque",
+   "description": "Motor de arranque con solenoide y piñón de engrane. Compruebe la referencia del fabricante antes de pedir."
+  },
+  "amortisseur-avant": {
+   "name": "Par de amortiguadores",
+   "description": "Par de amortiguadores de gas con vástago cromado y fuelle de protección negro. Compruebe el eje (delantero o trasero) antes de pedir."
+  },
+  "rotule-suspension": {
+   "name": "Rótula de suspensión",
+   "description": "Rótula de suspensión con tuerca almenada, fuelle de caucho y brida con dos orificios de fijación. Indique el lado al pedir."
+  },
+  "bras-suspension": {
+   "name": "Brazo de suspensión inferior (trapecio)",
+   "description": "Brazo de suspensión de acero forjado, con silentblocs en ambos extremos y rótula en la parte superior. Indique el lado al pedir."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Bieleta de barra estabilizadora",
+   "description": "Bieleta de barra estabilizadora con rótulas y tuercas en ambos extremos, fuelle de caucho. Se vende por unidad."
+  },
+  "roulement-moyeu": {
+   "name": "Buje de rueda delantero con rodamiento",
+   "description": "Buje de rueda con rodamiento integrado, 5 espárragos y conector del sensor ABS. Compruebe la referencia del fabricante antes de pedir."
+  },
+  "kit-distribution": {
+   "name": "Kit de distribución con bomba de agua",
+   "description": "Kit de distribución: correa dentada, bomba de agua, polea tensora y polea loca, con tornillería. Sustituir según las indicaciones del fabricante."
+  },
+  "sonde-lambda": {
+   "name": "Sonda lambda",
+   "description": "Sonda lambda con cable y conector. Compruebe la posición (anterior o posterior al catalizador) antes de pedir."
+  },
+  "radiateur": {
+   "name": "Radiador del motor",
+   "description": "Radiador de aluminio con depósitos de plástico, conexiones de manguito y pestañas de fijación. Vacíe el circuito de refrigeración al sustituirlo."
+  },
+  "filtre-carburant": {
+   "name": "Filtro de combustible",
+   "description": "Filtro de combustible cilíndrico de metal, con racores acanalados y flecha de sentido de circulación."
+  },
+  "essuie-glace": {
+   "name": "Par de escobillas limpiaparabrisas",
+   "description": "Par de escobillas planas con adaptadores. Compruebe la longitud para su modelo."
+  },
+  "kit-embrayage": {
+   "name": "Kit de embrague (tapa, disco, collarín)",
+   "description": "Kit de embrague completo: plato de presión, disco de embrague y collarín. Compruebe la compatibilidad con la caja de cambios antes de pedir."
+  }
  }
 }

@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "商品目录", "nav.cart": "购物车", "lang.label": "语言",
-  "footer.credits": "图片版权", "footer.rights": "版权所有。",
-  "index.title": "商品目录 — 汽车备件", "index.metaDescription": "汽车备件：刹车、滤清器、点火、电气等。",
-  "index.h1": "汽车备件", "index.tagline": "适用于乘用车的备件。凭订单号进行银行转账付款。",
-  "index.search": "搜索：刹车片、蓄电池、发电机…", "index.searchLabel": "搜索", "index.allCategories": "全部分类", "index.categoryLabel": "分类",
-  "index.empty": "没有符合您搜索条件的商品。", "index.loadError": "无法加载商品目录（{msg}）。",
-  "card.add": "加入购物车", "card.toast": "「{name}」已加入购物车", "card.article": "商品", "card.perUnit": "件", "card.noPhoto": "图片即将上传",
-  "stock.out": "缺货", "stock.low": "仅剩 {n} 件", "stock.ok": "有货",
-  "cart.title": "购物车", "cart.docTitle": "购物车与订单", "cart.docPrefix": "购物车", "cart.empty": "您的购物车是空的。", "cart.browse": "去逛逛", "cart.loadError": "无法加载购物车（{msg}）。",
-  "cart.decrease": "减少", "cart.increase": "增加", "cart.quantity": "数量", "cart.remove": "删除",
-  "cart.subtotal": "小计", "cart.shipping": "运费", "cart.free": "免费 / 自取", "cart.total": "合计",
-  "cart.contact": "您的信息", "cart.name": "姓名", "cart.email": "电子邮箱", "cart.phone": "电话",
-  "cart.deliveryTitle": "配送方式", "cart.delivery": "送货上门", "cart.freeOver": "满 {min} 免运费，否则为 {price}",
-  "cart.pickup": "到店自取", "cart.pickupNote": "免费，确认后约定时间",
-  "cart.address": "地址", "cart.city": "城市", "cart.postcode": "邮政编码",
-  "cart.paymentTitle": "付款方式", "cart.bankTransfer": "银行转账",
+  "nav.catalogue": "商品目录",
+  "nav.cart": "购物车",
+  "lang.label": "语言",
+  "footer.credits": "图片版权",
+  "footer.rights": "版权所有。",
+  "index.title": "商品目录 — 汽车备件",
+  "index.metaDescription": "汽车备件：刹车、滤清器、点火、电气等。",
+  "index.h1": "汽车备件",
+  "index.tagline": "适用于乘用车的备件。凭订单号进行银行转账付款。",
+  "index.search": "搜索：刹车片、蓄电池、发电机…",
+  "index.searchLabel": "搜索",
+  "index.allCategories": "全部分类",
+  "index.categoryLabel": "分类",
+  "index.empty": "没有符合您搜索条件的商品。",
+  "index.loadError": "无法加载商品目录（{msg}）。",
+  "card.add": "加入购物车",
+  "card.toast": "「{name}」已加入购物车",
+  "card.article": "商品",
+  "card.perUnit": "件",
+  "card.noPhoto": "图片即将上传",
+  "stock.out": "缺货",
+  "stock.low": "仅剩 {n} 件",
+  "stock.ok": "有货",
+  "cart.title": "购物车",
+  "cart.docTitle": "购物车与订单",
+  "cart.docPrefix": "购物车",
+  "cart.empty": "您的购物车是空的。",
+  "cart.browse": "去逛逛",
+  "cart.loadError": "无法加载购物车（{msg}）。",
+  "cart.decrease": "减少",
+  "cart.increase": "增加",
+  "cart.quantity": "数量",
+  "cart.remove": "删除",
+  "cart.subtotal": "小计",
+  "cart.shipping": "运费",
+  "cart.free": "免费 / 自取",
+  "cart.total": "合计",
+  "cart.contact": "您的信息",
+  "cart.name": "姓名",
+  "cart.email": "电子邮箱",
+  "cart.phone": "电话",
+  "cart.deliveryTitle": "配送方式",
+  "cart.delivery": "送货上门",
+  "cart.freeOver": "满 {min} 免运费，否则为 {price}",
+  "cart.pickup": "到店自取",
+  "cart.pickupNote": "免费，确认后约定时间",
+  "cart.address": "地址",
+  "cart.city": "城市",
+  "cart.postcode": "邮政编码",
+  "cart.paymentTitle": "付款方式",
+  "cart.bankTransfer": "银行转账",
   "cart.bankNote": "您将收到银行信息和一个订单号，转账时须在附言中填写。收到款项后订单即确认。",
-  "cart.submit": "提交订单", "cart.hint": "订单将保存在此设备上。在下一页通过电子邮件发送给店家。",
-  "err.name": "请填写姓名。", "err.email": "电子邮箱格式不正确。", "err.phone": "电话号码格式不正确。", "err.address": "配送地址不完整。",
-  "order.title": "我的订单", "order.heading": "订单 {ref}", "order.notFound": "此设备上找不到订单 {ref}。如果您是在其他设备上下的单，请提供订单号联系店家。", "order.error": "错误：{msg}",
-  "order.status": "等待付款", "order.placedOn": "下单于 {date}",
-  "order.step1": "1. 将订单发送给店家", "order.step1Text": "点击下方按钮通过电子邮件发送订单。如果没有打开邮件，请发送至 {email} 并注明订单号。", "order.sendEmail": "通过邮件发送订单",
-  "order.step2": "2. 完成转账", "order.exactAmount": "请转账的准确金额：", "order.holder": "收款人", "order.amount": "金额", "order.copy": "复制",
+  "cart.submit": "提交订单",
+  "cart.hint": "订单将保存在此设备上。在下一页通过电子邮件发送给店家。",
+  "err.name": "请填写姓名。",
+  "err.email": "电子邮箱格式不正确。",
+  "err.phone": "电话号码格式不正确。",
+  "err.address": "配送地址不完整。",
+  "order.title": "我的订单",
+  "order.heading": "订单 {ref}",
+  "order.notFound": "此设备上找不到订单 {ref}。如果您是在其他设备上下的单，请提供订单号联系店家。",
+  "order.error": "错误：{msg}",
+  "order.status": "等待付款",
+  "order.placedOn": "下单于 {date}",
+  "order.step1": "1. 将订单发送给店家",
+  "order.step1Text": "点击下方按钮通过电子邮件发送订单。如果没有打开邮件，请发送至 {email} 并注明订单号。",
+  "order.sendEmail": "通过邮件发送订单",
+  "order.step2": "2. 完成转账",
+  "order.exactAmount": "请转账的准确金额：",
+  "order.holder": "收款人",
+  "order.amount": "金额",
+  "order.copy": "复制",
   "order.noBank": "银行信息暂不可用。付款前请联系店家。",
   "order.refLabel": "转账附言中须填写的编号",
   "order.refNotice": "没有订单号，我们无法将转账与您的订单对应。收到款项后订单即确认。",
-  "order.summary": "订单明细", "order.copied": "已复制到剪贴板", "order.copyFailed": "复制失败：请手动选中文本",
-  "credits.title": "图片版权", "credits.intro": "部分图片由店家提供；其余图片来自 Wikimedia Commons，依其自由许可使用。",
-  "credits.product": "商品", "credits.author": "作者", "credits.license": "许可协议", "credits.source": "来源", "credits.sourceLink": "来源", "credits.pending": "图片即将上传",
-  "credits.ownAuthor": "Auto Exchange（提供的图片）", "credits.ownLicense": "由店家提供的图片",
-  "cat.Freinage": "刹车", "cat.Entretien": "保养", "cat.Allumage": "点火", "cat.Électricité": "电气", "cat.Suspension": "悬挂", "cat.Moteur": "发动机", "cat.Refroidissement": "冷却", "cat.Visibilité": "视野", "cat.Éclairage": "照明", "cat.Pneumatiques": "轮胎", "cat.Transmission": "传动", "cat.Roulements": "轴承"
+  "order.summary": "订单明细",
+  "order.copied": "已复制到剪贴板",
+  "order.copyFailed": "复制失败：请手动选中文本",
+  "credits.title": "图片版权",
+  "credits.intro": "部分图片由店家提供；其余图片来自 Wikimedia Commons，依其自由许可使用。",
+  "credits.product": "商品",
+  "credits.author": "作者",
+  "credits.license": "许可协议",
+  "credits.source": "来源",
+  "credits.sourceLink": "来源",
+  "credits.pending": "图片即将上传",
+  "credits.ownAuthor": "Auto Exchange（提供的图片）",
+  "credits.ownLicense": "由店家提供的图片",
+  "cat.Freinage": "刹车",
+  "cat.Entretien": "保养",
+  "cat.Allumage": "点火",
+  "cat.Électricité": "电气",
+  "cat.Suspension": "悬挂",
+  "cat.Moteur": "发动机",
+  "cat.Refroidissement": "冷却",
+  "cat.Visibilité": "视野",
+  "cat.Éclairage": "照明",
+  "cat.Pneumatiques": "轮胎",
+  "cat.Transmission": "传动",
+  "cat.Roulements": "轴承",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "前刹车片（套装）", "description": "前刹车片套装：摩擦材料与带弹簧的金属底板。可直接安装。"},
-  "disque-frein-avant": {"name": "前通风刹车盘（一对）", "description": "带孔及刻槽的通风刹车盘一对。请与新刹车片一同安装。"},
-  "filtre-huile": {"name": "机油滤清器", "description": "黑色外壳、橡胶密封圈的旋装式机油滤清器。用于定期换油。"},
-  "filtre-air": {"name": "发动机空气滤清器", "description": "扁平式空气滤清器，黄色褶皱滤芯，黑色橡胶边框。无需工具即可更换。"},
-  "filtre-habitacle": {"name": "活性炭车内空调滤清器", "description": "灰色活性炭车内滤清器，黑色泡沫边框。可减少车内灰尘和异味。"},
-  "bougies-allumage": {"name": "火花塞（4 支装）", "description": "4 支火花塞，白色陶瓷绝缘体，接地电极。适用于汽油发动机。"},
-  "batterie-12v-60ah": {"name": "12V 70Ah 蓄电池", "description": "12V 70Ah，640A，钙基免维护蓄电池。购买前请核对尺寸和极性。"},
-  "alternateur": {"name": "发电机", "description": "带凹槽皮带轮及三针插头的发电机。订购前请核对厂商零件号。"},
-  "demarreur": {"name": "起动机", "description": "带电磁开关和小齿轮的起动机。订购前请核对厂商零件号。"},
-  "amortisseur-avant": {"name": "减震器（一对）", "description": "镀铬活塞杆、黑色防尘套的气压减震器一对。订购前请注明车轴（前或后）。"},
-  "rotule-suspension": {"name": "悬挂球头", "description": "带冠形螺母、橡胶防尘罩及两个安装孔法兰的球头。订购时请注明左右侧。"},
-  "bras-suspension": {"name": "下摆臂（三角形）", "description": "锻钢摆臂，两端为橡胶衬套，上端为球头。订购时请注明左右侧。"},
-  "biellette-stabilisatrice": {"name": "稳定杆连杆", "description": "两端带球头和螺母、橡胶防尘罩的稳定杆连杆。单件出售。"},
-  "roulement-moyeu": {"name": "带轴承前轮毂", "description": "集成轴承、5 个螺栓及 ABS 传感器插头的轮毂。订购前请核对厂商零件号。"},
-  "kit-distribution": {"name": "带水泵正时皮带套件", "description": "完整正时套件：齿形皮带、水泵、张紧轮和导向轮，含螺栓。请按厂商建议更换。"},
-  "sonde-lambda": {"name": "氧传感器（λ 传感器）", "description": "带线束和插头的氧传感器。订购前请确认安装位置（催化器前或后）。"},
-  "radiateur": {"name": "发动机散热器", "description": "带塑料水箱、水管接口和安装耳的铝制散热器。更换时请放出冷却液。"},
-  "filtre-carburant": {"name": "燃油滤清器", "description": "带软管接头和流向箭头的金属圆柱形燃油滤清器。"},
-  "essuie-glace": {"name": "雨刮片（一对）", "description": "带适配器的扁平雨刮片一对。请核对您车型的长度。"},
-  "kit-embrayage": {"name": "离合器套件（压盘、从动盘、分离轴承）", "description": "完整离合器套件：离合器压盘、从动盘和分离轴承。订购前请核对变速箱的匹配性。"}
+  "plaquettes-frein-avant": {
+   "name": "前刹车片（套装）",
+   "description": "前刹车片套装：摩擦材料与带弹簧的金属底板。可直接安装。"
+  },
+  "disque-frein-avant": {
+   "name": "前通风刹车盘（一对）",
+   "description": "带孔及刻槽的通风刹车盘一对。请与新刹车片一同安装。"
+  },
+  "filtre-huile": {
+   "name": "机油滤清器",
+   "description": "黑色外壳、橡胶密封圈的旋装式机油滤清器。用于定期换油。"
+  },
+  "filtre-air": {
+   "name": "发动机空气滤清器",
+   "description": "扁平式空气滤清器，黄色褶皱滤芯，黑色橡胶边框。无需工具即可更换。"
+  },
+  "filtre-habitacle": {
+   "name": "活性炭车内空调滤清器",
+   "description": "灰色活性炭车内滤清器，黑色泡沫边框。可减少车内灰尘和异味。"
+  },
+  "bougies-allumage": {
+   "name": "火花塞（4 支装）",
+   "description": "4 支火花塞，白色陶瓷绝缘体，接地电极。适用于汽油发动机。"
+  },
+  "batterie-12v-60ah": {
+   "name": "12V 70Ah 蓄电池",
+   "description": "12V 70Ah，640A，钙基免维护蓄电池。购买前请核对尺寸和极性。"
+  },
+  "alternateur": {
+   "name": "发电机",
+   "description": "带凹槽皮带轮及三针插头的发电机。订购前请核对厂商零件号。"
+  },
+  "demarreur": {
+   "name": "起动机",
+   "description": "带电磁开关和小齿轮的起动机。订购前请核对厂商零件号。"
+  },
+  "amortisseur-avant": {
+   "name": "减震器（一对）",
+   "description": "镀铬活塞杆、黑色防尘套的气压减震器一对。订购前请注明车轴（前或后）。"
+  },
+  "rotule-suspension": {
+   "name": "悬挂球头",
+   "description": "带冠形螺母、橡胶防尘罩及两个安装孔法兰的球头。订购时请注明左右侧。"
+  },
+  "bras-suspension": {
+   "name": "下摆臂（三角形）",
+   "description": "锻钢摆臂，两端为橡胶衬套，上端为球头。订购时请注明左右侧。"
+  },
+  "biellette-stabilisatrice": {
+   "name": "稳定杆连杆",
+   "description": "两端带球头和螺母、橡胶防尘罩的稳定杆连杆。单件出售。"
+  },
+  "roulement-moyeu": {
+   "name": "带轴承前轮毂",
+   "description": "集成轴承、5 个螺栓及 ABS 传感器插头的轮毂。订购前请核对厂商零件号。"
+  },
+  "kit-distribution": {
+   "name": "带水泵正时皮带套件",
+   "description": "完整正时套件：齿形皮带、水泵、张紧轮和导向轮，含螺栓。请按厂商建议更换。"
+  },
+  "sonde-lambda": {
+   "name": "氧传感器（λ 传感器）",
+   "description": "带线束和插头的氧传感器。订购前请确认安装位置（催化器前或后）。"
+  },
+  "radiateur": {
+   "name": "发动机散热器",
+   "description": "带塑料水箱、水管接口和安装耳的铝制散热器。更换时请放出冷却液。"
+  },
+  "filtre-carburant": {
+   "name": "燃油滤清器",
+   "description": "带软管接头和流向箭头的金属圆柱形燃油滤清器。"
+  },
+  "essuie-glace": {
+   "name": "雨刮片（一对）",
+   "description": "带适配器的扁平雨刮片一对。请核对您车型的长度。"
+  },
+  "kit-embrayage": {
+   "name": "离合器套件（压盘、从动盘、分离轴承）",
+   "description": "完整离合器套件：离合器压盘、从动盘和分离轴承。订购前请核对变速箱的匹配性。"
+  }
  }
 }

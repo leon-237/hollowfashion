@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "Katalog", "nav.cart": "Koszyk", "lang.label": "Język",
-  "footer.credits": "Autorzy zdjęć", "footer.rights": "Wszelkie prawa zastrzeżone.",
-  "index.title": "Katalog — części samochodowe", "index.metaDescription": "Części zamienne do samochodów: hamulce, filtry, zapłon, elektryka i inne.",
-  "index.h1": "Części zamienne do samochodów", "index.tagline": "Części zamienne do samochodów osobowych. Płatność przelewem bankowym z numerem zamówienia.",
-  "index.search": "Szukaj: klocki, akumulator, alternator…", "index.searchLabel": "Szukaj", "index.allCategories": "Wszystkie kategorie", "index.categoryLabel": "Kategoria",
-  "index.empty": "Żaden produkt nie pasuje do wyszukiwania.", "index.loadError": "Nie udało się wczytać katalogu ({msg}).",
-  "card.add": "Dodaj", "card.toast": "„{name}” dodano do koszyka", "card.article": "Produkt", "card.perUnit": "szt.", "card.noPhoto": "Zdjęcie wkrótce",
-  "stock.out": "Brak w magazynie", "stock.low": "Zostało tylko {n}", "stock.ok": "Dostępne",
-  "cart.title": "Koszyk", "cart.docTitle": "Koszyk i zamówienie", "cart.docPrefix": "Koszyk", "cart.empty": "Twój koszyk jest pusty.", "cart.browse": "Przejdź do katalogu", "cart.loadError": "Nie udało się wczytać koszyka ({msg}).",
-  "cart.decrease": "Zmniejsz", "cart.increase": "Zwiększ", "cart.quantity": "Ilość", "cart.remove": "Usuń",
-  "cart.subtotal": "Suma częściowa", "cart.shipping": "Dostawa", "cart.free": "Bezpłatnie / odbiór", "cart.total": "Razem",
-  "cart.contact": "Twoje dane", "cart.name": "Imię i nazwisko", "cart.email": "E-mail", "cart.phone": "Telefon",
-  "cart.deliveryTitle": "Dostawa", "cart.delivery": "Dostawa do domu", "cart.freeOver": "Darmowa od {min} zakupów, w przeciwnym razie {price}",
-  "cart.pickup": "Odbiór osobisty", "cart.pickupNote": "Bezpłatnie, po potwierdzeniu, na umówiony termin",
-  "cart.address": "Adres", "cart.city": "Miejscowość", "cart.postcode": "Kod pocztowy",
-  "cart.paymentTitle": "Płatność", "cart.bankTransfer": "Przelew bankowy",
+  "nav.catalogue": "Katalog",
+  "nav.cart": "Koszyk",
+  "lang.label": "Język",
+  "footer.credits": "Autorzy zdjęć",
+  "footer.rights": "Wszelkie prawa zastrzeżone.",
+  "index.title": "Katalog — części samochodowe",
+  "index.metaDescription": "Części zamienne do samochodów: hamulce, filtry, zapłon, elektryka i inne.",
+  "index.h1": "Części zamienne do samochodów",
+  "index.tagline": "Części zamienne do samochodów osobowych. Płatność przelewem bankowym z numerem zamówienia.",
+  "index.search": "Szukaj: klocki, akumulator, alternator…",
+  "index.searchLabel": "Szukaj",
+  "index.allCategories": "Wszystkie kategorie",
+  "index.categoryLabel": "Kategoria",
+  "index.empty": "Żaden produkt nie pasuje do wyszukiwania.",
+  "index.loadError": "Nie udało się wczytać katalogu ({msg}).",
+  "card.add": "Dodaj",
+  "card.toast": "„{name}” dodano do koszyka",
+  "card.article": "Produkt",
+  "card.perUnit": "szt.",
+  "card.noPhoto": "Zdjęcie wkrótce",
+  "stock.out": "Brak w magazynie",
+  "stock.low": "Zostało tylko {n}",
+  "stock.ok": "Dostępne",
+  "cart.title": "Koszyk",
+  "cart.docTitle": "Koszyk i zamówienie",
+  "cart.docPrefix": "Koszyk",
+  "cart.empty": "Twój koszyk jest pusty.",
+  "cart.browse": "Przejdź do katalogu",
+  "cart.loadError": "Nie udało się wczytać koszyka ({msg}).",
+  "cart.decrease": "Zmniejsz",
+  "cart.increase": "Zwiększ",
+  "cart.quantity": "Ilość",
+  "cart.remove": "Usuń",
+  "cart.subtotal": "Suma częściowa",
+  "cart.shipping": "Dostawa",
+  "cart.free": "Bezpłatnie / odbiór",
+  "cart.total": "Razem",
+  "cart.contact": "Twoje dane",
+  "cart.name": "Imię i nazwisko",
+  "cart.email": "E-mail",
+  "cart.phone": "Telefon",
+  "cart.deliveryTitle": "Dostawa",
+  "cart.delivery": "Dostawa do domu",
+  "cart.freeOver": "Darmowa od {min} zakupów, w przeciwnym razie {price}",
+  "cart.pickup": "Odbiór osobisty",
+  "cart.pickupNote": "Bezpłatnie, po potwierdzeniu, na umówiony termin",
+  "cart.address": "Adres",
+  "cart.city": "Miejscowość",
+  "cart.postcode": "Kod pocztowy",
+  "cart.paymentTitle": "Płatność",
+  "cart.bankTransfer": "Przelew bankowy",
   "cart.bankNote": "Otrzymasz dane do przelewu i numer zamówienia, który należy podać w tytule. Zamówienie zostanie potwierdzone po otrzymaniu przelewu.",
-  "cart.submit": "Złóż zamówienie", "cart.hint": "Zamówienie zostanie zapisane na tym urządzeniu. Następnie wyślij je e-mailem do sklepu z kolejnej strony.",
-  "err.name": "Imię i nazwisko są wymagane.", "err.email": "Nieprawidłowy adres e-mail.", "err.phone": "Nieprawidłowy numer telefonu.", "err.address": "Adres dostawy jest niekompletny.",
-  "order.title": "Moje zamówienie", "order.heading": "Zamówienie {ref}", "order.notFound": "Nie znaleziono zamówienia {ref} na tym urządzeniu. Jeśli składałeś je z innego urządzenia, skontaktuj się ze sklepem, podając numer.", "order.error": "Błąd: {msg}",
-  "order.status": "Oczekuje na płatność", "order.placedOn": "Złożone {date}",
-  "order.step1": "1. Wyślij zamówienie do sklepu", "order.step1Text": "Kliknij przycisk poniżej, aby wysłać zamówienie e-mailem. Jeśli nic się nie otworzy, napisz na {email}, podając numer zamówienia.", "order.sendEmail": "Wyślij zamówienie e-mailem",
-  "order.step2": "2. Wykonaj przelew", "order.exactAmount": "Dokładna kwota do przelania:", "order.holder": "Odbiorca", "order.amount": "Kwota", "order.copy": "Kopiuj",
+  "cart.submit": "Złóż zamówienie",
+  "cart.hint": "Zamówienie zostanie zapisane na tym urządzeniu. Następnie wyślij je e-mailem do sklepu z kolejnej strony.",
+  "err.name": "Imię i nazwisko są wymagane.",
+  "err.email": "Nieprawidłowy adres e-mail.",
+  "err.phone": "Nieprawidłowy numer telefonu.",
+  "err.address": "Adres dostawy jest niekompletny.",
+  "order.title": "Moje zamówienie",
+  "order.heading": "Zamówienie {ref}",
+  "order.notFound": "Nie znaleziono zamówienia {ref} na tym urządzeniu. Jeśli składałeś je z innego urządzenia, skontaktuj się ze sklepem, podając numer.",
+  "order.error": "Błąd: {msg}",
+  "order.status": "Oczekuje na płatność",
+  "order.placedOn": "Złożone {date}",
+  "order.step1": "1. Wyślij zamówienie do sklepu",
+  "order.step1Text": "Kliknij przycisk poniżej, aby wysłać zamówienie e-mailem. Jeśli nic się nie otworzy, napisz na {email}, podając numer zamówienia.",
+  "order.sendEmail": "Wyślij zamówienie e-mailem",
+  "order.step2": "2. Wykonaj przelew",
+  "order.exactAmount": "Dokładna kwota do przelania:",
+  "order.holder": "Odbiorca",
+  "order.amount": "Kwota",
+  "order.copy": "Kopiuj",
   "order.noBank": "Dane bankowe nie są jeszcze dostępne. Skontaktuj się ze sklepem przed zapłatą.",
   "order.refLabel": "Numer, który należy podać w tytule przelewu",
   "order.refNotice": "Bez numeru zamówienia przelew nie może zostać przypisany do zamówienia. Zamówienie zostanie potwierdzone po otrzymaniu przelewu.",
-  "order.summary": "Podsumowanie", "order.copied": "Skopiowano do schowka", "order.copyFailed": "Nie udało się skopiować: zaznacz tekst ręcznie",
-  "credits.title": "Autorzy zdjęć", "credits.intro": "Niektóre zdjęcia dostarczył sklep; pozostałe pochodzą z Wikimedia Commons, na ich wolnych licencjach.",
-  "credits.product": "Produkt", "credits.author": "Autor", "credits.license": "Licencja", "credits.source": "Źródło", "credits.sourceLink": "Źródło", "credits.pending": "Zdjęcie wkrótce",
-  "credits.ownAuthor": "Auto Exchange (zdjęcie dostarczone)", "credits.ownLicense": "Zdjęcie dostarczone przez sklep",
-  "cat.Freinage": "Hamulce", "cat.Entretien": "Eksploatacja", "cat.Allumage": "Zapłon", "cat.Électricité": "Elektryka", "cat.Suspension": "Zawieszenie", "cat.Moteur": "Silnik", "cat.Refroidissement": "Chłodzenie", "cat.Visibilité": "Widoczność", "cat.Éclairage": "Oświetlenie", "cat.Pneumatiques": "Opony", "cat.Transmission": "Napęd", "cat.Roulements": "Łożyska"
+  "order.summary": "Podsumowanie",
+  "order.copied": "Skopiowano do schowka",
+  "order.copyFailed": "Nie udało się skopiować: zaznacz tekst ręcznie",
+  "credits.title": "Autorzy zdjęć",
+  "credits.intro": "Niektóre zdjęcia dostarczył sklep; pozostałe pochodzą z Wikimedia Commons, na ich wolnych licencjach.",
+  "credits.product": "Produkt",
+  "credits.author": "Autor",
+  "credits.license": "Licencja",
+  "credits.source": "Źródło",
+  "credits.sourceLink": "Źródło",
+  "credits.pending": "Zdjęcie wkrótce",
+  "credits.ownAuthor": "Auto Exchange (zdjęcie dostarczone)",
+  "credits.ownLicense": "Zdjęcie dostarczone przez sklep",
+  "cat.Freinage": "Hamulce",
+  "cat.Entretien": "Eksploatacja",
+  "cat.Allumage": "Zapłon",
+  "cat.Électricité": "Elektryka",
+  "cat.Suspension": "Zawieszenie",
+  "cat.Moteur": "Silnik",
+  "cat.Refroidissement": "Chłodzenie",
+  "cat.Visibilité": "Widoczność",
+  "cat.Éclairage": "Oświetlenie",
+  "cat.Pneumatiques": "Opony",
+  "cat.Transmission": "Napęd",
+  "cat.Roulements": "Łożyska",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "Klocki hamulcowe przednie (komplet)", "description": "Komplet klocków hamulcowych przednich: okładziny cierne i blachy nośne z sprężynami mocującymi. Montaż bez przeróbek."},
-  "disque-frein-avant": {"name": "Tarcze hamulcowe przednie wentylowane (para)", "description": "Para wentylowanych tarcz hamulcowych, nawiercanych i nacinanych. Montować z nowymi klockami."},
-  "filtre-huile": {"name": "Filtr oleju silnikowego", "description": "Filtr oleju wkręcany z czarną obudową i gumową uszczelką. Do typowych wymian oleju."},
-  "filtre-air": {"name": "Filtr powietrza silnika", "description": "Płaski filtr powietrza z żółtym materiałem plisowanym i czarną gumową ramką. Wymiana bez narzędzi."},
-  "filtre-habitacle": {"name": "Filtr kabinowy z węglem aktywnym", "description": "Szary filtr kabinowy z węglem aktywnym i czarną ramką piankową. Ogranicza kurz i zapachy w kabinie."},
-  "bougies-allumage": {"name": "Komplet 4 świec zapłonowych", "description": "Komplet 4 świec z białym izolatorem ceramicznym i elektrodą masową. Do silników benzynowych."},
-  "batterie-12v-60ah": {"name": "Akumulator 12 V 70 Ah", "description": "Akumulator 12 V 70 Ah, 640 A, wapniowy, bezobsługowy. Przed zakupem sprawdź wymiary i biegunowość."},
-  "alternateur": {"name": "Alternator", "description": "Alternator z rowkowaną koła pasowego i trzypinowym złączem. Przed zamówieniem sprawdź numer katalogowy producenta."},
-  "demarreur": {"name": "Rozrusznik", "description": "Rozrusznik z przekaźnikiem i zębatką. Przed zamówieniem sprawdź numer katalogowy producenta."},
-  "amortisseur-avant": {"name": "Amortyzatory (para)", "description": "Para amortyzatorów gazowych z chromowanym tłoczyskiem i czarnym osłonem. Przed zamówieniem sprawdź oś (przednią lub tylną)."},
-  "rotule-suspension": {"name": "Sworzeń zawieszenia", "description": "Sworzeń zawieszenia z koronową nakrętką, gumowym osłonem i kołnierzem z dwoma otworami montażowymi. Podaj stronę przy zamówieniu."},
-  "bras-suspension": {"name": "Wahacz dolny (trójkątny)", "description": "Wahacz ze stali kutej, z gumowymi tulejami na obu końcach i sworzniem u góry. Podaj stronę przy zamówieniu."},
-  "biellette-stabilisatrice": {"name": "Łącznik stabilizatora", "description": "Łącznik stabilizatora z przegubami kulowymi i nakrętkami na obu końcach, gumowy osłon. Sprzedawany pojedynczo."},
-  "roulement-moyeu": {"name": "Piasta koła przedniej z łożyskiem", "description": "Piasta koła ze zintegrowanym łożyskiem, 5 śrubami i złączem czujnika ABS. Przed zamówieniem sprawdź numer katalogowy producenta."},
-  "kit-distribution": {"name": "Zestaw rozrządu z pompą wody", "description": "Kompletny zestaw rozrządu: pasek zębaty, pompa wody, rolka napinacza i rolka prowadząca, ze śrubami. Wymieniaj zgodnie z zaleceniami producenta."},
-  "sonde-lambda": {"name": "Sonda lambda", "description": "Sonda lambda z przewodem i złączem. Przed zamówieniem sprawdź położenie (przed lub za katalizatorem)."},
-  "radiateur": {"name": "Chłodnica silnika", "description": "Chłodnica aluminiowa ze zbiornikami z tworzywa, króćcami do węży i uchwytami mocującymi. Podczas wymiany spuść płyn chłodniczy."},
-  "filtre-carburant": {"name": "Filtr paliwa", "description": "Cylindryczny filtr paliwa z metalową obudową, króćcami z kolcami i strzałką kierunku przepływu."},
-  "essuie-glace": {"name": "Pióra wycieraczek (para)", "description": "Para płaskich piór wycieraczek z adapterami. Sprawdź długość dla swojego modelu."},
-  "kit-embrayage": {"name": "Zestaw sprzęgła (docisk, tarcza, łożysko wyciskowe)", "description": "Kompletny zestaw sprzęgła: docisk, tarcza sprzęgła i łożysko wyciskowe. Przed zamówieniem sprawdź zgodność ze skrzynią biegów."}
+  "plaquettes-frein-avant": {
+   "name": "Klocki hamulcowe przednie (komplet)",
+   "description": "Komplet klocków hamulcowych przednich: okładziny cierne i blachy nośne z sprężynami mocującymi. Montaż bez przeróbek."
+  },
+  "disque-frein-avant": {
+   "name": "Tarcze hamulcowe przednie wentylowane (para)",
+   "description": "Para wentylowanych tarcz hamulcowych, nawiercanych i nacinanych. Montować z nowymi klockami."
+  },
+  "filtre-huile": {
+   "name": "Filtr oleju silnikowego",
+   "description": "Filtr oleju wkręcany z czarną obudową i gumową uszczelką. Do typowych wymian oleju."
+  },
+  "filtre-air": {
+   "name": "Filtr powietrza silnika",
+   "description": "Płaski filtr powietrza z żółtym materiałem plisowanym i czarną gumową ramką. Wymiana bez narzędzi."
+  },
+  "filtre-habitacle": {
+   "name": "Filtr kabinowy z węglem aktywnym",
+   "description": "Szary filtr kabinowy z węglem aktywnym i czarną ramką piankową. Ogranicza kurz i zapachy w kabinie."
+  },
+  "bougies-allumage": {
+   "name": "Komplet 4 świec zapłonowych",
+   "description": "Komplet 4 świec z białym izolatorem ceramicznym i elektrodą masową. Do silników benzynowych."
+  },
+  "batterie-12v-60ah": {
+   "name": "Akumulator 12 V 70 Ah",
+   "description": "Akumulator 12 V 70 Ah, 640 A, wapniowy, bezobsługowy. Przed zakupem sprawdź wymiary i biegunowość."
+  },
+  "alternateur": {
+   "name": "Alternator",
+   "description": "Alternator z rowkowaną koła pasowego i trzypinowym złączem. Przed zamówieniem sprawdź numer katalogowy producenta."
+  },
+  "demarreur": {
+   "name": "Rozrusznik",
+   "description": "Rozrusznik z przekaźnikiem i zębatką. Przed zamówieniem sprawdź numer katalogowy producenta."
+  },
+  "amortisseur-avant": {
+   "name": "Amortyzatory (para)",
+   "description": "Para amortyzatorów gazowych z chromowanym tłoczyskiem i czarnym osłonem. Przed zamówieniem sprawdź oś (przednią lub tylną)."
+  },
+  "rotule-suspension": {
+   "name": "Sworzeń zawieszenia",
+   "description": "Sworzeń zawieszenia z koronową nakrętką, gumowym osłonem i kołnierzem z dwoma otworami montażowymi. Podaj stronę przy zamówieniu."
+  },
+  "bras-suspension": {
+   "name": "Wahacz dolny (trójkątny)",
+   "description": "Wahacz ze stali kutej, z gumowymi tulejami na obu końcach i sworzniem u góry. Podaj stronę przy zamówieniu."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Łącznik stabilizatora",
+   "description": "Łącznik stabilizatora z przegubami kulowymi i nakrętkami na obu końcach, gumowy osłon. Sprzedawany pojedynczo."
+  },
+  "roulement-moyeu": {
+   "name": "Piasta koła przedniej z łożyskiem",
+   "description": "Piasta koła ze zintegrowanym łożyskiem, 5 śrubami i złączem czujnika ABS. Przed zamówieniem sprawdź numer katalogowy producenta."
+  },
+  "kit-distribution": {
+   "name": "Zestaw rozrządu z pompą wody",
+   "description": "Kompletny zestaw rozrządu: pasek zębaty, pompa wody, rolka napinacza i rolka prowadząca, ze śrubami. Wymieniaj zgodnie z zaleceniami producenta."
+  },
+  "sonde-lambda": {
+   "name": "Sonda lambda",
+   "description": "Sonda lambda z przewodem i złączem. Przed zamówieniem sprawdź położenie (przed lub za katalizatorem)."
+  },
+  "radiateur": {
+   "name": "Chłodnica silnika",
+   "description": "Chłodnica aluminiowa ze zbiornikami z tworzywa, króćcami do węży i uchwytami mocującymi. Podczas wymiany spuść płyn chłodniczy."
+  },
+  "filtre-carburant": {
+   "name": "Filtr paliwa",
+   "description": "Cylindryczny filtr paliwa z metalową obudową, króćcami z kolcami i strzałką kierunku przepływu."
+  },
+  "essuie-glace": {
+   "name": "Pióra wycieraczek (para)",
+   "description": "Para płaskich piór wycieraczek z adapterami. Sprawdź długość dla swojego modelu."
+  },
+  "kit-embrayage": {
+   "name": "Zestaw sprzęgła (docisk, tarcza, łożysko wyciskowe)",
+   "description": "Kompletny zestaw sprzęgła: docisk, tarcza sprzęgła i łożysko wyciskowe. Przed zamówieniem sprawdź zgodność ze skrzynią biegów."
+  }
  }
 }

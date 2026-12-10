@@ -99,7 +99,25 @@
   "cat.Éclairage": "Éclairage",
   "cat.Pneumatiques": "Pneumatiques",
   "cat.Transmission": "Transmission",
-  "cat.Roulements": "Roulements"
+  "cat.Roulements": "Roulements",
+  "nav.account": "Compte",
+  "account.docTitle": "Mon compte",
+  "account.title": "Mon compte",
+  "account.createTitle": "Créer un compte",
+  "account.signinTitle": "Se connecter",
+  "account.password": "Mot de passe",
+  "account.passwordShort": "Le mot de passe doit contenir au moins 8 caractères.",
+  "account.createButton": "Créer mon compte",
+  "account.signinButton": "Se connecter",
+  "account.haveAccount": "J'ai déjà un compte",
+  "account.noAccount": "Créer un compte",
+  "account.checkEmail": "Consultez votre boîte mail, confirmez votre adresse, puis connectez-vous.",
+  "account.signedInAs": "Connecté en tant que",
+  "account.orders": "Mes commandes",
+  "account.noOrders": "Vous n'avez pas encore de commande.",
+  "account.signout": "Se déconnecter",
+  "account.unavailable": "Les comptes ne sont pas disponibles pour le moment.",
+  "account.loadError": "Impossible de charger votre compte ({msg})."
  },
  "products": {
   "plaquettes-frein-avant": {

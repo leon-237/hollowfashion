@@ -1,57 +1,204 @@
 {
  "ui": {
-  "nav.catalogue": "الكتالوج", "nav.cart": "السلة", "lang.label": "اللغة",
-  "footer.credits": "أرصدة الصور", "footer.rights": "جميع الحقوق محفوظة.",
-  "index.title": "الكتالوج — قطع غيار السيارات", "index.metaDescription": "قطع غيار السيارات: الفرامل والفلاتر والإشعال والكهرباء وغيرها.",
-  "index.h1": "قطع غيار السيارات", "index.tagline": "قطع غيار للسيارات الخاصة. الدفع بتحويل بنكي مع رقم الطلب.",
-  "index.search": "بحث: الفحمات، البطارية، المولد…", "index.searchLabel": "بحث", "index.allCategories": "كل الفئات", "index.categoryLabel": "الفئة",
-  "index.empty": "لا يوجد منتج يطابق بحثك.", "index.loadError": "تعذر تحميل الكتالوج ({msg}).",
-  "card.add": "أضف", "card.toast": "تمت إضافة «{name}» إلى السلة", "card.article": "منتج", "card.perUnit": "للقطعة", "card.noPhoto": "الصورة قريبًا",
-  "stock.out": "غير متوفر", "stock.low": "تبقّى {n} فقط", "stock.ok": "متوفر",
-  "cart.title": "السلة", "cart.docTitle": "السلة والطلب", "cart.docPrefix": "السلة", "cart.empty": "سلتك فارغة.", "cart.browse": "تصفح الكتالوج", "cart.loadError": "تعذر تحميل السلة ({msg}).",
-  "cart.decrease": "تقليل", "cart.increase": "زيادة", "cart.quantity": "الكمية", "cart.remove": "إزالة",
-  "cart.subtotal": "المجموع الفرعي", "cart.shipping": "الشحن", "cart.free": "مجاني / استلام", "cart.total": "الإجمالي",
-  "cart.contact": "بياناتك", "cart.name": "الاسم الكامل", "cart.email": "البريد الإلكتروني", "cart.phone": "الهاتف",
-  "cart.deliveryTitle": "التوصيل", "cart.delivery": "توصيل إلى المنزل", "cart.freeOver": "مجاني عند الشراء بقيمة {min} أو أكثر، وإلا {price}",
-  "cart.pickup": "استلام من المتجر", "cart.pickupNote": "مجاني، بموعد بعد التأكيد",
-  "cart.address": "العنوان", "cart.city": "المدينة", "cart.postcode": "الرمز البريدي",
-  "cart.paymentTitle": "الدفع", "cart.bankTransfer": "تحويل بنكي",
+  "nav.catalogue": "الكتالوج",
+  "nav.cart": "السلة",
+  "lang.label": "اللغة",
+  "footer.credits": "أرصدة الصور",
+  "footer.rights": "جميع الحقوق محفوظة.",
+  "index.title": "الكتالوج — قطع غيار السيارات",
+  "index.metaDescription": "قطع غيار السيارات: الفرامل والفلاتر والإشعال والكهرباء وغيرها.",
+  "index.h1": "قطع غيار السيارات",
+  "index.tagline": "قطع غيار للسيارات الخاصة. الدفع بتحويل بنكي مع رقم الطلب.",
+  "index.search": "بحث: الفحمات، البطارية، المولد…",
+  "index.searchLabel": "بحث",
+  "index.allCategories": "كل الفئات",
+  "index.categoryLabel": "الفئة",
+  "index.empty": "لا يوجد منتج يطابق بحثك.",
+  "index.loadError": "تعذر تحميل الكتالوج ({msg}).",
+  "card.add": "أضف",
+  "card.toast": "تمت إضافة «{name}» إلى السلة",
+  "card.article": "منتج",
+  "card.perUnit": "للقطعة",
+  "card.noPhoto": "الصورة قريبًا",
+  "stock.out": "غير متوفر",
+  "stock.low": "تبقّى {n} فقط",
+  "stock.ok": "متوفر",
+  "cart.title": "السلة",
+  "cart.docTitle": "السلة والطلب",
+  "cart.docPrefix": "السلة",
+  "cart.empty": "سلتك فارغة.",
+  "cart.browse": "تصفح الكتالوج",
+  "cart.loadError": "تعذر تحميل السلة ({msg}).",
+  "cart.decrease": "تقليل",
+  "cart.increase": "زيادة",
+  "cart.quantity": "الكمية",
+  "cart.remove": "إزالة",
+  "cart.subtotal": "المجموع الفرعي",
+  "cart.shipping": "الشحن",
+  "cart.free": "مجاني / استلام",
+  "cart.total": "الإجمالي",
+  "cart.contact": "بياناتك",
+  "cart.name": "الاسم الكامل",
+  "cart.email": "البريد الإلكتروني",
+  "cart.phone": "الهاتف",
+  "cart.deliveryTitle": "التوصيل",
+  "cart.delivery": "توصيل إلى المنزل",
+  "cart.freeOver": "مجاني عند الشراء بقيمة {min} أو أكثر، وإلا {price}",
+  "cart.pickup": "استلام من المتجر",
+  "cart.pickupNote": "مجاني، بموعد بعد التأكيد",
+  "cart.address": "العنوان",
+  "cart.city": "المدينة",
+  "cart.postcode": "الرمز البريدي",
+  "cart.paymentTitle": "الدفع",
+  "cart.bankTransfer": "تحويل بنكي",
   "cart.bankNote": "ستتلقى بيانات الحساب البنكي ورقم طلب يجب ذكره في بيان التحويل. يتم تأكيد الطلب عند استلام التحويل.",
-  "cart.submit": "تأكيد الطلب", "cart.hint": "يُحفظ طلبك على هذا الجهاز. ثم أرسله بالبريد الإلكتروني إلى المتجر من الصفحة التالية.",
-  "err.name": "الاسم مطلوب.", "err.email": "عنوان البريد الإلكتروني غير صالح.", "err.phone": "رقم الهاتف غير صالح.", "err.address": "عنوان التوصيل غير مكتمل.",
-  "order.title": "طلبي", "order.heading": "الطلب {ref}", "order.notFound": "لم يُعثر على الطلب {ref} على هذا الجهاز. إذا قدّمته من جهاز آخر، فتواصل مع المتجر وأرسل الرقم المرجعي.", "order.error": "خطأ: {msg}",
-  "order.status": "في انتظار الدفع", "order.placedOn": "تم في {date}",
-  "order.step1": "1. أرسل طلبك إلى المتجر", "order.step1Text": "انقر الزر أدناه لإرسال الطلب بالبريد الإلكتروني. إذا لم يُفتح شيء، فاكتب إلى {email} واذكر الرقم المرجعي.", "order.sendEmail": "إرسال الطلب بالبريد الإلكتروني",
-  "order.step2": "2. قم بالتحويل", "order.exactAmount": "المبلغ الدقيق للتحويل:", "order.holder": "صاحب الحساب", "order.amount": "المبلغ", "order.copy": "نسخ",
+  "cart.submit": "تأكيد الطلب",
+  "cart.hint": "يُحفظ طلبك على هذا الجهاز. ثم أرسله بالبريد الإلكتروني إلى المتجر من الصفحة التالية.",
+  "err.name": "الاسم مطلوب.",
+  "err.email": "عنوان البريد الإلكتروني غير صالح.",
+  "err.phone": "رقم الهاتف غير صالح.",
+  "err.address": "عنوان التوصيل غير مكتمل.",
+  "order.title": "طلبي",
+  "order.heading": "الطلب {ref}",
+  "order.notFound": "لم يُعثر على الطلب {ref} على هذا الجهاز. إذا قدّمته من جهاز آخر، فتواصل مع المتجر وأرسل الرقم المرجعي.",
+  "order.error": "خطأ: {msg}",
+  "order.status": "في انتظار الدفع",
+  "order.placedOn": "تم في {date}",
+  "order.step1": "1. أرسل طلبك إلى المتجر",
+  "order.step1Text": "انقر الزر أدناه لإرسال الطلب بالبريد الإلكتروني. إذا لم يُفتح شيء، فاكتب إلى {email} واذكر الرقم المرجعي.",
+  "order.sendEmail": "إرسال الطلب بالبريد الإلكتروني",
+  "order.step2": "2. قم بالتحويل",
+  "order.exactAmount": "المبلغ الدقيق للتحويل:",
+  "order.holder": "صاحب الحساب",
+  "order.amount": "المبلغ",
+  "order.copy": "نسخ",
   "order.noBank": "بيانات الحساب البنكي غير متاحة بعد. تواصل مع المتجر قبل الدفع.",
   "order.refLabel": "الرقم المرجعي الذي يجب ذكره في بيان التحويل",
   "order.refNotice": "بدون الرقم المرجعي لا يمكن ربط التحويل بطلبك. يتم تأكيد الطلب عند استلام التحويل.",
-  "order.summary": "الملخص", "order.copied": "تم النسخ إلى الحافظة", "order.copyFailed": "تعذر النسخ: حدد النص يدويًا",
-  "credits.title": "أرصدة الصور", "credits.intro": "بعض الصور يقدمها المتجر، والباقي من ويكيميديا كومنز بموجب تراخيصها الحرة.",
-  "credits.product": "المنتج", "credits.author": "المؤلف", "credits.license": "الترخيص", "credits.source": "المصدر", "credits.sourceLink": "المصدر", "credits.pending": "الصورة قريبًا",
-  "credits.ownAuthor": "Auto Exchange (صورة مقدمة)", "credits.ownLicense": "صورة مقدمة من المتجر",
-  "cat.Freinage": "الفرامل", "cat.Entretien": "الصيانة", "cat.Allumage": "الإشعال", "cat.Électricité": "الكهرباء", "cat.Suspension": "التعليق", "cat.Moteur": "المحرك", "cat.Refroidissement": "التبريد", "cat.Visibilité": "الرؤية", "cat.Éclairage": "الإضاءة", "cat.Pneumatiques": "الإطارات", "cat.Transmission": "ناقل الحركة", "cat.Roulements": "المحامل"
+  "order.summary": "الملخص",
+  "order.copied": "تم النسخ إلى الحافظة",
+  "order.copyFailed": "تعذر النسخ: حدد النص يدويًا",
+  "credits.title": "أرصدة الصور",
+  "credits.intro": "بعض الصور يقدمها المتجر، والباقي من ويكيميديا كومنز بموجب تراخيصها الحرة.",
+  "credits.product": "المنتج",
+  "credits.author": "المؤلف",
+  "credits.license": "الترخيص",
+  "credits.source": "المصدر",
+  "credits.sourceLink": "المصدر",
+  "credits.pending": "الصورة قريبًا",
+  "credits.ownAuthor": "Auto Exchange (صورة مقدمة)",
+  "credits.ownLicense": "صورة مقدمة من المتجر",
+  "cat.Freinage": "الفرامل",
+  "cat.Entretien": "الصيانة",
+  "cat.Allumage": "الإشعال",
+  "cat.Électricité": "الكهرباء",
+  "cat.Suspension": "التعليق",
+  "cat.Moteur": "المحرك",
+  "cat.Refroidissement": "التبريد",
+  "cat.Visibilité": "الرؤية",
+  "cat.Éclairage": "الإضاءة",
+  "cat.Pneumatiques": "الإطارات",
+  "cat.Transmission": "ناقل الحركة",
+  "cat.Roulements": "المحامل",
+  "nav.account": "Account",
+  "account.docTitle": "My account",
+  "account.title": "My account",
+  "account.createTitle": "Create an account",
+  "account.signinTitle": "Sign in",
+  "account.password": "Password",
+  "account.passwordShort": "The password must contain at least 8 characters.",
+  "account.createButton": "Create my account",
+  "account.signinButton": "Sign in",
+  "account.haveAccount": "I already have an account",
+  "account.noAccount": "Create an account",
+  "account.checkEmail": "Check your inbox and confirm your e-mail address, then sign in.",
+  "account.signedInAs": "Signed in as",
+  "account.orders": "My orders",
+  "account.noOrders": "You have no orders yet.",
+  "account.signout": "Sign out",
+  "account.unavailable": "Accounts are not available at the moment.",
+  "account.loadError": "Could not load your account ({msg})."
  },
  "products": {
-  "plaquettes-frein-avant": {"name": "طقم فحمات الفرامل الأمامية", "description": "طقم فحمات فرامل أمامية: بطانات احتكاك وألواح دعم معدنية مع نوابض تثبيت. تركيب مباشر."},
-  "disque-frein-avant": {"name": "زوج أقراص فرامل أمامية مهوّاة", "description": "زوج أقراص فرامل مهوّاة مثقوبة ومخدّشة. يُركّب مع فحمات جديدة."},
-  "filtre-huile": {"name": "فلتر زيت المحرك", "description": "فلتر زيت قابل للبرغي بهيكل أسود وحلقة مطاطية. للتغييرات الدورية للزيت."},
-  "filtre-air": {"name": "فلتر هواء المحرك", "description": "فلتر هواء مسطح بوسط مطوي أصفر وإطار مطاطي أسود. يُستبدل دون أدوات."},
-  "filtre-habitacle": {"name": "فلتر المقصورة بالفحم النشط", "description": "فلتر مقصورة رمادي بالفحم النشط وإطار إسفنجي أسود. يقلل الغبار والروائح داخل المقصورة."},
-  "bougies-allumage": {"name": "طقم 4 شمعات إشعال", "description": "طقم 4 شمعات بعازل سيراميك أبيض وقطب أرضي. لمحركات البنزين."},
-  "batterie-12v-60ah": {"name": "بطارية 12 فولت 70 أمبير/ساعة", "description": "بطارية 12 فولت 70 أمبير/ساعة، 640 أمبير، كالسيوم بدون صيانة. تحقق من الأبعاد والقطبية قبل الشراء."},
-  "alternateur": {"name": "المولد الكهربائي (الدينامو)", "description": "مولد بكرة مجوفة وموصل ثلاثي الأطراف. تحقق من الرقم المرجعي للشركة الصانعة قبل الطلب."},
-  "demarreur": {"name": "مُحرّك بدء التشغيل", "description": "مُحرّك بدء تشغيل بملف لولبي وترس دفع. تحقق من الرقم المرجعي للشركة الصانعة قبل الطلب."},
-  "amortisseur-avant": {"name": "زوج ممتصات صدمات", "description": "زوج ممتصات صدمات غازية بساق مطلية بالكروم وغطاء واقٍ أسود. تحقق من المحور (أمامي أو خلفي) قبل الطلب."},
-  "rotule-suspension": {"name": "مفصل كروي للتعليق", "description": "مفصل كروي بصمولة تاجية وغطاء مطاطي وقاعدة بفتحتين للتثبيت. حدد الجانب عند الطلب."},
-  "bras-suspension": {"name": "ذراع تعليق سفلي (مثلث)", "description": "ذراع تعليق من الفولاذ المطروق بجلب مطاطية على الطرفين ومفصل كروي في الأعلى. حدد الجانب عند الطلب."},
-  "biellette-stabilisatrice": {"name": "ذراع ربط قضيب الاستقرار", "description": "ذراع ربط لقضيب الاستقرار بمفصلين كرويين وصمولتين على الطرفين وغطاء مطاطي. يُباع بالقطعة."},
-  "roulement-moyeu": {"name": "محور عجلة أمامي بمحمل", "description": "محور عجلة بمحمل مدمج وخمسة مسامير وموصل مستشعر ABS. تحقق من الرقم المرجعي للشركة الصانعة قبل الطلب."},
-  "kit-distribution": {"name": "طقم سير التوقيت مع مضخة الماء", "description": "طقم توقيت كامل: سير مسنن ومضخة ماء وبكرة شد وبكرة توجيه مع البراغي. يُستبدل حسب توصية الشركة الصانعة."},
-  "sonde-lambda": {"name": "حساس لامدا", "description": "حساس لامدا بسلك وموصل. تحقق من موضعه (قبل المحول الحفاز أو بعده) قبل الطلب."},
-  "radiateur": {"name": "مبرد المحرك", "description": "مبرد ألومنيوم بخزانات بلاستيكية ووصلات للخراطيم وألسنة تثبيت. صرّف سائل التبريد عند الاستبدال."},
-  "filtre-carburant": {"name": "فلتر الوقود", "description": "فلتر وقود معدني أسطواني بوصلات مسننة وسهم اتجاه التدفق."},
-  "essuie-glace": {"name": "زوج شفرات مساحات الزجاج", "description": "زوج شفرات مسطحة مع مهايئات. تحقق من الطول المناسب لطرازك."},
-  "kit-embrayage": {"name": "طقم القابض (غطاء، قرص، محمل التحرير)", "description": "طقم قابض كامل: غطاء الضغط وقرص القابض ومحمل التحرير. تحقق من التوافق مع ناقل الحركة قبل الطلب."}
+  "plaquettes-frein-avant": {
+   "name": "طقم فحمات الفرامل الأمامية",
+   "description": "طقم فحمات فرامل أمامية: بطانات احتكاك وألواح دعم معدنية مع نوابض تثبيت. تركيب مباشر."
+  },
+  "disque-frein-avant": {
+   "name": "زوج أقراص فرامل أمامية مهوّاة",
+   "description": "زوج أقراص فرامل مهوّاة مثقوبة ومخدّشة. يُركّب مع فحمات جديدة."
+  },
+  "filtre-huile": {
+   "name": "فلتر زيت المحرك",
+   "description": "فلتر زيت قابل للبرغي بهيكل أسود وحلقة مطاطية. للتغييرات الدورية للزيت."
+  },
+  "filtre-air": {
+   "name": "فلتر هواء المحرك",
+   "description": "فلتر هواء مسطح بوسط مطوي أصفر وإطار مطاطي أسود. يُستبدل دون أدوات."
+  },
+  "filtre-habitacle": {
+   "name": "فلتر المقصورة بالفحم النشط",
+   "description": "فلتر مقصورة رمادي بالفحم النشط وإطار إسفنجي أسود. يقلل الغبار والروائح داخل المقصورة."
+  },
+  "bougies-allumage": {
+   "name": "طقم 4 شمعات إشعال",
+   "description": "طقم 4 شمعات بعازل سيراميك أبيض وقطب أرضي. لمحركات البنزين."
+  },
+  "batterie-12v-60ah": {
+   "name": "بطارية 12 فولت 70 أمبير/ساعة",
+   "description": "بطارية 12 فولت 70 أمبير/ساعة، 640 أمبير، كالسيوم بدون صيانة. تحقق من الأبعاد والقطبية قبل الشراء."
+  },
+  "alternateur": {
+   "name": "المولد الكهربائي (الدينامو)",
+   "description": "مولد بكرة مجوفة وموصل ثلاثي الأطراف. تحقق من الرقم المرجعي للشركة الصانعة قبل الطلب."
+  },
+  "demarreur": {
+   "name": "مُحرّك بدء التشغيل",
+   "description": "مُحرّك بدء تشغيل بملف لولبي وترس دفع. تحقق من الرقم المرجعي للشركة الصانعة قبل الطلب."
+  },
+  "amortisseur-avant": {
+   "name": "زوج ممتصات صدمات",
+   "description": "زوج ممتصات صدمات غازية بساق مطلية بالكروم وغطاء واقٍ أسود. تحقق من المحور (أمامي أو خلفي) قبل الطلب."
+  },
+  "rotule-suspension": {
+   "name": "مفصل كروي للتعليق",
+   "description": "مفصل كروي بصمولة تاجية وغطاء مطاطي وقاعدة بفتحتين للتثبيت. حدد الجانب عند الطلب."
+  },
+  "bras-suspension": {
+   "name": "ذراع تعليق سفلي (مثلث)",
+   "description": "ذراع تعليق من الفولاذ المطروق بجلب مطاطية على الطرفين ومفصل كروي في الأعلى. حدد الجانب عند الطلب."
+  },
+  "biellette-stabilisatrice": {
+   "name": "ذراع ربط قضيب الاستقرار",
+   "description": "ذراع ربط لقضيب الاستقرار بمفصلين كرويين وصمولتين على الطرفين وغطاء مطاطي. يُباع بالقطعة."
+  },
+  "roulement-moyeu": {
+   "name": "محور عجلة أمامي بمحمل",
+   "description": "محور عجلة بمحمل مدمج وخمسة مسامير وموصل مستشعر ABS. تحقق من الرقم المرجعي للشركة الصانعة قبل الطلب."
+  },
+  "kit-distribution": {
+   "name": "طقم سير التوقيت مع مضخة الماء",
+   "description": "طقم توقيت كامل: سير مسنن ومضخة ماء وبكرة شد وبكرة توجيه مع البراغي. يُستبدل حسب توصية الشركة الصانعة."
+  },
+  "sonde-lambda": {
+   "name": "حساس لامدا",
+   "description": "حساس لامدا بسلك وموصل. تحقق من موضعه (قبل المحول الحفاز أو بعده) قبل الطلب."
+  },
+  "radiateur": {
+   "name": "مبرد المحرك",
+   "description": "مبرد ألومنيوم بخزانات بلاستيكية ووصلات للخراطيم وألسنة تثبيت. صرّف سائل التبريد عند الاستبدال."
+  },
+  "filtre-carburant": {
+   "name": "فلتر الوقود",
+   "description": "فلتر وقود معدني أسطواني بوصلات مسننة وسهم اتجاه التدفق."
+  },
+  "essuie-glace": {
+   "name": "زوج شفرات مساحات الزجاج",
+   "description": "زوج شفرات مسطحة مع مهايئات. تحقق من الطول المناسب لطرازك."
+  },
+  "kit-embrayage": {
+   "name": "طقم القابض (غطاء، قرص، محمل التحرير)",
+   "description": "طقم قابض كامل: غطاء الضغط وقرص القابض ومحمل التحرير. تحقق من التوافق مع ناقل الحركة قبل الطلب."
+  }
  }
 }
