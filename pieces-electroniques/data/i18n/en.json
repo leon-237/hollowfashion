@@ -1,0 +1,186 @@
+{
+ "ui": {
+  "nav.catalogue": "Catalogue",
+  "nav.cart": "Basket",
+  "lang.label": "Language",
+  "footer.credits": "Photo credits",
+  "footer.rights": "All rights reserved.",
+  "index.title": "Catalogue — car parts",
+  "index.metaDescription": "Replacement car parts: braking, filtration, ignition, electrical and more.",
+  "index.h1": "Replacement car parts",
+  "index.tagline": "Replacement parts for private cars. Payment by bank transfer with an order reference.",
+  "index.search": "Search: brake pads, battery, alternator…",
+  "index.searchLabel": "Search",
+  "index.allCategories": "All categories",
+  "index.categoryLabel": "Category",
+  "index.empty": "No product matches your search.",
+  "index.loadError": "Unable to load the catalogue ({msg}).",
+  "card.add": "Add",
+  "card.toast": "“{name}” added to your basket",
+  "card.article": "Item",
+  "card.perUnit": "each",
+  "card.noPhoto": "Photo coming soon",
+  "stock.out": "Out of stock",
+  "stock.low": "Only {n} left",
+  "stock.ok": "In stock",
+  "cart.title": "Basket",
+  "cart.docTitle": "Basket and checkout",
+  "cart.docPrefix": "Basket",
+  "cart.empty": "Your basket is empty.",
+  "cart.browse": "Browse the catalogue",
+  "cart.loadError": "Unable to load the basket ({msg}).",
+  "cart.decrease": "Decrease",
+  "cart.increase": "Increase",
+  "cart.quantity": "Quantity",
+  "cart.remove": "Remove",
+  "cart.subtotal": "Subtotal",
+  "cart.shipping": "Shipping",
+  "cart.free": "Free / collection",
+  "cart.total": "Total",
+  "cart.contact": "Your details",
+  "cart.name": "Full name",
+  "cart.email": "Email",
+  "cart.phone": "Phone",
+  "cart.deliveryTitle": "Delivery",
+  "cart.delivery": "Home delivery",
+  "cart.freeOver": "Free from {min} spent, otherwise {price}",
+  "cart.pickup": "Collection",
+  "cart.pickupNote": "Free, by appointment after confirmation",
+  "cart.address": "Address",
+  "cart.city": "Town / city",
+  "cart.postcode": "Postcode",
+  "cart.paymentTitle": "Payment",
+  "cart.bankTransfer": "Bank transfer",
+  "cart.bankNote": "You will receive the bank details and an order reference to quote in the transfer. The order is confirmed when the transfer is received.",
+  "cart.submit": "Place order",
+  "cart.hint": "Your order is saved on this device. Then send it to the shop by email from the next page.",
+  "err.name": "Name is required.",
+  "err.email": "Invalid email address.",
+  "err.phone": "Invalid phone number.",
+  "err.address": "The delivery address is incomplete.",
+  "order.title": "My order",
+  "order.heading": "Order {ref}",
+  "order.notFound": "Order {ref} was not found on this device. If you placed it from another device, contact the shop with your reference.",
+  "order.error": "Error: {msg}",
+  "order.status": "Awaiting payment",
+  "order.placedOn": "Placed on {date}",
+  "order.step1": "1. Send your order to the shop",
+  "order.step1Text": "Click the button below to send the order by email. If nothing opens, write to {email} and quote the reference.",
+  "order.sendEmail": "Send order by email",
+  "order.step2": "2. Make the bank transfer",
+  "order.exactAmount": "Exact amount to transfer:",
+  "order.holder": "Account holder",
+  "order.amount": "Amount",
+  "order.copy": "Copy",
+  "order.noBank": "Bank details are not available yet. Contact the shop before paying.",
+  "order.refLabel": "Reference to quote in the transfer",
+  "order.refNotice": "Without the reference, the transfer cannot be matched to your order. The order is confirmed when the transfer is received.",
+  "order.summary": "Summary",
+  "order.copied": "Copied to clipboard",
+  "order.copyFailed": "Copy failed: select the text manually",
+  "credits.title": "Photo credits",
+  "credits.intro": "Some photos are supplied by the shop; the others come from Wikimedia Commons under their respective free licences.",
+  "credits.product": "Product",
+  "credits.author": "Author",
+  "credits.license": "Licence",
+  "credits.source": "Source",
+  "credits.sourceLink": "Source",
+  "credits.pending": "Photo coming soon",
+  "credits.ownAuthor": "Auto Exchange (supplied photo)",
+  "credits.ownLicense": "Photo supplied by the shop",
+  "cat.Freinage": "Braking",
+  "cat.Entretien": "Maintenance",
+  "cat.Allumage": "Ignition",
+  "cat.Électricité": "Electrical",
+  "cat.Suspension": "Suspension",
+  "cat.Moteur": "Engine",
+  "cat.Refroidissement": "Cooling",
+  "cat.Visibilité": "Visibility",
+  "cat.Éclairage": "Lighting",
+  "cat.Pneumatiques": "Tyres",
+  "cat.Transmission": "Transmission",
+  "cat.Roulements": "Bearings"
+ },
+ "products": {
+  "plaquettes-frein-avant": {
+   "name": "Front brake pad set",
+   "description": "Front brake pad set: friction linings and metal backing plates, with retaining springs. Direct fitting."
+  },
+  "disque-frein-avant": {
+   "name": "Pair of front ventilated brake discs",
+   "description": "Pair of ventilated brake discs, drilled and grooved. Fit with new brake pads."
+  },
+  "filtre-huile": {
+   "name": "Engine oil filter",
+   "description": "Screw-on oil filter with black casing and rubber seal. For routine oil changes."
+  },
+  "filtre-air": {
+   "name": "Engine air filter",
+   "description": "Flat panel air filter with yellow pleated media and black rubber frame. Tool-free replacement."
+  },
+  "filtre-habitacle": {
+   "name": "Activated carbon cabin filter",
+   "description": "Grey activated carbon cabin filter with black foam frame. Reduces dust and odours in the cabin."
+  },
+  "bougies-allumage": {
+   "name": "Set of 4 spark plugs",
+   "description": "Set of 4 spark plugs with white ceramic insulators and earth electrodes. For petrol engines."
+  },
+  "batterie-12v-60ah": {
+   "name": "12 V 70 Ah battery",
+   "description": "12 V 70 Ah, 640 A, calcium maintenance-free battery. Check dimensions and polarity before buying."
+  },
+  "alternateur": {
+   "name": "Alternator",
+   "description": "Alternator with grooved pulley and three-pin connector. Check the manufacturer reference before ordering."
+  },
+  "demarreur": {
+   "name": "Starter motor",
+   "description": "Starter motor with solenoid and pinion gear. Check the manufacturer reference before ordering."
+  },
+  "amortisseur-avant": {
+   "name": "Pair of shock absorbers",
+   "description": "Pair of gas shock absorbers with chrome rod and black protective boot. Check the axle (front or rear) before ordering."
+  },
+  "rotule-suspension": {
+   "name": "Suspension ball joint",
+   "description": "Suspension ball joint with castellated nut, rubber boot and flange with two fixing holes. Specify the side when ordering."
+  },
+  "bras-suspension": {
+   "name": "Lower suspension arm (wishbone)",
+   "description": "Steel forged suspension arm with rubber bushes at both ends and ball joint at the top. Specify the side when ordering."
+  },
+  "biellette-stabilisatrice": {
+   "name": "Anti-roll bar link",
+   "description": "Anti-roll bar link with ball joints and nuts at both ends, rubber boot. Sold individually."
+  },
+  "roulement-moyeu": {
+   "name": "Front wheel hub with bearing",
+   "description": "Wheel hub with integrated bearing, 5 studs and ABS sensor connector. Check the manufacturer reference before ordering."
+  },
+  "kit-distribution": {
+   "name": "Timing belt kit with water pump",
+   "description": "Timing belt kit: toothed belt, water pump, tensioner pulley and idler pulley, with bolts. Replace as recommended by the manufacturer."
+  },
+  "sonde-lambda": {
+   "name": "Lambda sensor",
+   "description": "Lambda sensor with cable and connector. Check the position (upstream or downstream) before ordering."
+  },
+  "radiateur": {
+   "name": "Engine radiator",
+   "description": "Aluminium radiator with plastic tanks, hose connections and mounting lugs. Drain the cooling system when replacing."
+  },
+  "filtre-carburant": {
+   "name": "Fuel filter",
+   "description": "Metal cylindrical fuel filter with barbed fittings and flow direction arrow."
+  },
+  "essuie-glace": {
+   "name": "Pair of wiper blades",
+   "description": "Pair of flat wiper blades with adaptors. Check length for your model."
+  },
+  "kit-embrayage": {
+   "name": "Clutch kit (cover, disc, release bearing)",
+   "description": "Complete clutch kit: pressure plate, clutch disc and release bearing. Check compatibility with the gearbox before ordering."
+  }
+ }
+}

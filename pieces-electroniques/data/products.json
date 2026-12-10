@@ -1,0 +1,184 @@
+{
+  "products": [
+    {
+      "slug": "plaquettes-frein-avant",
+      "name": "Jeu de plaquettes de frein avant",
+      "category": "Freinage",
+      "price": 24.99,
+      "stock": 20,
+      "description": "Jeu de plaquettes de frein : garnitures et plaques support métalliques, avec ressorts de maintien. Montage direct.",
+      "image": "images/products/plaquettes-frein-avant.jpg"
+    },
+    {
+      "slug": "disque-frein-avant",
+      "name": "Paire de disques de frein avant ventilés",
+      "category": "Freinage",
+      "price": 59.9,
+      "stock": 12,
+      "description": "Paire de disques de frein ventilés, percés et rainurés. À monter avec des plaquettes neuves.",
+      "image": "images/products/disque-frein-avant.jpg"
+    },
+    {
+      "slug": "filtre-huile",
+      "name": "Filtre à huile moteur",
+      "category": "Entretien",
+      "price": 7.49,
+      "stock": 30,
+      "description": "Filtre à huile à visser, boîtier noir et joint caoutchouc. Pour les vidanges moteur courantes.",
+      "image": "images/products/filtre-huile.jpg"
+    },
+    {
+      "slug": "filtre-air",
+      "name": "Filtre à air moteur",
+      "category": "Entretien",
+      "price": 11.99,
+      "stock": 25,
+      "description": "Filtre à air plat à panneau plissé jaune, avec cadre noir en caoutchouc. Remplacement sans outil.",
+      "image": "images/products/filtre-air.jpg"
+    },
+    {
+      "slug": "filtre-habitacle",
+      "name": "Filtre d’habitacle à charbon actif",
+      "category": "Entretien",
+      "price": 12.99,
+      "stock": 18,
+      "description": "Filtre d’habitacle à média gris au charbon actif, avec cadre en mousse noire. Réduit les poussières et les odeurs dans l’habitacle.",
+      "image": "images/products/filtre-habitacle.jpg"
+    },
+    {
+      "slug": "bougies-allumage",
+      "name": "Jeu de 4 bougies d’allumage",
+      "category": "Allumage",
+      "price": 24.99,
+      "stock": 40,
+      "description": "Jeu de 4 bougies d’allumage à isolant blanc en céramique et électrode de masse. Pour moteurs essence.",
+      "image": "images/products/bougies-allumage.jpg"
+    },
+    {
+      "slug": "batterie-12v-60ah",
+      "name": "Batterie 12 V 70 Ah",
+      "category": "Électricité",
+      "price": 89.99,
+      "stock": 10,
+      "description": "Batterie 12 V 70 Ah, 640 A, technologie calcium sans entretien. Vérifier les dimensions et la polarité avant achat.",
+      "image": "images/products/batterie-12v-60ah.jpg"
+    },
+    {
+      "slug": "alternateur",
+      "name": "Alternateur",
+      "category": "Électricité",
+      "price": 109.99,
+      "stock": 4,
+      "description": "Alternateur avec poulie à gorges et connecteur à trois broches. Vérifier la référence constructeur avant commande.",
+      "image": "images/products/alternateur.jpg"
+    },
+    {
+      "slug": "demarreur",
+      "name": "Démarreur",
+      "category": "Électricité",
+      "price": 89.99,
+      "stock": 6,
+      "description": "Démarreur avec solénoïde et pignon à engrènement. Vérifier la référence constructeur avant commande.",
+      "image": "images/products/demarreur.jpg"
+    },
+    {
+      "slug": "amortisseur-avant",
+      "name": "Paire d’amortisseurs",
+      "category": "Suspension",
+      "price": 99.9,
+      "stock": 8,
+      "description": "Paire d’amortisseurs à gaz, tige chromée et soufflet de protection noir. Vérifier le train (avant ou arrière) avant commande.",
+      "image": "images/products/amortisseur-avant.jpg"
+    },
+    {
+      "slug": "rotule-suspension",
+      "name": "Rotule de suspension",
+      "category": "Suspension",
+      "price": 19.9,
+      "stock": 8,
+      "description": "Rotule de suspension avec écrou crénelé, soufflet caoutchouc et embase à deux trous de fixation. Préciser le côté lors de la commande.",
+      "image": "images/products/rotule-suspension.jpg"
+    },
+    {
+      "slug": "bras-suspension",
+      "name": "Bras de suspension inférieur (triangle)",
+      "category": "Suspension",
+      "price": 64.9,
+      "stock": 3,
+      "description": "Bras de suspension en acier forgé, avec silent-blocs aux deux extrémités et rotule au sommet. Préciser le côté lors de la commande.",
+      "image": "images/products/bras-suspension.jpg"
+    },
+    {
+      "slug": "biellette-stabilisatrice",
+      "name": "Biellette de barre stabilisatrice",
+      "category": "Suspension",
+      "price": 12.99,
+      "stock": 14,
+      "description": "Biellette de barre stabilisatrice avec rotules et écrous aux deux extrémités, soufflet caoutchouc. Vendue à l’unité.",
+      "image": "images/products/biellette-stabilisatrice.jpg"
+    },
+    {
+      "slug": "roulement-moyeu",
+      "name": "Moyeu de roue avant avec roulement",
+      "category": "Roulements",
+      "price": 49.9,
+      "stock": 6,
+      "description": "Moyeu de roue avec roulement intégré, 5 goujons et connecteur de capteur ABS. Vérifier la référence constructeur avant commande.",
+      "image": "images/products/moyeu-roulement-roue.jpg"
+    },
+    {
+      "slug": "kit-distribution",
+      "name": "Kit de distribution avec pompe à eau",
+      "category": "Moteur",
+      "price": 79.9,
+      "stock": 7,
+      "description": "Kit de distribution : courroie crantée, pompe à eau, galet tendeur et galet enrouleur, avec visserie. Remplacement selon les préconisations du constructeur.",
+      "image": "images/products/kit-distribution.jpg"
+    },
+    {
+      "slug": "sonde-lambda",
+      "name": "Sonde lambda",
+      "category": "Moteur",
+      "price": 29.9,
+      "stock": 10,
+      "description": "Sonde lambda avec câble et connecteur. Vérifier la position (amont ou aval) avant commande.",
+      "image": "images/products/sonde-lambda.jpg"
+    },
+    {
+      "slug": "radiateur",
+      "name": "Radiateur de refroidissement",
+      "category": "Refroidissement",
+      "price": 89.9,
+      "stock": 5,
+      "description": "Radiateur en aluminium à réservoirs plastiques, avec raccords de durites et pattes de fixation. Vidanger le circuit lors du remplacement.",
+      "image": "images/products/radiateur.jpg"
+    },
+    {
+      "slug": "filtre-carburant",
+      "name": "Filtre à carburant",
+      "category": "Entretien",
+      "price": 9.99,
+      "stock": 15,
+      "description": "Filtre à carburant cylindrique en métal, raccords cannelés et flèche de sens de circulation.",
+      "image": "images/products/filtre-carburant.jpg"
+    },
+    {
+      "slug": "essuie-glace",
+      "name": "Paire de balais d’essuie-glace",
+      "category": "Visibilité",
+      "price": 17.99,
+      "stock": 30,
+      "description": "Paire de balais plats avec adaptateurs. Vérifier les longueurs selon le modèle.",
+      "image": "images/products/essuie-glace.jpg"
+    },
+    {
+      "slug": "kit-embrayage",
+      "name": "Kit d’embrayage (mécanisme, disque, butée)",
+      "category": "Transmission",
+      "price": 89.9,
+      "stock": 4,
+      "description": "Kit d’embrayage complet : mécanisme, disque et butée. Vérifier la compatibilité avec la boîte de vitesses avant commande.",
+      "image": "images/products/kit-embrayage.jpg"
+    }
+  ]
+}

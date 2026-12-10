@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="index.title">Catalogue — pièces auto</title>
+  <meta name="description" data-i18n-content="index.metaDescription" content="Pièces de rechange automobiles : freinage, filtration, allumage, électricité et plus.">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Auto Exchange</a>
+    <nav>
+      <a href="index.html" data-i18n="nav.catalogue">Catalogue</a>
+      <a href="cart.html" class="cart-link"><span data-i18n="nav.cart">Panier</span> <span id="cart-count" class="cart-badge"></span></a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <div>
+        <h1 data-i18n="index.h1">Pièces de rechange auto</h1>
+        <p class="muted" data-i18n="index.tagline">Pièces de rechange pour véhicules particuliers. Paiement par virement bancaire avec référence de commande.</p>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <input id="search" type="search" data-i18n-placeholder="index.search" placeholder="Rechercher : plaquettes, batterie, alternateur…" data-i18n-aria="index.searchLabel" aria-label="Rechercher">
+      <select id="category" data-i18n-aria="index.categoryLabel" aria-label="Catégorie">
+        <option value="" data-i18n="index.allCategories">Toutes les catégories</option>
+      </select>
+    </div>
+
+    <div id="grid" class="grid" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <span id="footer-text"></span> · <a href="credits.html" data-i18n="footer.credits">Crédits photos</a>
+  </footer>
+
+  <script type="module" src="js/catalog.js"></script>
+</body>
+</html>

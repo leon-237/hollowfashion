@@ -1,0 +1,15 @@
+{
+  "shopName": "Auto Exchange",
+  "currency": "GBP",
+  "locale": "fr-FR",
+  "shopEmail": "krisethan293@gmail.com",
+  "shipping": {
+    "standardPrice": 3.5,
+    "freeOverPrice": 50
+  },
+  "wise": {
+    "accountHolder": "Arnauld Duvane",
+    "iban": "BE07905988154666",
+    "bic": "TRWIBEB1XXX"
+  }
+}

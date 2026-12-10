@@ -1,0 +1,162 @@
+{
+  "filtre-huile": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/filtre-huile.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "filtre-air": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/filtre-air.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "bougies-allumage": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/bougies-allumage.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "batterie-12v-60ah": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/batterie-12v-60ah.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "alternateur": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/alternateur.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "demarreur": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/demarreur.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "kit-distribution": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/kit-distribution.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "essuie-glace": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/essuie-glace.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "radiateur": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/radiateur.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "plaquettes-frein-avant": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/plaquettes-frein-avant.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "disque-frein-avant": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/disque-frein-avant.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "kit-embrayage": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/kit-embrayage.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "amortisseur-avant": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/amortisseur-avant.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "filtre-habitacle": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/filtre-habitacle.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "roulement-moyeu": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/moyeu-roulement-roue.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "sonde-lambda": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/sonde-lambda.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "filtre-carburant": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/filtre-carburant.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "biellette-stabilisatrice": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/biellette-stabilisatrice.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "rotule-suspension": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/rotule-suspension.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  },
+  "bras-suspension": {
+    "title": "Photo fournie par la boutique",
+    "file": "images/products/bras-suspension.jpg",
+    "author": "Auto Exchange (photo fournie)",
+    "license": "Photo fournie par le propriétaire",
+    "licenseUrl": "",
+    "source": "https://github.com/leon-237/hollowfashion"
+  }
+}
